@@ -6,7 +6,8 @@ Therefore, the aim of this project is to carry out a genomic and transcriptomic 
 
 The questions that will be answered during the project are:
 
-•	Which genomic differences (small and large-scale mutations; base substitutions, indels, chromosomal rearrangements; inversions, translocations) can be found between found bacterial strains? 
+•	Which genomic differences (small and large-scale mutations; base substitutions, indels, chromosomal rearrangements; inversions, translocations) can be found between found bacterial strains?
+
 •	How is the oxytetracycline gene cluster different from one strain and the other? If so, do differences at the genomic level coincide with transcriptomic differences, regarding differential gene expression of the oxytetracycline biosynthesis gene cluster?
 
 The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
