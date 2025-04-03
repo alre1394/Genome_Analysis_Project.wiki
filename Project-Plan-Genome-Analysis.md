@@ -1,4 +1,4 @@
-# Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer
+# Systems biology of industrial oxytetracycline production in _Streptomyces rimosus_: the secrets of a mutagenized hyperproducer
 
 The original research article carries out a whole multiomics analysis of Streptomyces rimosus, with the aim of drawing insight into the molecular, metabolic, and regulatory mechanisms involved in high-level biosynthesis of oxytetracycline. Therefore, an initial comparison is performed between a wild-type strain _Streptomyces rimosus_ R7 and the hyperproducer _S. rimosus_ HP126. 
 
