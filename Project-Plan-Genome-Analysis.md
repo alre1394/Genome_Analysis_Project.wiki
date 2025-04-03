@@ -15,6 +15,7 @@ The questions that will be answered during the project are:
 The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
 
 •	Preprocessing of reads:
+
 1. Anterior Quality Control (QC) of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
 2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic. Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
@@ -24,6 +25,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 4. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
 •	Genomics:
+
 5. For each strain (R7, HP126, DV3), perform a _de novo_ genome assembly with Nanopore long reads using Flye.
 
 6. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
@@ -39,6 +41,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 11. Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
 
 •	Transcriptomic and differential expression analysis:
+
 12.	Mapping bacterial genomes with respective RNA reads using BWA.
 
 13.	Counting RNA reads mapped to the genome assembly with Htseq (as output is easier to load in R to use Desesq2 afterwards).
