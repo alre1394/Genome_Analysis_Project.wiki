@@ -51,7 +51,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 The extra analysis involves a genome comparison, QC and differential expression between strains R7 and DV3, in addition to the ones performed for and among R7 and HP126. 
 
-![Table Project Management](https://github.com/user-attachments/assets/51953355-d354-4a0f-a7bf-a418d23f087f)
+![Table Project Management](https://github.com/user-attachments/assets/7dd00e03-230b-432f-a372-35661f18a104)
 
 One bottleneck for the analysis is genome assembly
 
