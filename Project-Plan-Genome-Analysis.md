@@ -1,6 +1,8 @@
-The original research article carries out a whole multiomics analysis of Streptomyces rimosus, with the aim of drawing insight into the molecular, metabolic and regulatory, mechanisms involved in high-level biosynthesis of oxytetracycline. Therefore, an initial comparison is carried out between a wild-type strain Streptomyces rimosus R7 and the hyperproducer S. rimosus HP126. 
+# Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer
 
-Additionally, the research article aims to apply this new insigths drawn into the overproduction of novel heterologous polyketides. To accomplish this, it performs a comparative metagenomic analysis of the wild-type strain Streptomyces rimosus R7 to S. rimosus HP126 Δv3 (DV3), a novel microbial chassis strain obtained as a mutant of the original strain without the oxytetracycline biosynthesis gene cluster. 
+The original research article carries out a whole multiomics analysis of Streptomyces rimosus, with the aim of drawing insight into the molecular, metabolic, and regulatory mechanisms involved in high-level biosynthesis of oxytetracycline. Therefore, an initial comparison is performed between a wild-type strain _Streptomyces rimosus_ R7 and the hyperproducer _S. rimosus_ HP126. 
+
+Additionally, the research article aims to apply this new insigths drawn into the overproduction of novel heterologous polyketides. To accomplish this, it performs a comparative metagenomic analysis of the wild-type strain _S. rimosus_ R7 to _S. rimosus_ HP126 Δv3 (DV3), a novel microbial chassis strain obtained as a mutant of the original strain without the oxytetracycline biosynthesis gene cluster. 
 
 Therefore, the aim of this project is to carry out a genomic and transcriptomic analysis to pinpoint molecular differences in oxytetracycline biosynthesis between the wild-type strain (R7) and the overproducing derivative strain (HP126).
 
@@ -13,7 +15,7 @@ The questions that will be answered during the project are:
 The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
 
 •	Preprocessing of reads:
-1. Anterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+1. Anterior Quality Control (QC) of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
 2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic.
 
@@ -21,7 +23,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 4. Preprocessing Oxford Nanopore Technologies (ONT) long-read data using Porechop.
 
-5. Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+5. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
 •	Genomics: 
 . For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
