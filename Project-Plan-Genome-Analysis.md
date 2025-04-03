@@ -13,14 +13,18 @@ The questions that will be answered during the project are:
 The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
 
 •	Preprocessing of reads:
-Anterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
-Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic.
-Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
-Preprocessing of long-read of Oxford Nanopore Technologies (ONT) data using Porechop.
-Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+1. Anterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
-•	Genome assembly: 
-5. For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
+2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic.
+
+3. Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
+
+4. Preprocessing Oxford Nanopore Technologies (ONT) long-read data using Porechop.
+
+5. Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+
+•	Genomics: 
+. For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
 6. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
 7. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
 8. Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
