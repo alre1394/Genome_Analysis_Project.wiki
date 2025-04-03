@@ -20,18 +20,12 @@ Trimming the original raw data to accelerate the annotation process. Involves re
 4.	Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC. 15 min for RNA, 2 cores. 1 min for DNA, 2 cores.
 
 •	Genome assembly: 
-5.	For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform de novo genome assembly of Nanopore long reads using Flye
-
+5.	For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
 6.	DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
-
 7.	Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
-
 8.	Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
-
 9.	Genome annotation of each bacterial genome using Prokka.
-
 10.	Synteny Comparison of DV3 and HP126 genomes to R7 using MUMmerplot.
-
 11.	Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
 
 •	Transcriptomic and differential expression analysis:
