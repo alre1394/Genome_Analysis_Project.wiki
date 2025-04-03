@@ -53,13 +53,15 @@ The extra analysis involves a genome comparison, QC and differential expression 
 
 ![Table Project Management](https://github.com/user-attachments/assets/7dd00e03-230b-432f-a372-35661f18a104)
 
-One bottleneck for the analysis is genome assembly
+One bottleneck for the analysis is the genome assembly, since the Flye software will take 2 hours per assembly (6h in total) and it requires many preprocessing steps to occur beforehand, while having the most recent soft deadline (07/04) in the _Appendix III: Analyses checkpoints_.
 
-Input and output data of the analyses varies for each software at every step of the process. The input and output data for the main analyses are the following:
+Input and output data of the analyses varies for each software at every step of the process. However, the input and output data for the main analyses are the following:
 
-For the preprocessing the input data corresponds to long- and short-reads originated from genomic (DNA reads - Whole genomic sequencing) and transcriptomic (RNA-seq reads) data, generated through Nanopore and Illumina sequencing.
-For the genomic analysis, input corresponds to the filtered and preprocessed long reads while the output are the various contigs obtained.
-For differential expression using DESeq2, the input data is the number of RNA reads mapped to each gene that result after read-counting with Htseq. 
+For the preprocessing the input data corresponds to raw long- and short-reads originating from genomic (DNA reads - Whole genomic sequencing) and transcriptomic (RNA-seq reads) data sequenced through Nanopore and Illumina technologies.
+ 
+For the genomic analysis, the input for the Flye software are filtered and preprocessed ONT long reads, while the output corresponds to a final assembly file per strain containing the contigs and possibly scaffolds, an assembly graph and assembly info.
+
+For the differential expression analysis using DESeq2, the input data corresponds to a dataset/matrix with  the number of RNA reads mapped to each annotated gene (output of Htseq), while the output data corresponds to a metadata matrix where statistical results are stored.
 
 ## Data Management Plan
 As files from raw data are heavy, data will be drawn from the general UPPMAX subdirectory for Paper2 /proj/uppmax2025-3-3/Genome_Analysis/2_Beganovic_2023 at each sub step of the main analyses. A general genome analysis subdirectory will be created containing three subdirectories, one per each analysis: Preprocessing, Genomics, Transcriptomics. For each sub step analysis, the output files will be saved in its respective subdirectory.
@@ -69,3 +71,6 @@ The data will be organized in the working directory as follows:
 
 ![Data Organization 1](https://github.com/user-attachments/assets/ea4e3cfe-d4ba-4b52-8666-14b022c5d1f8)
 ![Data Organization 2](https://github.com/user-attachments/assets/ff559d66-df66-454d-9d33-5ccf73b182e8)
+
+## Reference
+Beganovic, S., Rückert-Reed, C., Sucipto, H., Shu, W., Gläser, L., Patschkowski, T., Struck, B., Kalinowski, J., Luzhetskyy, A. & Wittmann, C. (2023). Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer. Microbial cell factories, 22(1), 222. doi: https://doi.org/10.1186/s12934-023-02215-x
