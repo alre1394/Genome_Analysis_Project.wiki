@@ -13,20 +13,20 @@ The questions that will be answered during the project are:
 The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
 
 •	Preprocessing of reads:
-1.	Anterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC. 15min for RNA, 2 cores. 1 min for DNA, 2 cores.
-2.	Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic. <5 min per DNA sample, 2 cores. <15 min per RNA sample, 2 cores.
+Anterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic.
 Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
-3.	Preprocessing of long-read of Oxford Nanopore Technologies (ONT) data using Porechop 1.5h, 2 cores.
-4.	Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC. 15 min for RNA, 2 cores. 1 min for DNA, 2 cores.
+Preprocessing of long-read of Oxford Nanopore Technologies (ONT) data using Porechop.
+Posterior Quality Control of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
 •	Genome assembly: 
-5.	For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
-6.	DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
-7.	Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
-8.	Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
-9.	Genome annotation of each bacterial genome using Prokka.
-10.	Synteny Comparison of DV3 and HP126 genomes to R7 using MUMmerplot.
-11.	Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
+5. For each strain (S. rimosus R7, S. rimosus HP126, S. rimosus DV3), perform a genome assembly with Nanopore long reads using Flye.
+6. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
+7. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
+8. Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
+9. Genome annotation of each bacterial genome using Prokka.
+10. Synteny Comparison of DV3 and HP126 genomes to R7 using MUMmerplot.
+11. Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
 
 •	Transcriptomic and differential expression analysis:
 12.	Mapping bacterial genomes with respective RNA reads using BWA. RNA pair-end reads < 15min/sample, 2 cores.
