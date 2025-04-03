@@ -23,7 +23,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 4. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
 
-•	Genomics: 
+•	Genomics:
 5. For each strain (R7, HP126, DV3), perform a _de novo_ genome assembly with Nanopore long reads using Flye.
 
 6. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
@@ -48,7 +48,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 The extra analysis involves a genome comparison, QC and differential expression between strains R7 and DV3, in addition to the ones performed for and among R7 and HP126. 
 
-![Tablita Project Management](https://github.com/user-attachments/assets/81b4a35b-8c39-49d4-a060-e83e40c055e7)
+![Table Project Management](https://github.com/user-attachments/assets/51953355-d354-4a0f-a7bf-a418d23f087f)
 
 One bottleneck for the analysis is genome assembly
 
