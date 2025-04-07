@@ -51,7 +51,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 The extra analysis involves a genome comparison, QC and differential expression between strains R7 and DV3, in addition to the ones performed for and among R7 and HP126. 
 
-![Table Project Management](https://github.com/user-attachments/assets/7dd00e03-230b-432f-a372-35661f18a104)
+![Table Project Management](https://github.com/user-attachments/assets/4c096c4b-4d95-4622-b226-e1b0b6176d8c)
 
 One bottleneck for the analysis is the genome assembly, since the Flye software will take 2 hours per assembly (6h in total) and it requires many preprocessing steps to occur beforehand, while having the most recent soft deadline (07/04) in the _Appendix III: Analyses checkpoints_.
 
