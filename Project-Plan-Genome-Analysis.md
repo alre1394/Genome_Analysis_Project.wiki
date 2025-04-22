@@ -16,13 +16,13 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 •	Preprocessing of reads:
 
-1. Anterior Quality Control (QC) of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+1. Anterior Quality Control (QC) of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
 
 2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic. Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
 
 3. Preprocessing Oxford Nanopore Technologies (ONT) long-read data using Porechop.
 
-4. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastaQC.
+4. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
 
 •	Genomics:
 
