@@ -3,13 +3,13 @@ Quality control of the short DNA and RNA sequences was carried out through FASTQ
 
 ## FASTQC results prior to trimming
 ### DNA reads
-Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots, with lower, but still reliable distributions of quality scores at the final nucleotides of the forward sequence (< 289th position).
+Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots, with lower, but still reliable distributions of quality scores at the final nucleotide positions of the forward sequence (< 289th bp).
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
 ![HP126_forward_Seq_Quality](https://github.com/user-attachments/assets/c489e1d2-dc3b-42ac-9974-e61e843f55dc)
 ![DV3_foward_Seq_Quality](https://github.com/user-attachments/assets/4d405e63-9a5b-48d7-b45a-c4f6eaa5be45)
 
-However, all three strains produced lower quality plots for the reverse sequence. A longer portion of the final positions of the read (214th position <) showed a distribution of quality scores that fell on the lower interval (< 20).
+However, all three strains produced lower quality plots for the reverse sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower interval (< 20).
 
 ![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
 ![HP126_reverse_Seq_Quality](https://github.com/user-attachments/assets/5c306f50-01c0-4e87-af8a-f3b7ddf4ef89)
