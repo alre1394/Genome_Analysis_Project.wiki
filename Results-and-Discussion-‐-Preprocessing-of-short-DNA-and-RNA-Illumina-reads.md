@@ -1,8 +1,7 @@
-# Preprocessing of short DNA and RNA Illumina reads
 Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics are the following:
 
-## FASTQC results prior to trimming
-### DNA reads
+# FASTQC results prior to trimming
+## DNA reads
 Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp).
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
@@ -15,14 +14,14 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 ![HP126_reverse_Seq_Quality](https://github.com/user-attachments/assets/5c306f50-01c0-4e87-af8a-f3b7ddf4ef89)
 ![DV3-reverse-Seq_Quality](https://github.com/user-attachments/assets/6b1fa317-5fa5-4fbe-8a47-e5ad6820da05)
 
-### RNA reads
+## RNA reads
 
-## TRIMMOMATIC results
-### DNA reads
+# TRIMMOMATIC results
+## DNA reads
 
-### RNA reads
+## RNA reads
 
-## FASTQC results post trimming
-### DNA reads
+# FASTQC results post trimming
+## DNA reads
 
-### RNA reads
+## RNA reads
