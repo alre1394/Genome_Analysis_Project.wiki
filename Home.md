@@ -1,1 +1,3 @@
-Welcome to the GA_PROJECT_PAPER2 wiki!
+# Systems biology of industrial oxytetracycline production in _Streptomyces rimosus_: the secrets of a mutagenized hyperproducer
+
+
