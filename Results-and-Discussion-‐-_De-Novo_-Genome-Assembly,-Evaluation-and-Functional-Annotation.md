@@ -1,1 +1,0 @@
-# Genome Assembly w/ONT long reads and Evaluation
