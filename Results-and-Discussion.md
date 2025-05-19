@@ -3,7 +3,7 @@ Quality control of the short DNA and RNA sequences was carried out through FASTQ
 
 ## FASTQC results prior to trimming
 ### DNA reads
-Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (30 <) for the majority of nucleotide positions (< 289th bp).
+Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp).
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
 ![HP126_forward_Seq_Quality](https://github.com/user-attachments/assets/c489e1d2-dc3b-42ac-9974-e61e843f55dc)
