@@ -18,36 +18,33 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic. Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
 
-3. Preprocessing Oxford Nanopore Technologies (ONT) long-read data using Porechop.
-
-4. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
+3. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
 
 •	Genomics:
 
-5. For each strain (R7, HP126, DV3), perform a _de novo_ genome assembly with Nanopore long reads using Flye.
+4. Perform a _de novo_ genome assembly with Nanopore long reads using Flye.
 
-6. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
+5. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
 
-7. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
+6. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
 
-8. Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
+7. Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
 
-9. Genome annotation of each bacterial genome using Prokka.
+8. Genome annotation of the bacterial genome using Prokka.
 
-10. Synteny Comparison of DV3 and HP126 genomes to R7 using MUMmerplot.
-
-11. Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
+9. Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
 
 •	Transcriptomic and differential expression analysis:
 
-12.	Mapping bacterial genomes with respective RNA reads using BWA.
+10.	Mapping bacterial genomes with respective RNA reads using BWA.
 
-13.	Counting RNA reads mapped to the genome assembly with Htseq (as output is easier to load in R to use Desesq2 afterwards).
+11.	Counting RNA reads mapped to the genome assembly with Htseq (as output is easier to load in R to use Desesq2 afterwards).
 
-14.	Running differential expression analysis of the oxytetracycline hyperproducer HP126 and the mutant DV3 (without the gene cluster) compared to the wild-type strain R7, using DESeq2.
-15.	Interpretation and comparison of differential expression results between HP126/R7 and DV3/R7.
+12.	Running differential expression analysis of the oxytetracycline hyperproducer HP126 compared to the wild-type strain R7 using DESeq2 in Rstudio.
 
-The extra analysis involves a genome comparison, QC and differential expression between strains R7 and DV3, in addition to the ones performed for and among R7 and HP126. 
+13.	Interpretation and comparison of differential expression results among R7/HP126.
+
+The extra analysis will involve performing every step of the methodology for the mutagenized strain DV3 (lacking the oxytetracycline gene cluster), in addition to the ones performed among R7 and HP126. Genome comparison (step 9) and differential expression analysis (step 12) will be done between strain HP126 and strain DV3.
 
 ![Table Project Management](https://github.com/user-attachments/assets/4c096c4b-4d95-4622-b226-e1b0b6176d8c)
 
