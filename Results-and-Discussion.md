@@ -1,17 +1,17 @@
 # Pre-Processing of short DNA and RNA Illumina reads - FASTQC - TRIMMOMATIC
-Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics can be observed at the 
+Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics are the following:
 
-## DNA short sequences
-Regarding the FASTQC result analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots, with lower, but still reliable quality scores, at the end of the forward sequence.
+## DNA reads
+Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots, with lower, but still reliable distributions of quality scores at the final nucleotides of the forward sequence.
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
 ![HP126_forward_Seq_Quality](https://github.com/user-attachments/assets/c489e1d2-dc3b-42ac-9974-e61e843f55dc)
 ![DV3_foward_Seq_Quality](https://github.com/user-attachments/assets/4d405e63-9a5b-48d7-b45a-c4f6eaa5be45)
 
-However, in a consistent way, all three strains produced lower quality plots for the reverse sequence. For these a longer portion of the end positions fell on the low quality score interval.
+However, all three strains produced lower quality plots for the reverse sequence. A longer portion at the end of the read showed a distribution of quality scores that fell on the lower interval (< 20).
 
 ![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
 ![HP126_reverse_Seq_Quality](https://github.com/user-attachments/assets/5c306f50-01c0-4e87-af8a-f3b7ddf4ef89)
 ![DV3-reverse-Seq_Quality](https://github.com/user-attachments/assets/6b1fa317-5fa5-4fbe-8a47-e5ad6820da05)
 
-## RNA short sequences
+## RNA reads
