@@ -8,7 +8,7 @@ Regarding the FastQC analytics of DNA sequences prior to trimming, all three str
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
 
-Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20).
+Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). Again the per base sequence quality plot of strain R7 was the following:
 
 ![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
 
