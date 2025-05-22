@@ -25,36 +25,36 @@ A summary table with the basic statistics for read pre- and post-trimming are sh
 
 ## RNA reads
 
-#Genomics
-##_De Novo_ Genome Assembly - Flye
+# Genomics
+## _De Novo_ Genome Assembly - Flye
 
 ![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
 
-##Polishing of Genome Assemblies - Pilon
+## Polishing of Genome Assemblies - Pilon
 
  
-##Genome Comparison and Visualization - BLASTN and ACT tool
+## Genome Comparison and Visualization - BLASTN and ACT tool
  Comparisons of genomes assemblies was carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
 **Figure **
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
-##Assembly Evaluation - Quast
+## Assembly Evaluation - Quast
 
 ![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/9131403e-7593-42b1-8909-5c0a1ec35617)
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
-##Structural Annotation - PROKKA
+## Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/4efd575b-a98d-4abf-b197-d0fa9433110e)
 
-#Transcriptomics
-##Feature Counting - Htseq
+# Transcriptomics
+## Feature Counting - Htseq
 
-##Differential Expression Analysis - DESeq2
-###PCA 
-###HeatMap
-###Volcano Plot
+## Differential Expression Analysis - DESeq2
+### Principal Component Analysis (PCA)
+### Heatmap
+### Volcano Plot
