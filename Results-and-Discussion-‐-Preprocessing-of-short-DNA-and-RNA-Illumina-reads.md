@@ -40,7 +40,15 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 
 ## _S. rimosus_ DV3 (wild-type)
 
-# Functional Annotation
+# PROKKA Structural Annotation
+Structural annotation of the polished genomes was performed for the three strains with the following results:
+|-------------------------------------
+|Strain                |
+|_S. rimosus_ R7       |
+|_S. rimosus_ HP126    |
+|_S. rimosus_ DV3      |
+|
+|
 ## _S. rimosus_ R7 (wild-type)
 contigs: 2
 bases: 9653987
