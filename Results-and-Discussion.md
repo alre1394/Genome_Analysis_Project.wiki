@@ -59,7 +59,7 @@ As observed in the table, assembly polishing reduced both mismatch and indel rat
 ## 2.5- Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
-[Results Summary.docx](https://github.com/user-attachments/files/20399970/Results.Summary.docx)
+![Number of genomic Features per genome](https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef)
 
 # 3.- Transcriptomics
 ## 3.1- Feature Counting - Htseq
