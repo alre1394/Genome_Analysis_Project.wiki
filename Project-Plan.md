@@ -38,7 +38,7 @@ The methodological step-by-step procedure carried out is the following:
 
 8. Structurally annotate the bacterial genomes using Prokka.
 
-9. Compare the assembles polished genomes and visualizing the comparisons with BLASTN and Artemis Comparison Tool (ATC).
+9. Compare the assembles polished genomes and visualizing the comparisons with BLASTN and Artemis Comparison Tool (ACT).
 
 •	Transcriptomic and differential expression analysis:
 
