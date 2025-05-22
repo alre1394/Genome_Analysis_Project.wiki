@@ -1,7 +1,7 @@
 
 ***
-#  Preprocessing of short DNA and RNA Illumina reads
-## FastQC results with and without trimming
+# 1.- Preprocessing of short DNA and RNA Illumina reads
+## 1.1- FastQC results with and without trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
 Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp).
@@ -19,16 +19,16 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 A summary table with the basic statistics for read pre- and post-trimming are shown bellow:
 
 
-# Genomics
-## _De Novo_ Genome Assembly - Flye
+# 2.- Genomics
+## 2.1- _De Novo_ Genome Assembly - Flye
 
 ![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
 
-## Polishing of Genome Assemblies - Pilon
+## 2.2- Polishing of Genome Assemblies - Pilon
 
  
-## Genome Comparison and Visualization - BLASTN and ACT tool
+## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
  Comparisons of genomes assemblies was carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
@@ -42,19 +42,20 @@ Comparisons of the unpolished and polished assemblies with the reference produce
 
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
-As observed in the table assembly polishing considerably reduced mismatche and indel rate per 100 kbs
+* Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section ()
+As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being more effective for the latter rate of small scale mutation.
 
-## Structural Annotation - PROKKA
+## 2.4- Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 [Results Summary.docx](https://github.com/user-attachments/files/20399970/Results.Summary.docx)
 
-# Transcriptomics
-## Feature Counting - Htseq
+# 3.- Transcriptomics
+## 3.1- Feature Counting - Htseq
 
-## Differential Expression Analysis - DESeq2
-### Principal Component Analysis (PCA)
+## 3.2- Differential Expression Analysis - DESeq2
+### 3.2.1- Principal Component Analysis (PCA)
 
-### Heatmap
+### 3.2.2- Heatmap
 
-### Volcano Plot
+### 3.2.3- Volcano Plot
