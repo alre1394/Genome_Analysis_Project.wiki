@@ -15,7 +15,7 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below:
 
 ### RNA reads
-In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was dequate with most reads per sample showing high quality score across all bases. Most reads produced a similar plot as the observed below:
+In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
 ![Forward_RNA_example](https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38)
 ![Reverse_RNA_example](https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182)
