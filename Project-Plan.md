@@ -6,8 +6,8 @@ Additionally, the research article aims to apply this new insigth into the overp
 # Aims and questions of the project
 As such, the general aim of this project is to carry out a genomic and transcriptomic analysis to pinpoint molecular differences in oxytetracycline biosynthesis between the wild-type strain (R7) and the overproducing derivative strain (HP126).
 The specific objectives are the following:
-Perform a _de Novo_ genome assembly of three bacterial strains (R7, HP126, DV3)
-
+* Perform a _de Novo_ genome assembly of three bacterial strains (R7, HP126, DV3) using Nanopore long reads.
+* Identify structural differences between the genomes and pinpoint gene expression differences between the strains relative to oxytetracycline biosynthesis
 
 The questions that will be answered during the project are:
 
