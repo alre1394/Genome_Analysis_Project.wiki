@@ -1,11 +1,14 @@
 # Overview of the article
 The original research article carries out a whole multiomics analysis of _S. rimosus_, with the aim of drawing insight into the molecular, metabolic, and regulatory mechanisms involved in high-level biosynthesis of oxytetracycline. Therefore, an initial comparison is performed between a wild-type strain _Streptomyces rimosus_ ATCC 10970 (R7) and a mutagenized oxytetracycline hyperproducing derivative _S. rimosus_ HP126. 
 
-Additionally, the research article aims to apply this new insigth into the overproduction of novel heterologous polyketides. To accomplish this, it performs a comparative metagenomic analysis of the wild-type strain _S. rimosus_ R7 to _S. rimosus_ HP126 Δv3 (DV3), a novel microbial chassis strain obtained as a mutant of the original strain by deletion of the oxytetracycline gene cluster. 
-
-Therefore, the aim of this project is to carry out a genomic and transcriptomic analysis to pinpoint molecular differences in oxytetracycline biosynthesis between the wild-type strain (R7) and the overproducing derivative strain (HP126).
+Additionally, the research article aims to apply this new insigth into the overproduction of novel heterologous polyketides. To accomplish this, it performs a comparative metagenomic analysis of the wild-type strain _S. rimosus_ R7 to _S. rimosus_ HP126 Δv3 (DV3), a novel microbial chassis strain obtained as a mutant of R7 by deletion of the oxytetracycline gene cluster. 
 
 # Aims and questions of the project
+As such, the general aim of this project is to carry out a genomic and transcriptomic analysis to pinpoint molecular differences in oxytetracycline biosynthesis between the wild-type strain (R7) and the overproducing derivative strain (HP126).
+The specific objectives are the following:
+Perform a _de Novo_ genome assembly of three bacterial strains (R7, HP126, DV3)
+
+
 The questions that will be answered during the project are:
 
 •	Which genomic differences (small and large-scale mutations; base substitutions, indels, chromosomal rearrangements; inversions, translocations) can be found between bacterial strains?
@@ -25,17 +28,17 @@ The methodological step-by-step procedure carried out is the following:
 
 •	Genomics:
 
-4. Perform a _de novo_ genome assembly with Nanopore long reads using Flye.
+4. Perform a _de novo_ genome assembly with Nanopore long reads using the Flye _de Novo_ assembler.
 
-5. DNA mapping using the short DNA Illumina reads. Aligning assemblies to reference using BWA.
+5. DNA mapping using the short DNA Illumina reads. Aligning assemblies to reference using BWA as a sequence alignment tool.
 
-6. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
+6. Polish the assembled genomes by using the mapped DNA bam files and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
 
-7. Assembly evaluation (quality assessment) for each bacterial genome and its respective reference genome using Quast.
+7. Evaluate the assembly (quality assessment) of each bacterial genome, by comparing to its respective reference genome using Quast.
 
-8. Genome annotation of the bacterial genome using Prokka.
+8. Structurally annotate the bacterial genomes using Prokka.
 
-9. Genome comparison of DV3 vs R7 and HP126 vs R7, using BLAST and visualization with Artemis Comparison Tool (ATC).
+9. Compare the assembles polished genomes and visualizing the comparisons with BLASTN and Artemis Comparison Tool (ATC).
 
 •	Transcriptomic and differential expression analysis:
 
