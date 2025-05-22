@@ -1,3 +1,5 @@
+
+***
 Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics are the following:
 
 # FASTQC results prior to trimming
@@ -49,7 +51,6 @@ Structural annotation of the polished genomes was performed for the three strain
 |_S. rimosus_ HP126    |
 |_S. rimosus_ DV3      |
 |----------------------|
-|
 
 ## _S. rimosus_ R7 (wild-type)
 contigs: 2
