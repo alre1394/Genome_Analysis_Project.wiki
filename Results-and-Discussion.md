@@ -18,7 +18,7 @@ A summary table with the basic statistics for read pre- and post-trimming are sh
 # 2.- Genomics
 ## 2.1- _De Novo_ Genome Assembly - Flye
 
-![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
+![Summary Table, width="300" height="200"](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
