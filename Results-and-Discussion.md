@@ -18,7 +18,7 @@ A summary table with the basic quality statistics of DNA reads pre- and post-tri
 # 2.- Genomics
 ## 2.1- _De Novo_ Genome Assembly - Flye
 
-![Summary Table, width="100" height="100"](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
+![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
@@ -37,7 +37,7 @@ The results of the ACT visualization are the following for the genome comparison
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
-## Assembly Evaluation - Quast
+## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
 ![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/9131403e-7593-42b1-8909-5c0a1ec35617)
@@ -47,7 +47,7 @@ Comparisons of the unpolished and polished assemblies with the reference produce
 * Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3)
 As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being more effective for the latter rate of small scale mutation.
 
-## 2.4- Structural Annotation - PROKKA
+## 2.5- Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 [Results Summary.docx](https://github.com/user-attachments/files/20399970/Results.Summary.docx)
