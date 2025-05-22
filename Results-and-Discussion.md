@@ -27,7 +27,7 @@ A summary table with the basic quality statistics of DNA reads pre- and post-tri
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
 Initial comparison of the polished genome assemblies against each other lead to the identification of a reverse orientation of some of the assemblies, which was further confirmed to be true for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
 
-![act_REF_comp_R7](https://github.com/user-attachments/assets/e852099d-3170-4c9c-8ab2-a118857376bf)
+![act_REF_comp_R7](https://github.com/user-attachments/assets/9b798e96-b9a8-4a6c-aa61-dc7ed692666f)
 ![act_REF_comp_DV3](https://github.com/user-attachments/assets/8224dc49-b308-4205-b8f6-49bb626a0a53)
 
 Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
