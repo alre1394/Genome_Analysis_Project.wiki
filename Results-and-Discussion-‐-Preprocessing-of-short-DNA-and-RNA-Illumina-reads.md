@@ -45,28 +45,5 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 # PROKKA Structural Annotation
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
-![Number of genomic Features per genome](https://github.com/user-attachments/assets/6b707bdb-845f-4f8d-8cdf-f7213a482df7)
+![Number of genomic Features per genome](https://github.com/user-attachments/assets/7e995f76-83b4-4409-8496-a4e91216f270)
 
-## _S. rimosus_ R7 (wild-type)
-contigs: 2
-bases: 9653987
-CDS: 8423
-rRNA: 21
-tRNA: 94
-tmRNA: 1
-
-## _S. rimosus_ HP126 (oxytetracycline hyperproducer)
-contigs: 4
-bases: 8772043
-CDS: 7649
-rRNA: 21
-tRNA: 90
-tmRNA: 1
-
-## _S. rimosus_ DV3 (wild-type)
-contigs: 4
-bases: 8783893
-CDS: 7656
-rRNA: 21
-tRNA: 90
-tmRNA: 
