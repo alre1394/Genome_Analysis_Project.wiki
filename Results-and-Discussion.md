@@ -12,7 +12,7 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 ![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
 
-A summary table with the basic statistics for read pre- and post-trimming are shown bellow:
+A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below:
 
 
 # 2.- Genomics
