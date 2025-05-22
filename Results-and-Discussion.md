@@ -22,9 +22,11 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 # 2.- Genomics
 ## 2.1- _De Novo_ Genome Assembly - Flye
+The main structural results of the assembled genomes can be seen in the following table:
 
 ![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
+For each strain, there was a high average coverage, in general over 100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Therefore, the assemblies are of high accuracy and reliable for further analysis.
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
 
