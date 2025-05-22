@@ -1,9 +1,9 @@
 
 ***
+#  Preprocessing of short DNA and RNA Illumina reads
+## FASTQC results prior to trimming
 Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics are the following:
-
-# FASTQC results prior to trimming
-## DNA reads
+### DNA reads
 Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp).
 
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
@@ -36,13 +36,9 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 ## _S. rimosus_ DV3 (wild-type)
 
 # Genome Assembly Evaluation - Quast
-## _S. rimosus_ R7 (wild-type)
 
-## _S. rimosus_ HP126 (oxytetracycline hyperproducer)
 
-## _S. rimosus_ DV3 (wild-type)
-
-# PROKKA Structural Annotation
+# Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/7e995f76-83b4-4409-8496-a4e91216f270)
