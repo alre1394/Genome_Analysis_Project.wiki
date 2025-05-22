@@ -49,7 +49,7 @@ The results of the ACT visualization are the following for the genome comparison
 ## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
-![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/f36bd464-ee37-4111-baea-f79068af72a2)
+![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33)
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
 * Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3).
