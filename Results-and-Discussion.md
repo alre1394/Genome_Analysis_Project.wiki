@@ -37,6 +37,7 @@ Pilon aims to correct misassemblies and fill gaps in long-read assemblies, mappe
 R7:
 * Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
 * Contig_1: 1 snp, 0 ambiguous bases, 159 small insertions, 1 small deletion. Fixed 3 contig continuity breaks.
+
 Total of 5997 small scale structural variants, including 67 snps, 0 ambiguous bases, 5913 small insertions, 17 small deletions. 
 Total of 80 contig continuity corrections without changing contig number.
 
@@ -45,6 +46,7 @@ HP126:
 * Contig_4: 2 snps, 0 ambiguous bases, 585 small insertions, 3 small deletions. Fixed 3 contig continuity breaks.
 * Contig_3: 4 snps, 0 ambiguous bases, 327 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
 * Contig_2: 3 snps, 0 ambiguous bases, 92 small insertions, 1 small deletion. Fixed 1 contig continuity breaks.
+
 Total of 5960 small scale structural variants, including 54 snps, 0 ambiguous bases, 4994 small insertions, 12 small deletions.
 Total of 70 contig continuity corrections without changing contig number.
 
@@ -52,7 +54,8 @@ DV3
 * Contig_2: 31 SNPs, 0 ambiguous bases, 3208 small insertions, 19 small deletion. Fixed 51 contig continuity breaks.
 * Contig_3: 1 SNPs, 0 ambiguous bases, 566 small insertions, 2 small deletions. Fixed 7 contig continuity breaks.
 * Contig_4: 3 SNPs, 0 ambiguous bases, 298 small insertions, 0 small deletions. Fixed 0 contig continuity breaks.
-* Contig_1: 3 SNPs, 0 ambiguous bases, 77 small insertions, 0 small deletions. Fixed 1 contig continuity breaks
+* Contig_1: 3 SNPs, 0 ambiguous bases, 77 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
+
 Total 4208 small scale structural variant corrections, including 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
 Total of 59 contig continuity corrections without changing contig number.
 
