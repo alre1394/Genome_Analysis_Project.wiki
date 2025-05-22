@@ -6,11 +6,11 @@ Therefore, the aim of this project is to carry out a genomic and transcriptomic 
 
 The questions that will be answered during the project are:
 
-•	Which genomic differences (small and large-scale mutations; base substitutions, indels, chromosomal rearrangements; inversions, translocations) can be found between found bacterial strains?
+•	Which genomic differences (small and large-scale mutations; base substitutions, indels, chromosomal rearrangements; inversions, translocations) can be found between bacterial strains?
 
 •	How is the oxytetracycline gene cluster different from one strain and the other? If so, do differences at the genomic level coincide with transcriptomic differences, regarding differential gene expression of the oxytetracycline biosynthesis gene cluster?
 
-The methodological step-by-step procedure, including basic analysis and the extra comparative analysis, is the following:
+The methodological step-by-step procedure carried out is the following:
 
 •	Preprocessing of reads:
 
@@ -24,7 +24,7 @@ The methodological step-by-step procedure, including basic analysis and the extr
 
 4. Perform a _de novo_ genome assembly with Nanopore long reads using Flye.
 
-5. DNA mapping using the Illumina DNA short reads. Aligning assemblies to reference using BWA.
+5. DNA mapping using the short DNA Illumina reads. Aligning assemblies to reference using BWA.
 
 6. Assembly polishing using DNA mapping output (.bam file) and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
 
