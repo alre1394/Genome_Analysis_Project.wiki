@@ -1,11 +1,11 @@
 
 ***
 #  Preprocessing of short DNA and RNA Illumina reads
-## FASTQC results prior to trimming
-Quality control of the short DNA and RNA sequences was carried out through FASTQC. Plot and basic results statistics are the following:
+## FastQC results with and without trimming
+Quality control of the short DNA and RNA sequences was carried out through FASTQC.
 ### DNA reads
 Regarding the FASTQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp).
-
+Per base sequence quality plots are the following:
 ![R7_foward_Seq_Quality](https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7)
 ![HP126_forward_Seq_Quality](https://github.com/user-attachments/assets/c489e1d2-dc3b-42ac-9974-e61e843f55dc)
 ![DV3_foward_Seq_Quality](https://github.com/user-attachments/assets/4d405e63-9a5b-48d7-b45a-c4f6eaa5be45)
@@ -16,29 +16,34 @@ However, all three strains produced lower quality plots for the reverse DNA sequ
 ![HP126_reverse_Seq_Quality](https://github.com/user-attachments/assets/5c306f50-01c0-4e87-af8a-f3b7ddf4ef89)
 ![DV3-reverse-Seq_Quality](https://github.com/user-attachments/assets/6b1fa317-5fa5-4fbe-8a47-e5ad6820da05)
 
-## RNA reads
+A summary table with the basic statistics for read pre- and post-trimming are shown bellow:
 
-# TRIMMOMATIC results
-## DNA reads
-
-## RNA reads
+##RNA reads
 
 # FASTQC results post trimming
 ## DNA reads
 
 ## RNA reads
 
-# De Novo Genome Assembly - Flye
-## _S. rimosus_ R7 (wild-type)
+# _De Novo_ Genome Assembly - Flye
 
-## _S. rimosus_ HP126 (oxytetracycline hyperproducer)
-
-## _S. rimosus_ DV3 (wild-type)
-
-# Genome Assembly Evaluation - Quast
+![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
 
-# Structural Annotation - PROKKA
+## Polishing of Genome Assemblies - Pilon
+
+ 
+## Genome Comparison and Visualization - BLASTN and ACT tool
+ Comparisons of genomes assemblies was carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
+The results of the ACT visualization are the following
+![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
+**Figure **
+![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
+
+## Assembly Evaluation - Quast
+
+
+## Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/7e995f76-83b4-4409-8496-a4e91216f270)
