@@ -36,19 +36,25 @@ The results of the ACT visualization are the following
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
 ## Assembly Evaluation - Quast
+Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
 ![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/9131403e-7593-42b1-8909-5c0a1ec35617)
+
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
+
+As observed in the table assembly polishing considerably reduced mismatche and indel rate per 100 kbs
 
 ## Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
-![Number of genomic Features per genome](https://github.com/user-attachments/assets/4efd575b-a98d-4abf-b197-d0fa9433110e)
+[Results Summary.docx](https://github.com/user-attachments/files/20399970/Results.Summary.docx)
 
 # Transcriptomics
 ## Feature Counting - Htseq
 
 ## Differential Expression Analysis - DESeq2
 ### Principal Component Analysis (PCA)
+
 ### Heatmap
+
 ### Volcano Plot
