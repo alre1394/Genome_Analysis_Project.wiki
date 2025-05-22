@@ -26,7 +26,9 @@ The main structural results of the assembled genomes can be seen in the followin
 
 ![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
-For each strain, there was a high average coverage, in general over 100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Therefore, the assemblies are of high accuracy and reliable for further analysis.
+According to this results every assembly was highly contiguous, with largest contigs lengths and N50 values that covered almost the entirety of the total assembly length. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs and an N50 of 9,355,310
+
+Additionally, for each strain, there was a high average coverage, in general over 100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
 
@@ -47,12 +49,12 @@ The results of the ACT visualization are the following for the genome comparison
 ## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
-![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/9131403e-7593-42b1-8909-5c0a1ec35617)
-
+![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/f36bd464-ee37-4111-baea-f79068af72a2)
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
-* Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3)
-As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being more effective for the latter rate of small scale mutation.
+* Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3).
+
+As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being highly effective in reducing the amount of indels present in the initial assemblies.
 
 ## 2.5- Structural Annotation - PROKKA
 Structural annotation of the polished genomes was performed for the three strains with the following results:
