@@ -29,10 +29,16 @@ A summary table with the basic statistics for read pre- and post-trimming are sh
 
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
- Comparisons of genomes assemblies was carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
-The results of the ACT visualization are the following
+Initial comparison of the polished genome assemblies against each other lead to the identification of a reverse orientation of some of the assemblies, which was further confirmed to be true for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
+
+![act_REF_comp_R7](https://github.com/user-attachments/assets/e852099d-3170-4c9c-8ab2-a118857376bf)
+![act_REF_comp_DV3](https://github.com/user-attachments/assets/8224dc49-b308-4205-b8f6-49bb626a0a53)
+
+Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
+The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
-**Figure **
+
+The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
 ## Assembly Evaluation - Quast
@@ -42,7 +48,7 @@ Comparisons of the unpolished and polished assemblies with the reference produce
 
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
-* Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section ()
+* Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3)
 As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being more effective for the latter rate of small scale mutation.
 
 ## 2.4- Structural Annotation - PROKKA
