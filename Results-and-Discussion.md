@@ -80,7 +80,7 @@ The results of the ACT visualization are the following for the genome comparison
 
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
 
-Here, results show similarities to the ones obtained by the authors. The HP126 mutant large scale structural rearrangements including a inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
+Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including a inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 
@@ -119,23 +119,27 @@ The following plots showcase and aud aid to pinpoint the specific feature IDs th
 ### 3.2.1- Principal Component Analysis (PCA)
 The PCA obtained when plotting the contribution of each sampled strain to the gene expression variance are the following:
 
-![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
+![PCAplot_R7_HP126](https://github.com/user-attachments/assets/4b2fc62b-e209-48e8-83d8-76ca6fb140a7)
 
-As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Therefore, the gene expression data is clearly different between strains.
 
+As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Although R7 samples are scattered across PC2 axis this line up in the same PC1 values (~ 20). Therefore, the gene expression data is clearly different between strains.
+
+![PCAplot_DV3_HP126](https://github.com/user-attachments/assets/6ae2d17c-ebdc-43ac-97aa-cae9f4e9b1cf)
 
 ### 3.2.2- Heatmap
 Next, a visual representation of the heatmap demonstrates the change in gene expression for the multiple features identified. The comparison between strain R7 and HP126 is shown in the following graph:
 
-![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
+![heatMap_R7_HP126](https://github.com/user-attachments/assets/f80afe7a-7938-499b-af0f-9b1d506bea2d)
 
-According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. Fromt his portion of clustered gene, a great number remained unchanged for strain R7 while a small portion was upregulated. Contrarily, 
+According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. Fromt his portion of clustered gene, a great number remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all the samples of strain R7.
 
 Meanwhile, comparisons between strain DV3 and HP126 produced the following resulting HeatMap:
-
-
+![heatMap_DV3_HP126](https://github.com/user-attachments/assets/b7bd2d35-c089-406e-8265-4dc1b37abd53)
 
 ### 3.2.3- Volcano Plot
 Finally, a scatterplot showing the dispersion of feature IDs
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
 In the plot, the most significant feature IDs are present higher up on the y-axis. From these ones, the feature IDs that are highly expressed in HP126 significantly more than in R7 are the ones with negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
+Differential gene expression between strain DV3 and HP126 produced the following volcano plot:
+![VolcanoPlot_DV3_HP126](https://github.com/user-attachments/assets/6215a094-6c3d-42be-b3f9-4ab8cca808ac)
+Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
