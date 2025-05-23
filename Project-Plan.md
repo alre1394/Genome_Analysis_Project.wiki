@@ -32,9 +32,9 @@ The methodological step-by-step procedure carried out is the following:
 
 5. DNA mapping using the short DNA Illumina reads. Aligning assemblies to reference using BWA as a sequence alignment tool.
 
-6. Polish the assembled genomes by using the mapped DNA bam files and short Illumina DNA reads as input to identify inconsistencies and contradictory information with Pilon.
+6. Polish the assembled genomes with Pilon.
 
-7. Evaluate the assembly (quality assessment) of each bacterial genome, by comparing to its respective reference genome using Quast.
+7. Evaluate the assembly (quality assessment) by comparing to its respective reference genome using Quast.
 
 8. Structurally annotate the bacterial genomes using Prokka.
 
