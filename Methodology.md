@@ -9,5 +9,5 @@
 * Genomes of _S. rimosus_ R7 and DV3 were flipped due to reverse orientation of their assemblies. 
 * Prokka was used for structural annotation of the three genomes, by using the mapped RNA reads (BWA output) to the polished assemblies.
 ## 3.- Transcriptomic Analysis
-Htseq was used specifying the parameters for --mode union, to consider the union of all sets of features that overlap a specific position, -f -bam to indicate
+* Htseq was used specifying the parameters for --mode union, to consider the union of all sets of features that overlap a specific position, -f -bam to indicate the input format for the mapped file, -t CDS to specify the feature type to be used (since annotation of most features by PROKKA was of CDS), -i ID to specify the feature ID.
 
