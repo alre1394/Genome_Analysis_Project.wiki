@@ -1,8 +1,8 @@
 # Step-by-step 
 
 ## 1.- Preprocessing of short Illumina reads
-* FastQC: Performed to asses the quality of short DNA and RNA Illumina reads before and after trimming
-* Trimmomatic: Trimming the original raw data to accelerate the annotation process, it involves the removal of adapters and low-quality base calls. The parameters specified were ILLUMINACLIP:/path/to/adapters.
+* FastQC: Performed to asses the quality of short DNA and RNA Illumina reads before and after trimming. No specific parameters were included for this software more than for input and output naming.
+* Trimmomatic: Trimming the original raw data to accelerate the annotation process, it involves the removal of adapters and low-quality base calls. The parameters specified were ILLUMINACLIP:/path/to/adapters and MINLEN of 100 and 36 for DNA and RNA respectively, in order to remove sequences with number of bases equal or lower than this thresholds.
 
 ## 2.- Genome Assembly, Evaluation and Annotation
 * Flye was used to assemble the genomes of strains R7, HP126 and DV3 with Nanopore long reads and standard parameters.
