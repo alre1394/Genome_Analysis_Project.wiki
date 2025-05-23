@@ -22,7 +22,7 @@ The methodological step-by-step procedure carried out is the following:
 
 1. Anterior Quality Control (QC) of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
 
-2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic. Trimming the original raw data to accelerate the annotation process. Involves removal of adapters and low-quality base calls. 
+2. Preprocessing of short DNA and RNA Illumina-reads for each bacterial strain through Trimmomatic.
 
 3. Posterior QC of DNA and RNA Illumina short- and long-reads for each bacterial strain with FastQC.
 
