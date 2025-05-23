@@ -14,6 +14,9 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below:
 
+
+As observed, the total sequence number was maintained after trimming, probably since the parameters for Trimmomatic were not stringent enough, which also would explain the lack of noticeable improvements to the quality statistics of most short DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and end of sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
+
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
@@ -59,6 +62,7 @@ DV3
 Total 4208 small scale structural variant corrections, including 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
 Total of 59 contig continuity corrections without changing contig number.
 
+According to these results, Pilon was successfull in correcting a high number of small structural variants within the contigs of each assembled genome without altering the structure of the contigs.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
 Initial comparison of the polished genome assemblies against each other lead to the identification of a reverse orientation of some of the assemblies, which was further confirmed to be true for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
