@@ -75,15 +75,20 @@ Initial comparison of the polished genome assemblies against each other lead to 
 Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
-Here results show similarities to the ones obtained by the authors. The HP126 mutant large scale structural rearrangements including a inversion and translocation of a long DNA sequence 
+
+Here, results show similarities to the ones obtained by the authors. The HP126 mutant large scale structural rearrangements including a inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
+
 
 ## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
 ![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33)
+
+In general duplication rates were low (~ 1) for both the unpolished and polished assemblies of every strain, indicating that there is low redundancy in the assemblies, which is also a product of Pilon properly correcting inconsistencies in the assemblies without major changes in contig structure. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. 
+
 ![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
 
 * Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3).
@@ -94,13 +99,21 @@ As observed in the table, assembly polishing reduced both mismatch and indel rat
 Structural annotation of the polished genomes was performed for the three strains with the following results:
 
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef)
+The results generally coincide with the ones of obtained by the authors, in which a total of 8365 open reading frames were found
 
 # 3.- Transcriptomics
 ## 3.1- Feature Counting - Htseq
+Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
+
+![Nonassigned Attributes](https://github.com/user-attachments/assets/94b819cb-77cd-4182-a0bb-f38be552cdb6)
+The special assigned counters indicate _no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
 
 ## 3.2- Differential Expression Analysis - DESeq2
 ### 3.2.1- Principal Component Analysis (PCA)
+![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
 
 ### 3.2.2- Heatmap
+![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
 
 ### 3.2.3- Volcano Plot
+![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
