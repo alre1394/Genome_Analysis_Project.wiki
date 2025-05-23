@@ -15,6 +15,7 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below. Included are just the statistics for the paired reads that survived post-trimming as these are the only ones relevant for later processing:
 
 ![Summary Statistics for DNA reads](https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a)
+
 ![Summary DNA read statistics](https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0)
 
 
@@ -24,6 +25,7 @@ The individual sequence FastQC reports (not shown here) indicate that per base q
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
 ![Forward_RNA_example](https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38)
+
 ![Reverse_RNA_example](https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182)
 
 # 2.- Genomics
@@ -70,15 +72,18 @@ According to these results, Pilon was successfull in correcting a high number of
 Initial comparison of the polished genome assemblies against each other lead to the identification of a reverse orientation of some of the assemblies, which was further confirmed to be true for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
 
 ![act_REF_comp_R7](https://github.com/user-attachments/assets/9b798e96-b9a8-4a6c-aa61-dc7ed692666f)
+
 ![act_REF_comp_DV3](https://github.com/user-attachments/assets/8224dc49-b308-4205-b8f6-49bb626a0a53)
 
 Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
+
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant large scale structural rearrangements including a inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
+
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
 
@@ -105,15 +110,19 @@ The results generally coincide with the ones of obtained by the authors, in whic
 ## 3.1- Feature Counting - Htseq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
-![Nonassigned Attributes](https://github.com/user-attachments/assets/94b819cb-77cd-4182-a0bb-f38be552cdb6)
+![Nonassigned Attributes](https://github.com/user-attachments/assets/4f38e82f-4c5d-4540-b7c4-3c6d0eebe652)
+
 The special assigned counters indicate _no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
 
 ## 3.2- Differential Expression Analysis - DESeq2
 ### 3.2.1- Principal Component Analysis (PCA)
+
 ![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
 
 ### 3.2.2- Heatmap
+
 ![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
 
 ### 3.2.3- Volcano Plot
+
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
