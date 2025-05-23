@@ -86,7 +86,6 @@ The results of the ACT visualization are the following for the genome comparison
 
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
-
 ## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
@@ -115,6 +114,8 @@ Results of unassigned reads shows the number of features that could not be count
 The special assigned counters indicate _no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
 
 ## 3.2- Differential Expression Analysis - DESeq2
+The following plots showcase and aid to pinpoint the specific feature IDs that drive differential expression of RNA-seq data between strains. There are both comparisons included, between strains R7 vs HP126 and strains HP126 vs DV3.
+ 
 ### 3.2.1- Principal Component Analysis (PCA)
 
 ![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
