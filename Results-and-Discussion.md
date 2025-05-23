@@ -32,9 +32,8 @@ The main structural results of the assembled genomes can be seen in the followin
 
 ![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
 
-According to this results every assembly was highly contiguous, with largest contigs lengths and N50 values that covered almost the entirety of the total assembly length. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs and an N50 of 9,355,310
-
-Additionally, for each strain, there was a high average coverage, in general over 100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
+According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
+Additionally, the assembled genome of each strain showed high average coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
 
@@ -76,6 +75,7 @@ Initial comparison of the polished genome assemblies against each other lead to 
 Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
+Here results show similarities to the ones obtained by the authors. The HP126 mutant large scale structural rearrangements including a inversion and translocation of a long DNA sequence 
 
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 ![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
