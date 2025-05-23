@@ -117,13 +117,10 @@ The special assigned counters indicate _no feature_, when no RNA mapped reads co
 The following plots showcase and aid to pinpoint the specific feature IDs that drive differential expression of RNA-seq data between strains. There are both comparisons included, between strains R7 vs HP126 and strains HP126 vs DV3.
  
 ### 3.2.1- Principal Component Analysis (PCA)
-
 ![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
 
 ### 3.2.2- Heatmap
-
 ![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
 
 ### 3.2.3- Volcano Plot
-
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
