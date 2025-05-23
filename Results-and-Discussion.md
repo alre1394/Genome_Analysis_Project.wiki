@@ -119,8 +119,15 @@ The following plots showcase and aid to pinpoint the specific feature IDs that d
 ### 3.2.1- Principal Component Analysis (PCA)
 ![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
 
+As expected, samples coming from the same strain clustered together, and the log fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Therefore, the gene expression data is clearly different between strains.
+
+
 ### 3.2.2- Heatmap
+Next, a visual representation of the heatmap for differential expression analysis:
 ![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
 
+
+
 ### 3.2.3- Volcano Plot
+Finally, a scatterplot showing the dispersion of feature IDs
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
