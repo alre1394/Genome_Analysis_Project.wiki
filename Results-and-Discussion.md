@@ -12,10 +12,13 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 ![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
 
-A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below:
+A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below. Included are just the statistics for the paired reads that survived post-trimming as these are the only ones relevant for later processing:
+
+![Summary Statistics for DNA reads](https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a)
+![Summary DNA read statistics](https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0)
 
 
-As observed, the total sequence number was maintained after trimming, probably since the parameters for Trimmomatic were not stringent enough, which also would explain the lack of noticeable improvements to the quality statistics of most short DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and end of sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
+The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which also explains the lack of noticeable improvements to the quality statistics of most short DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and end of sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
 
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
