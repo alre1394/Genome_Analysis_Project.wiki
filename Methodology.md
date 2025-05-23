@@ -2,10 +2,12 @@
 
 ## 1.- Preprocessing of short Illumina reads
 * FastQC: Performed to asses the quality of short DNA and RNA Illumina reads before and after trimming
-* Trimmomatic: To trim adapters from raw reads. The parameters included were ILLUMINACLIP:/path/to/adapters, Although the LEADING and TRAILING parameters could be included to remove low quality base calls at the begining and end of sequences, respectively.
+* Trimmomatic: Trimming the original raw data to accelerate the annotation process, it involves the removal of adapters and low-quality base calls. The parameters specified were ILLUMINACLIP:/path/to/adapters.
 
 ## 2.- Genome Assembly, Evaluation and Annotation
-* FLYE was used to assemble the genomes of strains R7, HP126 and DV3
-* Genomes of _S. rimosus_ R7 and DV3 were flipped due to reverse orientation of their assemblies (observe PASTE LINK) 
-* Prokka Used for structural annotation of the three genomes, by using the mapped RNA reads (BWA output) and polished assemblies ()
-## 3.- 
+* Flye was used to assemble the genomes of strains R7, HP126 and DV3 with Nanopore long reads
+* Genomes of _S. rimosus_ R7 and DV3 were flipped due to reverse orientation of their assemblies. 
+* Prokka was used for structural annotation of the three genomes, by using the mapped RNA reads (BWA output) to the polished assemblies.
+## 3.- Transcriptomic Analysis
+Htseq was used specifying the parameters for --mode union, to consider the union of all sets of features that overlap a specific position, -f -bam to indicate
+
