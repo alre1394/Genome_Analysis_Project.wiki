@@ -114,21 +114,28 @@ Results of unassigned reads shows the number of features that could not be count
 The special assigned counters indicate _no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
 
 ## 3.2- Differential Expression Analysis - DESeq2
-The following plots showcase and aid to pinpoint the specific feature IDs that drive differential expression of RNA-seq data between strains. There are both comparisons included, between strains R7 vs HP126 and strains HP126 vs DV3.
+The following plots showcase and aud aid to pinpoint the specific feature IDs that drive differential expression of RNA-seq data between strains. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are included.
  
 ### 3.2.1- Principal Component Analysis (PCA)
+The PCA obtained when plotting the contribution of each sampled strain to the gene expression variance are the following:
+
 ![PCAplot](https://github.com/user-attachments/assets/d326bbc5-141c-43f1-ac89-d18a6a60c30c)
 
-As expected, samples coming from the same strain clustered together, and the log fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Therefore, the gene expression data is clearly different between strains.
+As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Therefore, the gene expression data is clearly different between strains.
 
 
 ### 3.2.2- Heatmap
-Next, a visual representation of the heatmap for differential expression analysis:
+Next, a visual representation of the heatmap demonstrates the change in gene expression for the multiple features identified. The comparison between strain R7 and HP126 is shown in the following graph:
+
 ![heatMap](https://github.com/user-attachments/assets/78a78928-71ac-4acb-acec-1cf314172e43)
+
+According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. Fromt his portion of clustered gene, a great number remained unchanged for strain R7 while a small portion was upregulated. Contrarily, 
+
+Meanwhile, comparisons between strain DV3 and HP126 produced the following resulting HeatMap:
 
 
 
 ### 3.2.3- Volcano Plot
 Finally, a scatterplot showing the dispersion of feature IDs
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
-In the plot, the most significant feature IDs are present higher up on the y-axis. From these ones, the feature IDs that are highly expressed in HP126 significantly more than in R7 are BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362 at the left side of the center axis. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
+In the plot, the most significant feature IDs are present higher up on the y-axis. From these ones, the feature IDs that are highly expressed in HP126 significantly more than in R7 are the ones with negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
