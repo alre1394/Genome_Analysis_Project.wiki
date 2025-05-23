@@ -131,4 +131,4 @@ Next, a visual representation of the heatmap for differential expression analysi
 ### 3.2.3- Volcano Plot
 Finally, a scatterplot showing the dispersion of feature IDs
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
-In the plot the most significant feature IDs are present in the bottom, higher values of the y-axis, where downregulation seems to be highly expressed in HP126 significantly more than in R7 are BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, BOCGMJEH_00362, while the ones highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058, BOCGMJEH_05061. 
+In the plot, the most significant feature IDs are present higher up on the y-axis. From these ones, the feature IDs that are highly expressed in HP126 significantly more than in R7 are BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362 at the left side of the center axis. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
