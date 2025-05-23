@@ -39,7 +39,7 @@ Additionally, the assembled genome of each strain showed high average coverage, 
 
 ## 2.2- Polishing of Genome Assemblies - Pilon
 
-Pilon aims to correct misassemblies and fill gaps in long-read assemblies, mapped file of short Illumina reads. For each strain, the reported corrections from lengthier to shorter contig were the following:
+Pilon aims to correct misassemblies and fill gaps in long-read assemblies, by using the mapped assembly with short Illumina reads. For each strain, the reported corrections from lengthier to shorter contig were the following:
 
 R7:
 * Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
@@ -131,3 +131,4 @@ Next, a visual representation of the heatmap for differential expression analysi
 ### 3.2.3- Volcano Plot
 Finally, a scatterplot showing the dispersion of feature IDs
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
+In the plot the most significant feature IDs are present in the bottom, higher values of the y-axis, where downregulation seems to be highly expressed in HP126 significantly more than in R7 are BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, BOCGMJEH_00362, while the ones highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058, BOCGMJEH_05061. 
