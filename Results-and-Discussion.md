@@ -137,9 +137,9 @@ Meanwhile, comparisons between strain DV3 and HP126 produced the following resul
 ![heatMap_DV3_HP126](https://github.com/user-attachments/assets/b7bd2d35-c089-406e-8265-4dc1b37abd53)
 
 ### 3.2.3- Volcano Plot
-Finally, a scatterplot showing the dispersion of feature IDs
+Finally, a scatterplot showing the dispersion of feature IDs across a log-fold change axis for the comparisons of strain R7 and HP126 is the following:
 ![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
-In the plot, the most significant feature IDs are present higher up on the y-axis. From these ones, the feature IDs that are highly expressed in HP126 significantly more than in R7 are the ones with negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
+In the plot, the most significant feature IDs are present higher up on the y-axis. From these, the feature IDs that are highly expressed in HP126 significantly more than in R7 are the ones with negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
 Differential gene expression between strain DV3 and HP126 produced the following volcano plot:
 ![VolcanoPlot_DV3_HP126](https://github.com/user-attachments/assets/6215a094-6c3d-42be-b3f9-4ab8cca808ac)
 Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
