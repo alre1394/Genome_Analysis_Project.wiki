@@ -69,7 +69,7 @@ Total of 59 contig continuity corrections without changing contig number.
 According to these results, Pilon was successfull in correcting a high number of small structural variants within the contigs of each assembled genome without altering the structure of the contigs.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
-Initial comparison of the polished genome assemblies against each other lead to the identification of a reverse orientation of some of the assemblies, which was further confirmed to be true for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
+After performing a visual inspection of the initial comparisons between the polished genome assemblies of strains R7 and DV3 against the polished assembly of strain HP126, a discordance in the genome orientations was identified, which was further confirmed by performing nucleotide-level homol for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
 
 ![act_REF_comp_R7](https://github.com/user-attachments/assets/9b798e96-b9a8-4a6c-aa61-dc7ed692666f)
 
