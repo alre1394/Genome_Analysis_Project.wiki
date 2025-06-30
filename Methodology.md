@@ -7,7 +7,7 @@
 ## 2.- Genome Assembly, Evaluation and Annotation
 * Flye was used to assemble the genomes of strains R7, HP126 and DV3 with Nanopore long reads and standard parameters.
 * Polishing with Pilon by using the mapped DNA bam files with short Illumina DNA reads as input to identify inconsistencies and contradictory information.
-* Comparing each genome through a sequence alignment tool BLASTN and visualizing the comparisons with ACT.
+* Comparing polished assemblies to the reference genomes through BLASTN, sequence alignment tool, and visualizing the output comparisons with ACT.
 * Genomes of _S. rimosus_ R7 and DV3 were flipped due to reverse orientation of their assemblies with SeqIO in Biopython.
 * Prokka was used for structural annotation of the three genomes, by using the mapped RNA reads (BWA output) to the polished assemblies. Additional parameters specified in the code to fine tune the annotation were were --proteins, which allows the inclusion of a curated reference of protein sequences of _S. rimosus_ ATCC 10970, --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos which specify respectively the bacterial kingdom, the genus, species and Gram type of the bacterial species used.
 ## 3.- Transcriptomic Analysis
