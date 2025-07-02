@@ -106,11 +106,11 @@ In general duplication rates were low (~ 1) for both the unpolished and polished
 
 As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being highly effective in reducing the amount of indels present in the initial assemblies.
 
-## 2.5- Structural Annotation - PROKKA
-Structural annotation of the polished genomes was performed for the three strains with the following results:
+## 2.5- Structural Annotation
+Structural annotation of the polished genomes was performed for the three strains using Prokka leading to the following results:
 
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef)
-The results generally coincide with the ones of obtained by the authors, in which a total of 8365 open reading frames were found
+The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
 # 3.- Transcriptomics
 ## 3.1- Feature Counting - Htseq
@@ -138,9 +138,9 @@ Next, a visual representation of the heatmap demonstrates the change in gene exp
 
 ![heatMap_R7_HP126](https://github.com/user-attachments/assets/f80afe7a-7938-499b-af0f-9b1d506bea2d)
 
-According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. Fromt his portion of clustered gene, a great number remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all the samples of strain R7.
+According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
 
-Meanwhile, comparisons between strain DV3 and HP126 produced the following resulting HeatMap:
+Next, comparisons between strain DV3 and HP126 produced the following heatmap:
 ![heatMap_DV3_HP126](https://github.com/user-attachments/assets/b7bd2d35-c089-406e-8265-4dc1b37abd53)
 
 ### 3.2.3- Volcano Plot
