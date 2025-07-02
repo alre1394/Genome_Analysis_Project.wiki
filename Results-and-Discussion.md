@@ -77,7 +77,10 @@ As shown in Figures x and x, an initial visual inspection revealed a discordance
 ![act_REF_comp_DV3](https://github.com/user-attachments/assets/8224dc49-b308-4205-b8f6-49bb626a0a53)
 
 In order to identify which strains produced inverted genomes assemblies, further comparisons were carried out between the polished assembly and raw reference genome assembly (provided by the original research article) of each strain. The results are observed in Figures x, x and x.
- 
+
+![act_REF_R7](https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4)
+![act_REF_HP126](https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359)
+![act_REF_DV3](https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98)
 
 Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
 The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
