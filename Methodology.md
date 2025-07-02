@@ -1,14 +1,14 @@
 # Step-by-step 
 
 ## 1.- Preprocessing of short Illumina reads
-* FastQC: Performed to assess the quality of the short DNA and RNA Illumina reads before and after trimming. No specific parameters were included for this analysis more than naming the input and output files.
+* FastQC was used to assess the quality of the short DNA and RNA Illumina reads before and after trimming. No specific parameters were included for the analysis other than naming the input and output files.
 * Trimmomatic was used to trim the original raw data and improve the quality of the reads for downstream analyses, such as genome assembly and annotation. It involves the removal of adapters and low-quality base calls. The parameters specified were ILLUMINACLIP:/path/to/adapters and MINLEN of 100 and 36 for DNA and RNA respectively, in order to remove sequences with number of bases equal or lower than these thresholds.
 
 ## 2.- Genome Assembly, Evaluation and Annotation
 * Flye was used to assemble the genomes of strains R7, HP126 and DV3 with Nanopore long reads and standard parameters.
 * BWA was used to create mapped BAM files of the short DNA Illumina reads, while samtools was used to convert the SAM file to a BAM format, as well as to sort and index it.
 * Pilon was used to polish the long read genome assemblies with the mapped DNA BAM files to identify inconsistencies and contradictory information.
-* BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126, while ACT was used to visualize the output text files and determine key structural similarities and difference between the genomes of each strain.
+* BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126, while the Artemis Comparison Tool was used to visualize the output text files and determine key structural similarities and difference between the genomes of each strain.
 * SeqIO tools from Biopython was to used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. THe script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
 * Quast was used to evaluate the unpolished and polished genome assemblies of the three strains.
 * Prokka was used for structural annotation of the three genomes, by using the mapped RNA reads (BWA output) to the polished assemblies. The parameters specified to fine tune the annotation are the following: --proteins, to include a curated reference of protein sequences as reference, in this case the one of _S. rimosus_ ATCC 10970, --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos which specify respectively the bacterial kingdom, the genus, species and Gram type of the bacterial species used.
