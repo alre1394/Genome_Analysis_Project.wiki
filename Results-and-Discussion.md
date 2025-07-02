@@ -37,9 +37,9 @@ The main structural results of the assembled genomes can be seen in the followin
 According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
 Additionally, the assembled genome of each strain showed high average coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
 
-## 2.2- Polishing of Genome Assemblies - Pilon
+## 2.2- Polishing of Genome Assemblies
 
-Pilon aims to correct misassemblies and fill gaps in long-read assemblies, by using the mapped assembly with short Illumina reads. For each strain, the reported corrections from lengthier to shorter contig were the following:
+Pilon aims to correct misassemblies and fill gaps in long-read assemblies by using the mapped assembly with short Illumina reads. For each strain, the reported corrections from lengthier to shorter contig were the following:
 
 R7:
 * Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
@@ -66,10 +66,11 @@ DV3
 Total 4208 small scale structural variant corrections, including 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
 Total of 59 contig continuity corrections without changing contig number.
 
-According to these results, Pilon was successfull in correcting a high number of small structural variants within the contigs of each assembled genome without altering the structure of the contigs.
+According to these results, Pilon was successful in correcting many small structural variants for each genome without altering the structure of the contigs.
  
-## 2.3- Genome Comparison and Visualization - BLASTN and ACT tool
-After performing a visual inspection of the initial comparisons between the polished genome assemblies of strains R7 and DV3 against the polished assembly of strain HP126, a discordance in the genome orientations was identified, which was further confirmed by performing nucleotide-level homol for strains R7 and DV3 when comparing their unpolished assemblies with their respective reference genomes. This is visible in the following ACT diagrams:
+## 2.3- Genome Comparison and Visualization
+Sequence alignments were carried out between the polished genome assemblies between strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
+As shown in Figures x and x, an initial visual inspection revealed a discordance in the genome orientations as the alignments appeared inverted. This was further confirmed by carrying out comparisons between the polished assembly and raw reference genome assembly (provided by the original research article) for each strain, observed in Figures x and x
 
 ![act_REF_comp_R7](https://github.com/user-attachments/assets/9b798e96-b9a8-4a6c-aa61-dc7ed692666f)
 
@@ -80,7 +81,7 @@ The results of the ACT visualization are the following for the genome comparison
 
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
 
-Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including a inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
+Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
 The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
 
