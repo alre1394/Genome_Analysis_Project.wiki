@@ -6,7 +6,7 @@
 
 ## 2.- Genome Assembly, Evaluation and Annotation
 * Flye was used to assemble the genomes of strains R7, HP126 and DV3 with Nanopore long reads and standard parameters.
-* BWA was used to create mapped BAM files of the short DNA Illumina reads, while samtools was used to convert BAM files to SAM format, as well as to sort and index them.
+* BWA was used to create mapped BAM files of the short DNA Illumina reads, while samtools was used to convert the SAM file to a BAM format, as well as to sort and index it.
 * Pilon was used to polish the long read genome assemblies with the mapped DNA BAM files to identify inconsistencies and contradictory information.
 * BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126, while ACT was used to visualize the output text files and determine key structural similarities and difference between the genomes of each strain.
 * SeqIO tools from Biopython was to used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. THe script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
