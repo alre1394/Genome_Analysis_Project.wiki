@@ -10,12 +10,15 @@ Regarding the FastQC analytics of DNA sequences prior to trimming, all three str
 
 Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). Again the per base sequence quality plot of strain R7 was the following:
 
-![R7_reverse_Seq_Quality](https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1)
+<img src="https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1" width=75% height=75%>
 
 A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below. Included are just the statistics for the paired reads that survived post-trimming as these are the only ones relevant for later processing:
 
+<img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
+
 ![Summary Statistics for DNA reads](https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a)
 
+<img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 ![Summary DNA read statistics](https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0)
 
 
