@@ -75,22 +75,19 @@ Initial visual inspection revealed a discordance in the genome orientations as t
 ![R7_HP126_unflipped](https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1)
 ![DV3_HP126_unflipped](https://github.com/user-attachments/assets/e1d962c8-b7e4-4c06-8f99-679db86d2844)
 
-In order to identify which strains produced inverted genomes assemblies, further comparisons were carried out between the polished assembly and raw reference genome assembly (provided by the original research article) of each strain. The results are observed in Figures x, x and x.
+In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures x, x and x.
 
 ![act_REF_R7](https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4)
 ![act_REF_HP126](https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359)
 ![act_REF_DV3](https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98)
 
-Once polished genomes of strains R7 and DV3 were flipped, further comparisons were carried out between the flipped genome of strain R7 and DV3, against the unflipped genome of HP126.
-The results of the ACT visualization are the following for the genome comparison of strains R7 and HP126.
+As shown by the ACT visualizations, the _de novo_ genome assemblies of strains R7 and DV3 were inverted and therefore reversed through SEQio tools. 
+Finally, sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following ACT results:
 
 ![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
+![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
-
-The results of the ACT visualization are the following for the genome comparison of strains DV3 and HP126.
-
-![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
 
 ## 2.4- Assembly Evaluation - Quast
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
