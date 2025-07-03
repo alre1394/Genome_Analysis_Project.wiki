@@ -70,7 +70,7 @@ According to these results, Pilon was successful in correcting many small struct
  
 ## 2.3- Genome Comparison and Visualization
 Sequence alignments were carried out between the polished genome assemblies between strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
-As shown in Figures x and x, an initial visual inspection revealed a discordance in the genome orientations as the alignments appeared inverted.
+Initial visual inspection revealed a discordance in the genome orientations as the alignments appeared inverted, as shown in Figures x and x.
 
 ![act_REF_comp_R7](https://github.com/user-attachments/assets/9b798e96-b9a8-4a6c-aa61-dc7ed692666f)
 
