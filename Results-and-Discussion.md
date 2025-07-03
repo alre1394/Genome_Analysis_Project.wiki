@@ -1,7 +1,7 @@
 
 ***
 ## 1.- Preprocessing of short DNA and RNA Illumina reads
-## 1.1- FastQC pre- and post-trimming
+## 1.1- Quality control of short reads pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
 Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown below in figure 1
@@ -27,8 +27,8 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
 
-## 2.- Genomics
-## 2.1- _De Novo_ Genome Assembly - Flye
+## 2.- Genomic analyses
+## 2.1- _De Novo_ Genome Assembly
 The main statistics of the assembled genomes can be seen in the following table:
 
 <img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
@@ -36,9 +36,9 @@ The main statistics of the assembled genomes can be seen in the following table:
 According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
 Additionally, the assembled genome of each strain showed high average coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
 
-## 2.2- Polishing of Genome Assemblies
+## 2.2- Assembly Polishing
 
-Pilon aims to correct misassemblies and fill gaps in long-read assemblies by using the mapped assembly with short Illumina reads. For each strain, the reported corrections from lengthier to shorter contig were the following:
+The Pilon software aims to correct misassemblies by filling gaps in long-read assemblies and overlapping a mapped alignment obtained with short Illumina reads. For each strain, the corrections from lengthier to shorter contig were the following:
 
 R7:
 * Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
@@ -68,8 +68,8 @@ Total of 59 contig continuity corrections without changing contig number.
 According to these results, Pilon was successful in correcting many small structural variants for each genome without altering the structure of the contigs.
  
 ## 2.3- Genome Comparison and Visualization
-Sequence alignments were carried out between the polished genome assemblies between strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
-Initial visual inspection revealed a discordance in the genome orientations as the alignments appeared inverted, as shown in Figures x and x.
+Sequence alignments were carried out between the polished genome assemblies of strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
+Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures x and x.
 
 ![R7_HP126_unflipped](https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1)
 ![DV3_HP126_unflipped](https://github.com/user-attachments/assets/e1d962c8-b7e4-4c06-8f99-679db86d2844)
