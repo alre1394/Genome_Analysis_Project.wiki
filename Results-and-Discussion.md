@@ -16,26 +16,22 @@ A summary table with the basic quality statistics of DNA reads pre- and post-tri
 
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
-![Summary Statistics for DNA reads](https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a)
-
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
-![Summary DNA read statistics](https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0)
-
 
 The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which also explains the lack of noticeable improvements to the quality statistics of most short DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and end of sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
 
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
-![Forward_RNA_example](https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38)
+<img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=75% height=75%>
 
-![Reverse_RNA_example](https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182)
+<img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
 
 ## 2.- Genomics
 ## 2.1- _De Novo_ Genome Assembly - Flye
-The main structural results of the assembled genomes can be seen in the following table:
+The main statistics of the assembled genomes can be seen in the following table:
 
-![Summary Table](https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6)
+<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
 
 According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
 Additionally, the assembled genome of each strain showed high average coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. This further supports that the assemblies are of high accuracy and reliable for further analysis.
