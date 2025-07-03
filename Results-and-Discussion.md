@@ -1,7 +1,7 @@
 
 ***
 ## 1.- Preprocessing of short DNA and RNA Illumina reads
-## 1.1- FastQC results with and without trimming
+## 1.1- FastQC pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
 Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown below in figure 1
