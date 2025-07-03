@@ -1,6 +1,6 @@
 
 ***
-# 1.- Preprocessing of short DNA and RNA Illumina reads
+## 1.- Preprocessing of short DNA and RNA Illumina reads
 ## 1.1- FastQC results with and without trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
@@ -28,7 +28,7 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 ![Reverse_RNA_example](https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182)
 
-# 2.- Genomics
+## 2.- Genomics
 ## 2.1- _De Novo_ Genome Assembly - Flye
 The main structural results of the assembled genomes can be seen in the following table:
 
@@ -112,7 +112,7 @@ Structural annotation of the polished genomes was performed for the three strain
 ![Number of genomic Features per genome](https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef)
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
-# 3.- Transcriptomics
+## 3.- Transcriptomics
 ## 3.1- Feature Counting - Htseq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
