@@ -76,72 +76,75 @@ Initial visual inspection revealed that some assemblies had inverted orientation
 
 In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures x, x and x.
 
-![act_REF_R7](https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4)
-![act_REF_HP126](https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359)
-![act_REF_DV3](https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98)
+<img src="https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98" width=75% height=75%>
 
 As shown by the ACT visualizations, the _de novo_ genome assemblies of strains R7 and DV3 were inverted and therefore reversed through SEQio tools. 
 Finally, sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following ACT results:
 
-![act_comp_R7_flipped_HP126](https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd)
-![act_comp_DV3_flipped_HP126](https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295)
+<img src="https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295" width=75% height=75%>
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
-## 2.4- Assembly Evaluation - Quast
+## 2.4- Assembly Evaluation
 Comparisons of the unpolished and polished assemblies with the reference produced the following results:
 
-![Quast Summary Evaluation Report](https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33)
+<img src="https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33" width=75% height=75%>
 
 In general duplication rates were low (~ 1) for both the unpolished and polished assemblies of every strain, indicating that there is low redundancy in the assemblies, which is also a product of Pilon properly correcting inconsistencies in the assemblies without major changes in contig structure. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. 
 
-![Quast Mismatch Statistics Summary](https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3)
+<img src="https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3" width=75% height=75%>
 
 * Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3).
 
-As observed in the table, assembly polishing reduced both mismatch and indel rate per 100 kbs for all genomes, being highly effective in reducing the amount of indels present in the initial assemblies.
+As observed in the table, assembly polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels.
 
 ## 2.5- Structural Annotation
 Structural annotation of the polished genomes was performed for the three strains using Prokka leading to the following results:
 
-![Number of genomic Features per genome](https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef)
+<img src="https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef" width=75% height=75%>
+
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
 ## 3.- Transcriptomics
 ## 3.1- Feature Counting - Htseq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
-![Nonassigned Attributes](https://github.com/user-attachments/assets/4f38e82f-4c5d-4540-b7c4-3c6d0eebe652)
+<img src="https://github.com/user-attachments/assets/4f38e82f-4c5d-4540-b7c4-3c6d0eebe652" width=75% height=75%>
 
-The special assigned counters indicate _no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
+The special nonassigned counters are_no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
 
-## 3.2- Differential Expression Analysis - DESeq2
-The following plots showcase and aud aid to pinpoint the specific feature IDs that drive differential expression of RNA-seq data between strains. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are included.
+## 3.2- Differential Expression Analysis
+Analyzing the RNA-seq data through DESeq2 reveals the specific features that drive differential expression between strains among the three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
  
 ### 3.2.1- Principal Component Analysis (PCA)
-The PCA obtained when plotting the contribution of each sampled strain to the gene expression variance are the following:
+Three samples per strain were used in the PCA comparisons. The plots reduce the multidimensional log-fold2 gene expression data into simplified linear expression, that capture the weight ofthat reveal how much gene expression variance is captured gene expression variance. Results for both comparisons are observed in Figures X and X below.
 
-![PCAplot_R7_HP126](https://github.com/user-attachments/assets/4b2fc62b-e209-48e8-83d8-76ca6fb140a7)
+<img src="https://github.com/user-attachments/assets/4b2fc62b-e209-48e8-83d8-76ca6fb140a7" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/6ae2d17c-ebdc-43ac-97aa-cae9f4e9b1cf" width=75% height=75%>
 
-
-As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed almost equally to explaining the variation in the data, corresponding to PC1 which captures 95% of the data variance. Although R7 samples are scattered across PC2 axis this line up in the same PC1 values (~ 20). Therefore, the gene expression data is clearly different between strains.
-
-![PCAplot_DV3_HP126](https://github.com/user-attachments/assets/6ae2d17c-ebdc-43ac-97aa-cae9f4e9b1cf)
+As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed equally but in different to explaining the variation in the data, corresponding to PC1 which captures 95% of the variation in gene expression. Although R7 samples are scattered across PC2 axis this line up in the same PC1 values (~ 20). Across PC2 , the gene expression data is clearly different between strains.
 
 ### 3.2.2- Heatmap
-Next, a visual representation of the heatmap demonstrates the change in gene expression for the multiple features identified. The comparison between strain R7 and HP126 is shown in the following graph:
+Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The results of both differential expression analyses is shown in Figures X and X.
 
-![heatMap_R7_HP126](https://github.com/user-attachments/assets/f80afe7a-7938-499b-af0f-9b1d506bea2d)
+<img src="https://github.com/user-attachments/assets/f80afe7a-7938-499b-af0f-9b1d506bea2d" width=75% height=75%>
+<img src="https://github.com/user-attachments/assets/b7bd2d35-c089-406e-8265-4dc1b37abd53" width=75% height=75%>
 
 According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
 
-Next, comparisons between strain DV3 and HP126 produced the following heatmap:
-![heatMap_DV3_HP126](https://github.com/user-attachments/assets/b7bd2d35-c089-406e-8265-4dc1b37abd53)
 
 ### 3.2.3- Volcano Plot
-Finally, a scatterplot showing the dispersion of feature IDs across a log-fold change axis for the comparisons of strain R7 and HP126 is the following:
-![VolcanoPlot_R7_HP126](https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6)
+Finally, the volcano plots provide a visual representation of feature ID dispersion across a log-fold change axis for the comparisons of strain R7 and HP126 is the following.
+
+<img src="https://github.com/user-attachments/assets/0de6ea0a-a809-44b3-9ad4-a84f7a4305c6" width=75% height=75%>
+
 In the plot, the most significant feature IDs are present higher up on the y-axis. From these, the feature IDs that are highly expressed in HP126 significantly more than in R7 are the ones with negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_04906, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061.
-Differential gene expression between strain DV3 and HP126 produced the following volcano plot:
-![VolcanoPlot_DV3_HP126](https://github.com/user-attachments/assets/6215a094-6c3d-42be-b3f9-4ab8cca808ac)
+
+Differential gene expression between strain DV3 and HP126 produced the following volcano plot.
+
+<img src="https://github.com/user-attachments/assets/6215a094-6c3d-42be-b3f9-4ab8cca808ac" width=75% height=75%>
+
 Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
