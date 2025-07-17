@@ -6,20 +6,20 @@ Quality control of the short DNA and RNA sequences was carried out through FastQ
 ### DNA reads
 Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown below in figure 1
 
-####Figure 1:
+#### Figure 1:
 <img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=75% height=75%>
 
 Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). Again the per base sequence quality plot of strain R7 was the following:
 
-####Figure 2:
+#### Figure 2:
 <img src="https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1" width=75% height=75%>
 
 A summary table with the basic quality statistics of DNA reads pre- and post-trimming is shown below. Included are just the statistics for the paired reads that survived post-trimming as these are the only ones relevant for later processing:
 
-####Figure 3:
+#### Figure 3:
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
-####Figure 4:
+#### Figure 4:
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 
 The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which also explains the lack of noticeable improvements to the quality statistics of most short DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and end of sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
