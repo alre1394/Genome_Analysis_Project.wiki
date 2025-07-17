@@ -1,7 +1,7 @@
 
 ***
-## 1.- Preprocessing of short DNA and RNA Illumina reads
-## 1.1- Quality control of short reads pre- and post-trimming
+# 1.- Preprocessing of short Illumina reads
+## 1.1- Quality control pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
 Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown below in figure 1
@@ -27,7 +27,7 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
 
-## 2.- Genomic analyses
+# 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly
 The main statistics of the assembled genomes can be seen in the following table:
 
@@ -108,7 +108,7 @@ Structural annotation of the polished genomes was performed for the three strain
 
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
-## 3.- Transcriptomics
+# 3.- Transcriptomic Analyses
 ## 3.1- Feature Counting - Htseq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
