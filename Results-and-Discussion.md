@@ -16,10 +16,10 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
 
-#### Figure 3:
+**Figure 3:**
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
-#### Figure 4:
+**Figure 4:**
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 
 The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
@@ -27,16 +27,17 @@ The individual sequence FastQC reports (not shown here) indicate that per base q
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
-#### Figure 5:
+**Figure 5:**
 <img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=75% height=75%>
 
-#### Figure 6:
+**Figure 6:**
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
 
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly
 The main statistics of the assembled genomes can be seen in the following table:
-####Figure 7:
+
+**Figure 7:**
 <img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
 
 According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
@@ -77,13 +78,14 @@ According to these results, Pilon was successful in correcting many small struct
 Sequence alignments were carried out between the polished genome assemblies of strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
 Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures x and x.
 
-####Figure 8:
+**Figure 8:**
 ![R7_HP126_unflipped](https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1)
-####Figure 9:
+**Figure 9:**
 ![DV3_HP126_unflipped](https://github.com/user-attachments/assets/e1d962c8-b7e4-4c06-8f99-679db86d2844)
 
 In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures x, x and x.
 
+**Figure 10:**
 <img src="https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4" width=75% height=75%>
 <img src="https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359" width=75% height=75%>
 <img src="https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98" width=75% height=75%>
