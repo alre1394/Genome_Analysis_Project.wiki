@@ -4,17 +4,17 @@
 ## 1.1- Quality control pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
-Regarding the FastQC analytics of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown below in figure 1
+Regarding the quality check of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown in figure 1.
 
 **Figure 1: Per base sequence quality plot of the forward DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=75% height=75%>
 
-Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). Again the per base sequence quality plot of strain R7 was the following:
+Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). As an example, the per base sequence quality plot of strain R7 is shown in figure 2.
 
 **Figure 2: Per base sequence quality plot of the reverse DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1" width=75% height=75%>
 
-A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include just include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
+A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
 
 #### Figure 3:
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
