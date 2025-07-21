@@ -27,9 +27,10 @@ The individual sequence FastQC reports (not shown here) indicate that per base q
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
-####Figure 5:
+#### Figure 5:
 <img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=75% height=75%>
-####Figure 6:
+
+#### Figure 6:
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
 
 # 2.- Genomic analyses
