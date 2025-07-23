@@ -16,7 +16,7 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
 
-**Figure 3:**
+**Figure 3: Summary of sequence statistics pre-trimming**
 
 | _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
 | ------------------- | ------------- | --------------- | ---- | --------------- |
@@ -29,7 +29,7 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
-**Figure 4:**
+**Figure 4: Summary of sequence statistics post-trimming**
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 
 The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
