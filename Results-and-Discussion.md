@@ -18,12 +18,14 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 
 **Figure 3:**
 
-| _S. rimosus_ strain | Sequence ID | Total Sequences | % GC |
-| ------------------- | ----------- | --------------- | ---- |
-| R7                  | SRR24413071_1| --------------- | ---- |
-|                     | SRR24413071_2| --------------- | ---- |
-| HP126               | ----------- | --------------- | ---- |
-| DV3                 | ----------- | --------------- | ---- |
+| _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
+| ------------------- | ------------- | --------------- | ---- | --------------- |
+|          R7         | SRR24413071_1 |    1,433,028    |  71  |     100-300     |
+|                     | SRR24413071_2 |    1,433,028    |  72  |     100-300     |
+|         HP126       | SRR24413065_1 |    1,183,170    |  71  |     100-300     |
+|                     | SRR24413065_2 |    1,183,170    |  72  |     100-300     |
+|          DV3        | SRR24413080_1 |    1,073,650    |  72  |     100-300     |
+|                     | SRR24413080_2 |    1,073,650    |  72  |     100-300     |
 
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
