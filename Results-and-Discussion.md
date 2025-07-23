@@ -19,9 +19,9 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 **Figure 3:**
 
 | _S. rimosus_ strain | Sequence ID | Total Sequences | % GC |
-| R7 | ------------- | | _S. rimosus_ strain  | Sequence ID |
-| HP126  | Content Cell  |
-| DV3  | Content Cell  |
+| R7                  | ----------- | --------------- | ---- |
+| HP126               | ----------- | --------------- | ---- |
+| DV3                 | ----------- | --------------- | ---- |
 
 <img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
 
