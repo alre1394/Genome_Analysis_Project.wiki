@@ -18,25 +18,25 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 
 **Figure 3: Summary of DNA sequence statistics pre-trimming**
 
-| _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
-| ------------------- | ------------- | --------------- | ---- | --------------- |
-|          R7         | SRR24413071_1 |    1,433,028    |  71  |     100-300     |
-|                     | SRR24413071_2 |    1,433,028    |  72  |     100-300     |
-|         HP126       | SRR24413065_1 |    1,183,170    |  71  |     100-300     |
-|                     | SRR24413065_2 |    1,183,170    |  72  |     100-300     |
-|          DV3        | SRR24413080_1 |    1,073,650    |  72  |     100-300     |
-|                     | SRR24413080_2 |    1,073,650    |  72  |     100-300     |
+| _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length (bp) |
+| ------------------- | ------------- | --------------- | ---- | -------------------- |
+|          R7         | SRR24413071_1 |    1,433,028    |  71  |        100-300       |
+|                     | SRR24413071_2 |    1,433,028    |  72  |        100-300       |
+|         HP126       | SRR24413065_1 |    1,183,170    |  71  |        100-300       |
+|                     | SRR24413065_2 |    1,183,170    |  72  |        100-300       |
+|          DV3        | SRR24413080_1 |    1,073,650    |  72  |        100-300       |
+|                     | SRR24413080_2 |    1,073,650    |  72  |        100-300       |
 
 **Figure 4: Summary of DNA sequence statistics post-trimming**
 
-| _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
-| ------------------- | ------------- | --------------- | ---- | --------------- |
-|          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |     100-300     |
-|                     | SRR24413071_reverse_paired |    1,387,404    |  72  |     100-300     |
-|         HP126       | SRR24413065_forward_paired |    1,150,059    |  71  |     100-300     |
-|                     | SRR24413065_reverse_paired |    1,150,059    |  72  |     100-300     |
-|          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |     100-300     |
-|                     | SRR24413080_reverse_paired |    1,039,260    |  72  |     100-300     |
+| _S. rimosus_ strain |          Sequence ID       | Total Sequences | % GC | Sequence Length (bp) |
+| ------------------- | -------------------------- | --------------- | ---- | -------------------- |
+|          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |        100-300       |
+|                     | SRR24413071_reverse_paired |    1,387,404    |  72  |        100-300       |
+|         HP126       | SRR24413065_forward_paired |    1,150,059    |  71  |        100-300       |
+|                     | SRR24413065_reverse_paired |    1,150,059    |  72  |        100-300       |
+|          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
+|                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
 
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 
