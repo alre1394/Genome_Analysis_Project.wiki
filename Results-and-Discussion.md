@@ -38,9 +38,9 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 |          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
 |                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
 
-<img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
-
 The FastQC reports for each individual sequence (not shown here) indicate that per base quality scores was almost unchanged after trimming. Particularly the per sequence quality score distribution showed that the largest amount of reads had an average quality of 32 or above, represented by its Phred score. A representation of this is shown in figure xx. 
+
+
 Meanwhile, tables 1 and 2, shows that the total sequence length for each read was almost similar, and above 1,000,000, after trimming, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
 
 ### RNA reads
