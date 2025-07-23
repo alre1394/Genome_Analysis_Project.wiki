@@ -20,7 +20,8 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 
 | _S. rimosus_ strain | Sequence ID | Total Sequences | % GC |
 | ------------------- | ----------- | --------------- | ---- |
-| R7                  | ----------- | --------------- | ---- |
+| R7                  | SRR24413071_1| --------------- | ---- |
+|                     | SRR24413071_2| --------------- | ---- |
 | HP126               | ----------- | --------------- | ---- |
 | DV3                 | ----------- | --------------- | ---- |
 
