@@ -16,7 +16,7 @@ Moreover, all three strains produced lower quality plots for the reverse DNA seq
 
 A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
 
-**Figure 3: Summary of sequence statistics pre-trimming**
+**Figure 3: Summary of DNA sequence statistics pre-trimming**
 
 | _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
 | ------------------- | ------------- | --------------- | ---- | --------------- |
@@ -27,12 +27,21 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 |          DV3        | SRR24413080_1 |    1,073,650    |  72  |     100-300     |
 |                     | SRR24413080_2 |    1,073,650    |  72  |     100-300     |
 
-<img src="https://github.com/user-attachments/assets/2bff98ef-687f-4c3c-b285-5ab5cbb0727a" width=75% height=75%>
+**Figure 4: Summary of DNA sequence statistics post-trimming**
 
-**Figure 4: Summary of sequence statistics post-trimming**
+| _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length |
+| ------------------- | ------------- | --------------- | ---- | --------------- |
+|          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |     100-300     |
+|                     | SRR24413071_reverse_paired |    1,387,404    |  72  |     100-300     |
+|         HP126       | SRR24413065_forward_paired |    1,150,059    |  71  |     100-300     |
+|                     | SRR24413065_reverse_paired |    1,150,059    |  72  |     100-300     |
+|          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |     100-300     |
+|                     | SRR24413080_reverse_paired |    1,039,260    |  72  |     100-300     |
+
 <img src="https://github.com/user-attachments/assets/087b838e-63eb-4641-95a1-87b92ec5b0c0" width=75% height=75%>
 
-The individual sequence FastQC reports (not shown here) indicate that per base quality scores of every read was almost unchanged after trimming. Similarly, the previous table shows that total sequence length for each read was maintained after the preprocessing, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
+The FastQC reports for each individual sequence (not shown here) indicate that per base quality scores was almost unchanged after trimming. Particularly the per sequence quality score distribution showed that the largest amount of reads had an average quality of 32 or above, represented by its Phred score. A representation of this is shown in figure xx. 
+Meanwhile, tables 1 and 2, shows that the total sequence length for each read was almost similar, and above 1,000,000, after trimming, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
 
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
