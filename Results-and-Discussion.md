@@ -4,19 +4,23 @@
 ## 1.1- Quality control pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
-Regarding the quality check of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). The per base sequence quality plot of strain R7 is shown in figure 1.
+Regarding the quality check of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read (214th bp <), specifically at the tails, showed a distribution of quality scores that fell on the lower scoring interval (< Q20). The per base sequence quality plot for the forwards and reverse reads of strain R7 can be used as examples and are shown in figure 1 and 2.
 
 **Figure 1: Per base sequence quality plot of the forward DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=50% height=50%>
 
-Moreover, all three strains produced lower quality plots for the reverse DNA sequence. A longer portion of the final nucleotide positions of the reverse read (214th bp <) showed a distribution of quality scores that fell on the lower scoring interval (< 20). As an example, the per base sequence quality plot of strain R7 is shown in figure 2.
-
 **Figure 2: Per base sequence quality plot of the reverse DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1" width=50% height=50%>
 
-A summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
+The trimming process had little improvement on the quality scores of the short DNA Illumina reads
 
-**Figure 3: Summary of DNA sequence statistics pre-trimming**
+The FastQC reports for each individual sequence indicate that per base quality scores was almost unchanged after trimming. 
+
+Also, the per sequence quality score distribution of the trimmed reads showed that, for every strain, the largest amount of reads had an average quality of Q32 or above, according to its Phred score. Examples for the forward and reverse reads of strain R7 are found in figures xx and xx. 
+
+Furthermore, a summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below in tables 1 and 2. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
+
+**Table 1: Summary of DNA sequence statistics pre-trimming**
 
 | _S. rimosus_ strain | Sequence ID   | Total Sequences | % GC | Sequence Length (bp) |
 | ------------------- | ------------- | --------------- | ---- | -------------------- |
@@ -27,7 +31,7 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 |          DV3        | SRR24413080_1 |    1,073,650    |  72  |        100-300       |
 |                     | SRR24413080_2 |    1,073,650    |  72  |        100-300       |
 
-**Figure 4: Summary of DNA sequence statistics post-trimming**
+**Table 2: Summary of DNA sequence statistics post-trimming**
 
 | _S. rimosus_ strain |          Sequence ID       | Total Sequences | % GC | Sequence Length (bp) |
 | ------------------- | -------------------------- | --------------- | ---- | -------------------- |
@@ -38,13 +42,10 @@ A summary table with the basic quality statistics of the DNA sequences  pre- and
 |          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
 |                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
 
-The FastQC reports for each individual sequence (not shown here) indicate that per base quality scores was almost unchanged after trimming. Particularly the per sequence quality score distribution showed that the largest amount of reads had an average quality of 32 or above, represented by its Phred score. A representation of this is shown in figure xx. 
-
-
-Meanwhile, tables 1 and 2, shows that the total sequence length for each read was almost similar, and above 1,000,000, after trimming, probably since the parameters used (ILLUMINACLIP and MINLEN) for Trimmomatic were not stringent enough, which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences.
+As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. Nonetheless, forward and reverse reads showed good quality metrics overall to be used in subsequent polishing and mapping steps.
 
 ### RNA reads
-In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
+In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content of ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
 
 **Figure 5:**
 <img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=75% height=75%>
@@ -54,9 +55,9 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly
-The main statistics of the assembled genomes can be seen in the following table:
+The main statistics of the assembled genomes can be seen in table 3:
 
-**Figure 7:**
+**Table 3: _De Novo_ Genome Assembly metrics **
 <img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
 
 According to this results every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by the N50 values and L50 of 1 for most of them. The GC content of every assembly approximates 72% which is the standard for its linear chromosome. The assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, the one for strain HP126 had a total length of 8,766,746 along 4 contigs, n N50 6,991,808 and a GC content of 71.93, and the assembled genome of strain DV3 had a total length of 8,779,498 along for contigs, an N50 of 7,004,539 and a GC content of 72.03%
