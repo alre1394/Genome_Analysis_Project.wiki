@@ -21,13 +21,13 @@ Once again, the per sequence quality plots for the forward and reverse reads of 
 **Figure 4: Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/c75b06f1-a78f-4a41-b6d8-eb6ff9b1b9a1" width=50% height=50%>
 
-Also, the per sequence quality score distribution of the trimmed reads showed that, for every strain, the largest amount of reads had an average quality of Q32 or above, according to its Phred score. Examples for the forward and reverse reads of strain R7 are found in figures xx and xx. 
+Additionally, the per sequence quality score distribution showed outstanding average quality scores for every strain, both in the forward and reverse reads. According to the average Phred scores of each sequence most reads had an average quality of Q32 or above. Examples for the forward and reverse reads of strain R7 are present in figures 5 and 6. 
 
-**Figure 5: Per base sequence quality plot of the forward DNA reads of strain R7**
-<img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=50% height=50%>
+**Figure 5: Post-trimming per base sequence quality plot of the forward DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/62bf5aa4-ea0b-464a-bb44-4aecb06933a7" width=50% height=50%>
 
-**Figure 6: Per base sequence quality plot of the forward DNA reads of strain R7**
-<img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=50% height=50%>
+**Figure 6: Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/cb0c8ee3-d15d-47c4-a9bb-be4db6f41feb" width=50% height=50%>
 
 Furthermore, a summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below in tables 1 and 2. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
 
