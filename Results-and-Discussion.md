@@ -4,7 +4,7 @@
 ## 1.1- Quality control pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
-Regarding the quality check of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read (214th bp <), specifically at the tails, showed a distribution of quality scores that fell on the lower scoring interval (< Q20). The per base sequence quality plot for the forwards and reverse reads of strain R7 can be used as examples and are shown in figure 1 and 2.
+Regarding the quality check of DNA sequences prior to trimming, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read, specifically at the tails with nucleotide positions over 214th bp, showed a distribution of quality scores that fell on the lower scoring interval of Q20. The per base sequence quality plots for the forward and reverse reads of strain R7 are used as examples and shown in figure 1 and 2.
 
 **Figure 1: Per base sequence quality plot of the forward DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=50% height=50%>
@@ -12,7 +12,12 @@ Regarding the quality check of DNA sequences prior to trimming, all three strain
 **Figure 2: Per base sequence quality plot of the reverse DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/882a9b91-4793-44c2-a0e9-12858da0dcc1" width=50% height=50%>
 
-The trimming process had little improvement on the quality scores of the short DNA Illumina reads
+After trimming, there were minor improvements on the quality scores of the short DNA Illumina reads. Once again, examples of the per sequence quality plots for the forward and reverse reads of strain R7 are shown in the next figures.
+
+**Figure 3: Per base sequence quality plot of the forward DNA reads of strain R7**
+
+**Figure 4: Per base sequence quality plot of the forward DNA reads of strain R7**
+
 
 The FastQC reports for each individual sequence indicate that per base quality scores was almost unchanged after trimming. 
 
@@ -42,7 +47,7 @@ Furthermore, a summary table with the basic quality statistics of the DNA sequen
 |          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
 |                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
 
-As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may also explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. Nonetheless, forward and reverse reads showed good quality metrics overall to be used in subsequent polishing and mapping steps.
+As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. The lack of major improvements could also be explained by the preprocessed nature of the raw reads used by the original research article. However, forward and reverse reads showed good quality metrics overall which guarantee it's use in subsequent steps, such as genome polishing and mapping.
 
 ### RNA reads
 In the case of RNA reads for every strain, all samples contained sequences of length 25 - 75 bases and %GC content of ~60%. In general, the quality of the reads was adequate with most reads per sample showing high quality score across all bases. Most reads produced similar plots as the ones observed below:
