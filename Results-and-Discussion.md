@@ -66,9 +66,9 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly
-The main statistics of the assembled genomes can be seen in table 3:
+Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
-**Table 3: _De Novo_ Genome Assembly metrics **
+**Table 3: _De Novo_ Genome Assembly metrics**
 <img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
 
 As shown in the summary table, the assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
