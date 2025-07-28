@@ -68,7 +68,7 @@ In the case of RNA reads for every strain, all samples contained sequences of le
 ## 2.1- _De Novo_ Genome Assembly
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
-**Table 3: _De Novo_ Genome Assembly metrics**
+**Table 3: Metrics of each _de novo_ assembly**
 <img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
 
 As shown in the summary table, the assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
@@ -110,14 +110,19 @@ According to these results, Pilon was successful in correcting many small struct
 Sequence alignments were carried out between the polished genome assemblies of strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
 Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures x and x.
 
-**Figure 8:**
-![R7_HP126_unflipped](https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1)
-**Figure 9:**
+**Figure 8: ACT Visualization of BLASTN comparison between strains R7 and HP126**
+<img src="https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1" width=75% height=75%>
+
+**Figure 9: ACT Visualization of BLASTN comparison between strains DV3 and HP126**
+<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
+
+<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
+
 ![DV3_HP126_unflipped](https://github.com/user-attachments/assets/e1d962c8-b7e4-4c06-8f99-679db86d2844)
 
 In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures x, x and x.
 
-**Figure 10:**
+**Figure 10: **
 <img src="https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4" width=75% height=75%>
 <img src="https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359" width=75% height=75%>
 <img src="https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98" width=75% height=75%>
