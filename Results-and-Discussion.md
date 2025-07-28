@@ -23,10 +23,10 @@ Once again, the per sequence quality plots for the forward and reverse reads of 
 
 Additionally, the per sequence quality score distribution showed outstanding average quality scores for every strain, both in the forward and reverse reads. According to the average Phred scores of each sequence most reads had an average quality of Q32 or above. Examples for the forward and reverse reads of strain R7 are present in figures 5 and 6. 
 
-**Figure 5: Post-trimming per base sequence quality plot of the forward DNA reads of strain R7**
+**Figure 5: Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/62bf5aa4-ea0b-464a-bb44-4aecb06933a7" width=50% height=50%>
 
-**Figure 6: Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+**Figure 6: Post-trimming per sequence quality plot of the reverse DNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/cb0c8ee3-d15d-47c4-a9bb-be4db6f41feb" width=50% height=50%>
 
 Furthermore, a summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below in tables 1 and 2. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
@@ -56,21 +56,29 @@ Furthermore, a summary table with the basic quality statistics of the DNA sequen
 As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. The lack of major improvements could also be explained by the preprocessed nature of the raw reads used by the original research article. However, forward and reverse reads showed good quality metrics overall which guarantees it's use in subsequent steps, such as genome polishing and mapping.
 
 ### RNA reads
-In the case of RNA reads, all samples per strain produced sequences of length 25 - 75 bases and %GC content of ~60%. Additionally, they produced quality plots as the ones observed in figures xx and xx. In general, the quality of forward and reverse was adequate even before trimming, with high per base quality scores across all bases, as shown by their per base quality distributions (Figures XX and XX), and all sequences reaching high average quality scores, as shown by their per sequence quality distribution (Figure xx). For both forward and reverse reads, base calls at the majority of nucleotide positions had average scores that fell on the higher scoring interval (Q28 <). However, the reverse reads for all samples had higher quality score variation per base than the forwards reads, which indicated some reads had base quality scores on the mid-range quality interval (Q20 - Q28).
+In the case of RNA reads, all samples per strain produced sequences of length 25 - 75 bases and %GC content of ~60% either before and after trimming. Additionally, they produced quality plots as the ones observed below for one particular sample of strain R7. In general, the quality of forward and reverse was adequate even before trimming, with high per base quality scores across all bases, as shown by their per base quality distributions (Figures XX and XX), and all sequences reaching high average quality scores, as shown by their per sequence quality distribution (Figure xx). For both forward and reverse reads, base calls at the majority of nucleotide positions had average scores that fell on the higher scoring interval (Q28 <). However, the reverse reads for all samples had higher quality score variation per base than the forwards reads, which indicate that some reads had base quality scores on the mid-range quality interval (Q20 - Q28).
 
-**Figure :**
-<img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=75% height=75%>
+**Figure : Pre-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=50% height=50%>
 
-**Figure :**
-<img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=75% height=75%>
+**Figure : Pre-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
+
+
+**Figure : Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
+
+**Figure : Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+<img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
+
 
 Again, the per sequence quality score distribution of forward and reverse reads for strain R7 are shown in figures XX and XX.
 
-**Figure :**
-<img src="" width=75% height=75%>
+**Figure : Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
+<img src="" width=50% height=50%>
 
-**Figure :**
-<img src="" width=75% height=75%>
+**Figure : Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
+<img src="" width=75% height=50%>
 
 
 # 2.- Genomic analyses
