@@ -136,29 +136,29 @@ According to these results, Pilon was successful in correcting many small struct
  
 ## 2.3- Genome Comparison and Visualization
 Sequence alignments were carried out between the polished genome assemblies of strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
-Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures x and x.
+Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures 13 and 14.
 
-**Figure 8: ACT Visualization of BLASTN comparison between strains R7 and HP126**
-<img src="https://github.com/user-attachments/assets/46c27939-8192-42fa-87aa-3fbe09c639c1" width=75% height=75%>
+**Figure 13: ACT Visualization of BLASTN comparison between strains R7 and HP126**
+<img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
 
-**Figure 9: ACT Visualization of BLASTN comparison between strains DV3 and HP126**
-<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
+**Figure 14: ACT Visualization of BLASTN comparison between strains DV3 and HP126**
+<img src="https://github.com/user-attachments/assets/5e460c74-eb0f-4000-b810-3e6c13adfed1" width=50% height=50%>
 
-<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
+In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures 15, 16 and 17.
 
-![DV3_HP126_unflipped](https://github.com/user-attachments/assets/e1d962c8-b7e4-4c06-8f99-679db86d2844)
-
-In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures x, x and x.
-
-**Figure 10: **
+**Figure 15: **
 <img src="https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4" width=75% height=75%>
+**Figure 16: **
 <img src="https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359" width=75% height=75%>
+**Figure 17: **
 <img src="https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98" width=75% height=75%>
 
 As shown by the ACT visualizations, the _de novo_ genome assemblies of strains R7 and DV3 were inverted and therefore reversed through SEQio tools. 
 Finally, sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following ACT results:
 
+**Figure 18: **
 <img src="https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd" width=75% height=75%>
+**Figure 19: **
 <img src="https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295" width=75% height=75%>
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
