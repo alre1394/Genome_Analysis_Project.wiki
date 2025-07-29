@@ -56,28 +56,26 @@ Furthermore, a summary table with the basic quality statistics of the DNA sequen
 As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. The lack of major improvements could also be explained by the preprocessed nature of the raw reads used by the original research article. However, forward and reverse reads showed good quality metrics overall which guarantees it's use in subsequent steps, such as genome polishing and mapping.
 
 ### RNA reads
-In the case of RNA reads, all samples per strain produced sequences of length 25 - 75 bases and %GC content of ~60% either before and after trimming. Additionally, they produced quality plots as the ones observed below for one particular sample of strain R7. In general, the quality of forward and reverse was adequate even before trimming, with high per base quality scores across all bases, as shown by their per base quality distributions (Figures XX and XX), and all sequences reaching high average quality scores, as shown by their per sequence quality distribution (Figure xx). For both forward and reverse reads, base calls at the majority of nucleotide positions had average scores that fell on the higher scoring interval (Q28 <). However, the reverse reads for all samples had higher quality score variation per base than the forwards reads, which indicate that some reads had base quality scores on the mid-range quality interval (Q20 - Q28).
+In the case of RNA reads, the quality of forward and reverse across all samples and strains was adequate even before trimming, and once again showed minor to no improvements after filtering the reads. These produced quality plots as the ones presented below for sample ID xx of strain R7. In general, high per base quality scores across all bases was found, as shown by their per base quality distributions (Figures XX and XX), and all sequences reached high average quality scores, as shown by their per sequence quality distribution after trimming (Figure xx and xx). For both forward and reverse reads, base calls at the majority of nucleotide positions had average quality scores that fell on the higher scoring interval (Q28 <). Notably, the variation of quality scores per base was higher for reverse reads than for forward reads across all samples, with the per base distribution of some samples having base quality scores on the mid-range interval (Q20 - Q28). However, the trimming process evened out some of the variation in the Finally, all samples per strain had initial sequences of length 25 - 75 bases and %GC content of ~60%, which changed to 36 - 75 bases once trimming was performed.
 
-**Figure : Pre-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+**Figure 7: Pre-trimming per base sequence quality plot of the forward RNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/e56874a4-5cb8-4923-a5b6-08717ccb9e38" width=50% height=50%>
 
-**Figure : Pre-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+**Figure 8: Pre-trimming per base sequence quality plot of the reverse RNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
 
-
-**Figure : Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+**Figure 9: Post-trimming per base sequence quality plot of the forward RNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
 
-**Figure : Post-trimming per base sequence quality plot of the reverse DNA reads of strain R7**
+**Figure 10: Post-trimming per base sequence quality plot of the reverse RNA reads of strain R7**
 <img src="https://github.com/user-attachments/assets/02d22385-4bfc-45dd-a655-8a9b4a1d6182" width=50% height=50%>
-
 
 Again, the per sequence quality score distribution of forward and reverse reads for strain R7 are shown in figures XX and XX.
 
-**Figure : Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
+**Figure 11: Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
 <img src="" width=50% height=50%>
 
-**Figure : Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
+**Figure 12: Post-trimming per sequence quality plot of the forward DNA reads of strain R7**
 <img src="" width=75% height=50%>
 
 
@@ -85,10 +83,19 @@ Again, the per sequence quality score distribution of forward and reverse reads 
 ## 2.1- _De Novo_ Genome Assembly
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
-**Table 3: Metrics of each _de novo_ assembly**
-<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=75% height=75%>
+**Table 3: Metrics of each _de novo_ genome assembly**
+| _S. rimosus_ strain |          Sequence ID       | Total Sequences | % GC | Sequence Length (bp) |
+| ------------------- | -------------------------- | --------------- | ---- | -------------------- |
+|          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |        100-300       |
+|                     | SRR24413071_reverse_paired |    1,387,404    |  72  |        100-300       |
+|         HP126       | SRR24413065_forward_paired |    1,150,059    |  71  |        100-300       |
+|                     | SRR24413065_reverse_paired |    1,150,059    |  72  |        100-300       |
+|          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
+|                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
 
-As shown in the summary table, the assembled genome for strain R7 had a total length of 9,647,712 bp along two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
+<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=50% height=50%>
+
+As presented, the assembly of strain R7 had a total length of 9,647,712 bp across two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
 According to these statistics every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
 Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature and shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
