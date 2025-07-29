@@ -85,16 +85,15 @@ Finally, the basic statistics were also verified and showed that all samples per
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
 **Table 3: Metrics of each _de novo_ genome assembly**
-| _S. rimosus_ strain |          Sequence ID       | Total Sequences | % GC | Sequence Length (bp) |
-| ------------------- | -------------------------- | --------------- | ---- | -------------------- |
+| _S. rimosus_ strain | Contig ID | Length (bp) | Coverage | Circularity | Repetitiveness | Multiplicity | Alternative group | Graph path |
+| ------------------- | --------- | ----------- | -------- | ----------- | -------------- |
+|          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |        100-300       |
 |          R7         | SRR24413071_forward_paired |    1,387,404    |  71  |        100-300       |
 |                     | SRR24413071_reverse_paired |    1,387,404    |  72  |        100-300       |
 |         HP126       | SRR24413065_forward_paired |    1,150,059    |  71  |        100-300       |
 |                     | SRR24413065_reverse_paired |    1,150,059    |  72  |        100-300       |
 |          DV3        | SRR24413080_forward_paired |    1,039,260    |  72  |        100-300       |
 |                     | SRR24413080_reverse_paired |    1,039,260    |  72  |        100-300       |
-
-<img src="https://github.com/user-attachments/assets/89f9b256-0d5f-42cf-b38f-b381922e33b6" width=50% height=50%>
 
 As presented, the assembly of strain R7 had a total length of 9,647,712 bp across two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
 According to these statistics every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
