@@ -135,41 +135,46 @@ Total of 59 contig continuity corrections without changing contig number.
 According to these results, Pilon was successful in correcting many small structural variants for each genome without altering the structure of the contigs.
  
 ## 2.3- Genome Comparison and Visualization
-Sequence alignments were carried out between the polished genome assemblies of strains R7 and HP126 and strains HP126 and DV3, which were later visualized through the Artemis Comparison Tool (ACT).
-Initial visual inspection revealed that some assemblies had inverted orientations, with the alignments matching oposing locations of the genomes, as shown in Figures 13 and 14.
+Two pairwise sequence alignment comparisons were carried out with the polished genome assemblies, with genomes of strain R7 and DV3 being aligned to the assembly of strain HP126, later visualized through the Artemis Comparison Tool (ACT).
+Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching opposing positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
-**Figure 13: ACT Visualization of BLASTN comparison between strains R7 and HP126**
+**Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
 
-**Figure 14: ACT Visualization of BLASTN comparison between strains DV3 and HP126**
-<img src="https://github.com/user-attachments/assets/5e460c74-eb0f-4000-b810-3e6c13adfed1" width=50% height=50%>
+**Figure 14: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
+<img src="https://github.com/user-attachments/assets/2e0b8402-4084-4b9b-9385-74309e9032b9" width=50% height=50%>
 
-In order to identify which strains had produced genomes assemblies with inverse orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures 15, 16 and 17.
+In order to identify which assemblies had inverted orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures 15, 16 and 17.
 
-**Figure 15: **
-<img src="https://github.com/user-attachments/assets/fdc4b2f8-a8ef-40bc-9498-716b885b4ec4" width=75% height=75%>
-**Figure 16: **
-<img src="https://github.com/user-attachments/assets/2b6dbe91-2196-439e-97ca-8767b8e0e359" width=75% height=75%>
-**Figure 17: **
-<img src="https://github.com/user-attachments/assets/8deec5c1-c7e8-429a-a269-94964d836f98" width=75% height=75%>
+**Figure 15: Visualization of nucleotide-level homology comparison of strain R7**
+<img src="https://github.com/user-attachments/assets/421620ad-c789-43e9-bebf-f4ce08a53e20" width=50% height=50%>
+
+**Figure 16:  Visualization of nucleotide-level homology comparison of strain HP126**
+<img src="https://github.com/user-attachments/assets/2f540ec0-6872-4201-b1fb-df58e458fdaa" width=50% height=50%>
+
+**Figure 17:  Visualization of nucleotide-level homology comparison of strain DV3**
+<img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
 As shown by the ACT visualizations, the _de novo_ genome assemblies of strains R7 and DV3 were inverted and therefore reversed through SEQio tools. 
 Finally, sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following ACT results:
 
-**Figure 18: **
-<img src="https://github.com/user-attachments/assets/85205f25-d8b3-4c6e-b5d9-87c5299bbfdd" width=75% height=75%>
-**Figure 19: **
-<img src="https://github.com/user-attachments/assets/6b202c77-6f1b-4e06-9846-7b4f3ec97295" width=75% height=75%>
+**Figure 18: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
+<img src="https://github.com/user-attachments/assets/fb733cda-8b02-43c4-833a-42606c1bf2c6" width=50% height=50%>
+
+**Figure 19: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
+<img src="https://github.com/user-attachments/assets/bbf66580-4941-4390-aa11-8f6a91ba684e" width=50% height=50%>
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 
 ## 2.4- Assembly Evaluation
-Comparisons of the unpolished and polished assemblies with the reference produced the following results:
+Comparisons of the unpolished and polished assemblies against the reference produced the following results:
 
-<img src="https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33" width=75% height=75%>
+**Table XX: **
+<img src="https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33" width=50% height=75%>
 
 In general duplication rates were low (~ 1) for both the unpolished and polished assemblies of every strain, indicating that there is low redundancy in the assemblies, which is also a product of Pilon properly correcting inconsistencies in the assemblies without major changes in contig structure. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. 
 
+**Table XX: **
 <img src="https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3" width=75% height=75%>
 
 * Polished genomes of these strains were flipped due to their reverse orientation observed in the previous section (2.3).
@@ -179,6 +184,7 @@ As observed in the table, assembly polishing reduced both the rate of mismatches
 ## 2.5- Structural Annotation
 Structural annotation of the polished genomes was performed for the three strains using Prokka leading to the following results:
 
+**Table XX: **
 <img src="https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef" width=75% height=75%>
 
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
@@ -187,6 +193,7 @@ The results generally coincide with the ones obtained by the authors, in which a
 ## 3.1- Feature Counting - Htseq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
+**Table XX: **
 <img src="https://github.com/user-attachments/assets/4f38e82f-4c5d-4540-b7c4-3c6d0eebe652" width=75% height=75%>
 
 The special nonassigned counters are_no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
