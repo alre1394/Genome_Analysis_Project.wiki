@@ -85,7 +85,7 @@ Finally, the basic statistics were also verified and showed that all samples per
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
 **Table 3: Metrics of each _de novo_ genome assembly**
-| _S. rimosus_ strain | Contig ID | Length (bp) | Coverage | Circularity | Repetitiveness | Multiplicity | Alternative group | Graph path |
+| _S. rimosus_ strain | Contig ID |    Length   |   Cov.   |  Circular.  |   Repetitive.  |  Multiplic.  |    Alt. group     | Graph path |
 | ------------------- | --------- | ----------- | -------- | ----------- | -------------- | ------------ | ----------------- | ---------- |
 |          R7         | Contig_3  |  9,355,310  |   227    |      No     |       No       |      1       |         *         | *,2,3,-2,* |
 |                     | Contig_1  |   292,402   |   377    |      No     |       No       |      2       |         *         |   *,1,*    |
