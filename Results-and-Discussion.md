@@ -4,7 +4,7 @@
 ## 1.1- Quality control pre- and post-trimming
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
 ### DNA reads
-Regarding the quality evaluation of the short, raw DNA sequences, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (Q28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read tails, specifically at nucleotide positions over 214th bp, showed a distribution of quality scores that fell on the lower scoring interval of Q20. The per base sequence quality plots for the forward and reverse reads of strain R7 are used as examples and shown in figures 1 and 2.
+Regarding the quality evaluation of the raw DNA sequences, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (Q28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read tails, specifically at nucleotide positions over 214th bp, showed a distribution of quality scores that fell on the lower scoring interval of Q20. The per base sequence quality plots for the forward and reverse reads of strain R7 are used as examples and shown in figures 1 and 2.
 
 **Figure 1: Pre-trimming per base sequence quality plot of forward DNA reads**
 <img src="https://github.com/user-attachments/assets/1b729daf-029c-40fe-8238-77cdd3d820b7" width=50% height=50%>
@@ -101,11 +101,11 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 
 As presented, the assembly of strain R7 had a total length of 9,647,712 bp across two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
 According to these statistics every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
-Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature and shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
+Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 ## 2.2- Assembly Polishing
 
-The Pilon software aims to correct misassemblies by filling gaps in long-read assemblies and overlapping a mapped alignment obtained with short Illumina reads. For each strain, the corrections from lengthier to shorter contig were the following:
+The Pilon software aims to correct misassemblies in long-read assemblies by filling gaps through overlapping mapped alignments obtained with short Illumina reads. For each strain, the corrections from lengthier to shorter contig were the following:
 
 R7:
 * Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
@@ -132,10 +132,10 @@ DV3
 Total 4208 small scale structural variant corrections, including 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
 Total of 59 contig continuity corrections without changing contig number.
 
-According to these results, Pilon was successful in correcting many small structural variants for each genome without altering the structure of the contigs.
+According to these results, Pilon was successful in correcting many small structural variants for each genome without major alterations in contig structure.
  
 ## 2.3- Genome Comparison and Visualization
-Two pairwise sequence alignment comparisons were carried out with the polished genome assemblies, with genomes of strain R7 and DV3 being aligned to the assembly of strain HP126, later visualized through the Artemis Comparison Tool (ACT).
+In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strain R7 and DV3 with the assembly of strain HP126, which were later visualized through the Artemis Comparison Tool (ACT).
 Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching opposing positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
 **Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
@@ -180,11 +180,9 @@ Comparisons of the unpolished and polished assemblies against the reference prod
 |          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |      80.76%     |        1.003        |
 |                     | Unpolished |    4    |     8,779,498     |    7,004,539    |      1      |      80.76%     |        1.003        |
 
-<img src="https://github.com/user-attachments/assets/8a773ec1-66d4-4b39-9a07-f56b3f0d7d33" width=50% height=75%>
-
 In general duplication rates were low (~ 1) for both the unpolished and polished assemblies of every strain, indicating that there is low redundancy in the assemblies, which is also a product of Pilon properly correcting inconsistencies in the assemblies without major changes in contig structure. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. 
 
-**Table 5: **
+**Table 5: Error rates in genome assemblies**
 | _S. rimosus_ strain |  Quality   | Mismatches | Indels | Mismatches/100kbp | Indels/100kbp |
 | ------------------- | ---------- | ---------- | ------ | ----------------- | ------------- |
 |          R7         | Polished   |     17     |   183  |        0.18       |      1.9      |
@@ -194,20 +192,17 @@ In general duplication rates were low (~ 1) for both the unpolished and polished
 |          DV3        | Polished   |     424    |   794  |        4.84       |      9.07     |
 |                     | Unpolished |     452    |  4873  |        5.16       |     55.67     |
 
-<img src="https://github.com/user-attachments/assets/673ce667-c2c2-44db-8e94-7d75f32682d3" width=75% height=75%>
-
 As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels.
 
 ## 2.5- Structural Annotation
-Structural annotation of the polished genomes was performed for the three strains using Prokka leading to the following results:
+Structural annotation of the polished genomes was performed for the three strains using Prokka, leading to the following results:
 
-**Table 6: **
+**Table 6: Annotated features for each genome assembly**
 | _S. rimosus_ strain |  Contigs   | Total Length (bp) | Coding Sequences | rRNAs | tRNA | mRNA |
 | ------------------- | ---------- | ----------------- | ---------------- | ----- | ---- | ---- |
-|          R7         |     2      |      9,653,987    |       8,422      |   21  |  94  |   1  |
-|         HP126       |     4      |      8,772,043    |       7,649      |   21  |  94  |   1  |
+|         R7          |     2      |      9,653,987    |       8,422      |   21  |  94  |   1  |
+|         HP126       |     4      |      8,772,043    |       7,649      |   21  |  90  |   1  |
 |         DV3         |     4      |      8,783,893    |       7,656      |   21  |  90  |   1  |
-<img src="https://github.com/user-attachments/assets/ebcbfb07-2798-4dd5-9546-378096cf1fef" width=75% height=75%>
 
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
