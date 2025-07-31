@@ -100,27 +100,27 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 
 
 As presented, the assembly of strain R7 had a total length of 9,647,712 bp across two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
-According to these statistics every assembly was highly contiguous, with the largest contigs and N50 values covering almost the entirety of the total assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+According to these statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
 Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 ## 2.2- Assembly Polishing
 
-The Pilon software aims to correct misassemblies in long-read assemblies by filling gaps through overlapping mapped alignments obtained with short Illumina reads. For each strain, the corrections from lengthier to shorter contig were the following:
+The Pilon software aims to find inconsistencies in draft long-read assemblies by filling gaps through overlapping mapped alignments of short Illumina reads to the draf assembly. For each strain, the corrections from lengthier to shorter contig were the following:
 
 R7:
-* Contig_3: 66 snps, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
-* Contig_1: 1 snp, 0 ambiguous bases, 159 small insertions, 1 small deletion. Fixed 3 contig continuity breaks.
+* Contig_3: 66 SNPs, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
+* Contig_1: 1 SNP, 0 ambiguous bases, 159 small insertions, 1 small deletion. Fixed 3 contig continuity breaks.
 
-Total of 5997 small scale structural variants, including 67 snps, 0 ambiguous bases, 5913 small insertions, 17 small deletions. 
+Total Corrections: 5997 small-scale structural variants, including 67 SNPs, 0 ambiguous bases, 5913 small insertions, 17 small deletions. 
 Total of 80 contig continuity corrections without changing contig number.
 
 HP126:
-* Contig_1: 45 snps, 0 ambiguous bases, 3990 small insertions, 8 small deletions. Fixed 65 contig continuity breaks
-* Contig_4: 2 snps, 0 ambiguous bases, 585 small insertions, 3 small deletions. Fixed 3 contig continuity breaks.
-* Contig_3: 4 snps, 0 ambiguous bases, 327 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
-* Contig_2: 3 snps, 0 ambiguous bases, 92 small insertions, 1 small deletion. Fixed 1 contig continuity breaks.
+* Contig_1: 45 SNPs, 0 ambiguous bases, 3990 small insertions, 8 small deletions. Fixed 65 contig continuity breaks
+* Contig_4: 2 SNPs, 0 ambiguous bases, 585 small insertions, 3 small deletions. Fixed 3 contig continuity breaks.
+* Contig_3: 4 SNPs, 0 ambiguous bases, 327 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
+* Contig_2: 3 SNPs, 0 ambiguous bases, 92 small insertions, 1 small deletion. Fixed 1 contig continuity breaks.
 
-Total of 5960 small scale structural variants, including 54 snps, 0 ambiguous bases, 4994 small insertions, 12 small deletions.
+Total Corrections: 5960 small-scale structural variants, including 54 SNPs, 0 ambiguous bases, 4994 small insertions, 12 small deletions.
 Total of 70 contig continuity corrections without changing contig number.
 
 DV3
@@ -129,7 +129,7 @@ DV3
 * Contig_4: 3 SNPs, 0 ambiguous bases, 298 small insertions, 0 small deletions. Fixed 0 contig continuity breaks.
 * Contig_1: 3 SNPs, 0 ambiguous bases, 77 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
 
-Total 4208 small scale structural variant corrections, including 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
+Total Small-scale structural variant Corrections: 4208, 38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions.
 Total of 59 contig continuity corrections without changing contig number.
 
 According to these results, Pilon was successful in correcting many small structural variants for each genome without major alterations in contig structure.
@@ -168,7 +168,7 @@ Additionally, there are delation sin the intermediate regions of the HP126 genom
 It is important to note that the inverted genome assemblies of strains R7 and DV3 were used in further analysis for eva
 
 ## 2.4- Assembly Evaluation
-Comparisons of the unpolished and polished assemblies against the reference produced the following results:
+The quality of each genome assembly was assessed through QUAST, by comparing the unpolished and polished assemblies against the original reference provided by the article. The output wproduced the following results:
 
 **Table 4: Summary of Quast evaluation statistics**
 | _S. rimosus_ strain |  Quality   | Contigs | Total Length (bp) |   NGA/NG/NA50   | LGA/LG/LA50 | Genome Fraction |  Duplication Ratio  |
