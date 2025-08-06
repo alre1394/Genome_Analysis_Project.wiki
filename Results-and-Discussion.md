@@ -99,8 +99,8 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 |                     | Contig_1  |   192,132   |   118    |      No     |       No       |      1       |         *         |   *,1,3    |
 
 
-As presented, the assembly of strain R7 had a total length of 9,647,712 bp across two contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
-According to these statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by overall high N50 values and L50 values of 1. The GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
+According to these statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by overall high N50 values and L50 values of 1.
 Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 ## 2.2- Assembly Polishing
@@ -165,28 +165,28 @@ It is important to note that the inverted genome assemblies of strains R7 and DV
 The quality of each genome assembly was assessed through QUAST, by comparing the unpolished and polished assemblies against the original reference provided by the article. The output wproduced the following results:
 
 **Table 4: Summary of Quast evaluation statistics**
-| _S. rimosus_ strain |  Quality   | Contigs | Total Length (bp) |   NGA/NG/NA50   | LGA/LG/LA50 | Genome Fraction |  Duplication Ratio  |
-| ------------------- | ---------- | ------- | ----------------- |   -----------   | ----------- | --------------- |  -----------------  |
-|          R7         | Polished   |    2    |     9,654,987     |    9,361,413    |      1      |      99.93%     |          1          |
-|                     | Unpolished |    2    |     9,647,712     |    9,355,310    |      1      |      99.93%     |        0.999        |
-|         HP126       | Polished   |    4    |     8,772,043     |    6,996,068    |      1      |      90.95%     |        1.003        |
-|                     | Unpolished |    4    |     8,766,746     |    6,991,808    |      1      |      90.95%     |        1.002        |
-|          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |      80.76%     |        1.003        |
-|                     | Unpolished |    4    |     8,779,498     |    7,004,539    |      1      |      80.76%     |        1.003        |
+| _S. rimosus_ strain |  Quality   | Contigs | Total Length (bp) |   NGA/NG/NA50   | LGA/LG/LA50 | Genome Fraction (%) | GC (%) | 
+| ------------------- | ---------- | ------- | ----------------- |   -----------   | ----------- | ------------------- | ------ |
+|          R7         | Polished   |    2    |     9,653,987     |    9,361,409    |      1      |         99.93       |  71.89 |
+|                     | Unpolished |    2    |     9,647,712     |    9,355,310    |      1      |         99.93       |  71.87 |
+|         HP126       | Polished   |    4    |     8,772,043     |    6,996,068    |      1      |         90.95       |  72    |
+|                     | Unpolished |    4    |     8,766,746     |    6,991,808    |      1      |         90.95       |  71.99 |
+|          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |         80.76       |  72    |
+|                     | Unpolished |    4    |     8,779,498     |    7,004,539    |      1      |         80.76       |  71.89 |
 
-In general duplication rates were low (~ 1) for both the unpolished and polished assemblies of every strain, indicating that there is low redundancy in the assemblies, which is also a product of Pilon properly correcting inconsistencies in the assemblies without major changes in contig structure. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. 
+Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
 
 **Table 5: Error rates in genome assemblies**
-| _S. rimosus_ strain |  Quality   | Mismatches | Indels | Mismatches/100kbp | Indels/100kbp |
-| ------------------- | ---------- | ---------- | ------ | ----------------- | ------------- |
-|          R7         | Polished   |     17     |   183  |        0.18       |      1.9      |
-|                     | Unpolished |     61     |  5988  |        0.63       |     62.03     |
-|         HP126       | Polished   |     173    |   387  |        1.98       |      4.42     |
-|                     | Unpolished |     217    |  5280  |        2.48       |     60.35     |
-|          DV3        | Polished   |     424    |   794  |        4.84       |      9.07     |
-|                     | Unpolished |     452    |  4873  |        5.16       |     55.67     |
+| _S. rimosus_ strain |  Quality   | Mismatches | Indels | Mismatches/100kbp | Indels/100kbp |  Duplication Ratio  |
+| ------------------- | ---------- | ---------- | ------ | ----------------- | ------------- |  -----------------  |
+|          R7         | Polished   |     17     |   183  |        0.18       |      1.9      |          1          |
+|                     | Unpolished |     61     |  5988  |        0.63       |     62.03     |        0.999        |
+|         HP126       | Polished   |     173    |   387  |        1.98       |      4.42     |        1.003        |
+|                     | Unpolished |     217    |  5280  |        2.48       |     60.35     |        1.002        |
+|          DV3        | Polished   |     424    |   794  |        4.84       |      9.07     |        1.003        |
+|                     | Unpolished |     452    |  4873  |        5.16       |     55.67     |        1.003        |
 
-As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels.
+As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of the genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure. 
 
 ## 2.5- Structural Annotation
 Structural annotation of the polished genomes was performed for the three strains using Prokka, leading to the following results:
