@@ -44,7 +44,7 @@ The methodological step-by-step procedure carried out is the following:
 
 10.	Mapping bacterial genomes with respective RNA reads using BWA.
 
-11.	Counting RNA reads mapped to the genome assembly with Htseq (as output is easier to load in R to use Desesq2 afterwards).
+11.	Counting RNA reads mapped to the genome assembly with HTSeq (as output is easier to load in R to use Desesq2 afterwards).
 
 12.	Running differential expression analysis of the oxytetracycline hyperproducer HP126 compared to the wild-type strain R7 using DESeq2 in Rstudio.
 
@@ -63,7 +63,7 @@ For the preprocessing the input data corresponds to raw long- and short-reads or
  
 For the genomic analysis, the input for the Flye software are filtered and preprocessed ONT long reads, while the output corresponds to a final assembly file per strain containing the contigs and possibly scaffolds, an assembly graph and assembly info.
 
-For the differential expression analysis using DESeq2, the input data corresponds to a dataset/matrix with  the number of RNA reads mapped to each annotated gene (output of Htseq), while the output data corresponds to a metadata matrix where statistical results are stored.
+For the differential expression analysis using DESeq2, the input data corresponds to a dataset/matrix with  the number of RNA reads mapped to each annotated gene (output of HTSeq), while the output data corresponds to a metadata matrix where statistical results are stored.
 
 ## Data Management Plan
 As files from raw data are heavy, data will be drawn from the general UPPMAX subdirectory for Paper2 /proj/uppmax2025-3-3/Genome_Analysis/2_Beganovic_2023 at each sub step of the main analyses. A general genome analysis subdirectory will be created containing three subdirectories, one per each analysis: Preprocessing, Genomics, Transcriptomics. For each sub step analysis, the output files will be saved in its respective subdirectory.
