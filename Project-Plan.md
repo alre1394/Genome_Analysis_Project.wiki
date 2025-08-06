@@ -3,7 +3,7 @@ The original research article carries out a whole multiomics analysis of _S. rim
 
 Additionally, the research article aims to apply this new insigth into the overproduction of novel heterologous polyketides. To accomplish this, it performs a comparative metagenomic analysis of the wild-type strain _S. rimosus_ R7 to _S. rimosus_ HP126 Δv3 (DV3), a novel microbial chassis strain obtained as a mutant of R7 by deletion of the oxytetracycline gene cluster. 
 
-# Aims and questions of the project
+# Aims and questions
 As such, the general aim of this project is to carry out a genomic and transcriptomic analysis to pinpoint molecular differences in oxytetracycline biosynthesis between the wild-type strain (R7) and the overproducing derivative strain (HP126).
 The specific objectives are the following:
 * Perform a _de Novo_ genome assembly of three bacterial strains (R7, HP126, DV3) using Nanopore long reads.
