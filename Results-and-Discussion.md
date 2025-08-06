@@ -201,7 +201,7 @@ Structural annotation of the polished genomes was performed for the three strain
 The results generally coincide with the ones obtained by the authors, in which a total of 8365 open reading frames were found
 
 # 3.- Transcriptomic Analyses
-## 3.1- Feature Counting - Htseq
+## 3.1- Feature Counting - HTSeq
 Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
 
 **Table 7: **
