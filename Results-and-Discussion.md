@@ -149,7 +149,7 @@ In order to identify which assemblies had inverted orientations, further compari
 **Figure 17:  Visualization of nucleotide-level homology comparison of strain DV3**
 <img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
-As shown by the ACT visualizations, the polished genome assemblies of strains R7 and DV3 were inverted and almost the entirety of their sequences aligned in an inverted orientation against the raw references. Therefore, both assemblies were reversed through SEQio tools and used in further downstream analyses. One last round of sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following ACT schematics:
+As shown by the ACT visualizations, the polished genome assemblies of strains R7 and DV3 were shown to be inverted when aligned to the raw reference assemblies, as almost the whole span of the assemblies matched opposite positions in one and the other. Then, both assemblies were reversed through SEQio tools and used in further downstream analyses, leading to one last round of sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126, which produced the following schematics:
 
 **Figure 18: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/fb733cda-8b02-43c4-833a-42606c1bf2c6" width=50% height=50%>
@@ -159,7 +159,7 @@ As shown by the ACT visualizations, the polished genome assemblies of strains R7
 
 Here, results show similarities to the ones obtained by the authors. The HP126 mutant shows large scale structural rearrangements including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size.
 Additionally, there are delation sin the intermediate regions of the HP126 genome, when compared to strain R7, and overlapping regions of contigs 2, 3 and 4 in the 
-It is important to note that the inverted genome assemblies of strains R7 and DV3 were used in further analysis for eva
+From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in the last steps of evaluation and structural annotation.
 
 ## 2.4- Assembly Evaluation
 The quality of each genome assembly was assessed through QUAST, by comparing the unpolished and polished assemblies against the original reference provided by the article. The output wproduced the following results:
