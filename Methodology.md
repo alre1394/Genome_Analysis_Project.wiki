@@ -5,7 +5,7 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 * FastQC was used to assess the quality of the forward and reverse strand of the paired-end short Illumina reads. No specific parameters were included for the analysis other than naming the input and output files.
 * Trimmomatic was used to trim the original raw data files and improve the quality of the reads for downstream analyses, such as genome assembly and annotation. Two parameters were specified in this process, specifically ILLUMINACLIP:/path/to/adapters and MINLEN (100 and 36 for DNA and RNA sequences respectively), which accounted for the removal of adapters and filtering of sequences with number of bases equal or lower than the specified thresholds.
 
-## 2.- Genomic Analyses and Annotation
+## 2.- Genomic AnalysesAnnotation
 * Assembly:
 * FLYE was used to assemble the genomes of strains R7, HP126 and DV3 with the Oxford Nanopore long reads, and the command was specified with standard parameters.
 * Polishing
