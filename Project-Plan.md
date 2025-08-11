@@ -53,7 +53,7 @@ The methodological step-by-step procedure carried out is the following:
 The extra analysis will involve performing every step of the methodology for the mutagenized strain DV3 (lacking the oxytetracycline gene cluster), in addition to the ones performed among R7 and HP126. Genome comparison (step 9) and differential expression analysis (step 12) will be done between strain HP126 and strain DV3.
 
 # Time Frame
-![Table Project Management](https://github.com/user-attachments/assets/4c096c4b-4d95-4622-b226-e1b0b6176d8c)
+<img width="817" height="532" alt="Table Project Management" src="https://github.com/user-attachments/assets/5107cb76-a1fa-4d1a-b074-2ac67affd4c4" />
 
 One bottleneck for the analysis is the genome assembly, since the Flye software will take 2 hours per assembly (6h in total) and it requires many preprocessing steps to occur beforehand, while having the most recent soft deadline (07/04) in the _Appendix III: Analyses checkpoints_.
 
