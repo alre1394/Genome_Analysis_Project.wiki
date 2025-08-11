@@ -53,7 +53,7 @@ The methodological step-by-step procedure carried out is the following:
 The extra analysis will involve performing every step of the methodology for the mutagenized strain DV3 (lacking the oxytetracycline gene cluster), in addition to the ones performed among R7 and HP126. Genome comparison (step 9) and differential expression analysis (step 12) will be done between strain HP126 and strain DV3.
 
 # Time Frame
-<img src="https://github.com/user-attachments/assets/5107cb76-a1fa-4d1a-b074-2ac67affd4c4" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/bb984a41-9798-47da-bf1e-d057dbc6a7fa" width=70% height=70%>
 
 One bottleneck for the analysis is the genome assembly, since the Flye software will take 2 hours per assembly (6h in total) and it requires many preprocessing steps to occur beforehand, while having the most recent soft deadline (07/04) in the _Appendix III: Analyses checkpoints_.
 
@@ -71,8 +71,8 @@ Shell files (.sh) that are executed in terminal are scripted and stored for the 
 Metadata will be collected from the original research article and stored on a spreadsheet as a .csv file.
 The data will be organized in the working directory as follows:
 
-![Data Organization 1](https://github.com/user-attachments/assets/ea4e3cfe-d4ba-4b52-8666-14b022c5d1f8)
-![Data Organization 2](https://github.com/user-attachments/assets/ff559d66-df66-454d-9d33-5ccf73b182e8)
+<img src="https://github.com/user-attachments/assets/ea4e3cfe-d4ba-4b52-8666-14b022c5d1f8" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/ff559d66-df66-454d-9d33-5ccf73b182e8" width=70% height=70%>
 
 ## Reference
 Beganovic, S., Rückert-Reed, C., Sucipto, H., Shu, W., Gläser, L., Patschkowski, T., Struck, B., Kalinowski, J., Luzhetskyy, A. & Wittmann, C. (2023). Systems biology of industrial oxytetracycline production in Streptomyces rimosus: the secrets of a mutagenized hyperproducer. Microbial cell factories, 22(1), 222. doi: https://doi.org/10.1186/s12934-023-02215-x
