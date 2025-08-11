@@ -216,10 +216,10 @@ Analyzing the RNA-seq data through DESeq2 reveals the specific features that dri
 The PCA comparison plots reduce the multidimensional log-fold2 gene expression data into simplified linear expression, that captures the weight ofthat reveal how much gene expression variance is captured gene expression variance. Results for both comparisons are observed in Figures X and X below.
 
 **Figure 20: **
-<img src="https://github.com/user-attachments/assets/a75df5a2-4937-409e-bf8d-d2643c310633" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/a75df5a2-4937-409e-bf8d-d2643c310633" width=50% height=50%>
 
 **Figure 21: **
-<img src="https://github.com/user-attachments/assets/9f635385-3d98-480c-94bc-5021808b74e8" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/9f635385-3d98-480c-94bc-5021808b74e8" width=50% height=50%>
 
 As expected, samples coming from the same strain clustered together, and the log-fold gene expression data from both strains contributed equally but in different to explaining the variation in the data, corresponding to PC1 which captures 95% of the variation in gene expression. Although R7 samples are scattered across PC2 axis this line up in the same PC1 values (~ 20). Across PC2 , the gene expression data is clearly different between strains.
 
@@ -227,10 +227,10 @@ As expected, samples coming from the same strain clustered together, and the log
 Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The results of both differential expression analyses is shown in Figures X and X.
 
 **Figure 22: **
-<img src="https://github.com/user-attachments/assets/2b4ed6e2-20ea-4dc3-9d9c-722167bfc395" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/2b4ed6e2-20ea-4dc3-9d9c-722167bfc395" width=50% height=50%>
 
 **Figure 23: **
-<img src="https://github.com/user-attachments/assets/cfdb75d9-a542-4883-8545-2752cb22ff52" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/cfdb75d9-a542-4883-8545-2752cb22ff52" width=50% height=50%>
 
 According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
 
@@ -239,13 +239,13 @@ According to the graph there is a clear clustering of the patterns of gene expre
 Finally, the volcano plots provide a visual representation of feature ID dispersion across a log-fold change axis for the comparisons of strain R7 and HP126 is the following.
 
 **Figure 24: **
-<img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=50% height=50%>
 
 In the plot, the feature IDs with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, feature IDs on the left side of the center axis are downregulated in strain R7 with respect to HP126, while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
 
 Differential gene expression between strain DV3 and HP126 produced the following volcano plot.
 
 **Figure 25: **
-<img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=50% height=50%>
 
 Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
