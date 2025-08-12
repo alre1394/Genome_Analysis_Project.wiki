@@ -202,12 +202,39 @@ The results generally coincide with the ones obtained by the authors, in which a
 
 # 3.- Transcriptomic Analyses
 ## 3.1- Feature Counting - HTSeq
-Results of unassigned reads shows the number of features that could not be counted for any features. This are present in the following table for each strain:
+For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10), the amounts of mapped RNA reads with a MAPQ score higher than 10 were counted for each sample (Table 7). 
+Additionally a table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. The special counters include: 
+No feature - number of mapped reads that couldn't be assigned to features in the annotation file
+Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted
+Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
+. of unassigned reads shows the number of features that could not be counted for any featu
 
 **Table 7: **
-<img src="https://github.com/user-attachments/assets/4f38e82f-4c5d-4540-b7c4-3c6d0eebe652" width=50% height=50%>
+| _S. rimosus_ strain |  Sample ID  | Total RNA Sequences  |  MAPQ > 10  |
+| ------------------- | ----------- | -------------------- | ----------- |
+|         R7          | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
+|                     | SRR24516462 |      10,112,198      |  8,824,373  |
 
-The special nonassigned counters are_no feature_, when no RNA mapped reads could be assigned to features in the annotation file, _ambiguous_ when the mapped reads were assigned to more than one feature and were therefore not counted, _too low aQual_ represents the number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file, and _alignment not unique_ indicating the RNA reads mapped with more than one alignment to the annotation.  
+**Table 8: Proportion of assigned and unassigned reads by HTSeq**
+| _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
+| ------------------- | ----------- | ------------------------ | -------------- | ------------- | ----------------- | --------------- |
+|         R7          | SRR24516462 |           27.86          |      12.61     |      1.67     |       57.88       |       0.16      |
+|                     | SRR24516463 |           27.31          |      11.67     |      1.68     |       59.18       |       0.16      |
+|                     | SRR24516464 |           27.32          |      13.81     |      1.38     |       57.26       |       0.23      |
+|         HP126       | SRR24516459 |           17.66          |      16.20     |      0.79     |       65.27       |       0.07      |
+|                     | SRR24516460 |           18.15          |      13.46     |      0.92     |       67.36       |       0.10      |
+|                     | SRR24516461 |           20.46          |      12.60     |      1.06     |       65.65       |       0.24      |
+|         DV3         | SRR24516456 |           13.22          |      11.36     |      0.52     |       74.61       |       0.28      |
+|                     | SRR24516457 |           17.04          |      10.92     |      0.99     |       71.00       |       0.05      |
+|                     | SRR24516458 |           29.22          |       9.86     |      1.66     |       58.77       |       0.49      |
+
 
 ## 3.2- Differential Expression Analysis
 Analyzing the RNA-seq data through DESeq2 reveals the specific features that drive differential expression between strains among three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
