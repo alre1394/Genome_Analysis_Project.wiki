@@ -209,7 +209,7 @@ For each sample and strain, the feature counting process carried out through HTS
 * Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.  
 . of unassigned reads shows the number of features that could not be counted for any featu
 
-**Table 7: RNA sequences and statistics**
+**Table 7: Total RNA reads and sequences with MAPQ scores over 10**
 | _S. rimosus_ strain |  Sample ID  | Total RNA Sequences  |  MAPQ > 10  |
 | ------------------- | ----------- | -------------------- | ----------- |
 |         R7          | SRR24516462 |      10,112,198      |  8,824,373  |
@@ -222,7 +222,7 @@ For each sample and strain, the feature counting process carried out through HTS
 |                     | SRR24516457 |       7,701,805      |  4,601,647  |
 |                     | SRR24516458 |       7,037,345      |  5,977,398  |
 
-**Table 8: Proportion of assigned and unassigned reads by HTSeq**
+**Table 8: Proportion of assigned and unassigned reads**
 | _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
 | ------------------- | ----------- | ------------------------ | -------------- | ------------- | ----------------- | --------------- |
 |         R7          | SRR24516462 |           27.86          |      12.61     |      1.67     |       57.88       |       0.16      |
@@ -253,10 +253,10 @@ As expected, samples coming from the same strain clustered together along PC1, w
 ### 3.2.2- Heatmap
 Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The results of both differential expression analyses is shown in Figures X and X.
 
-**Figure 22: Heatmap graph of DESeq2 analysis between strains R7 and HP126**
+**Figure 22: Heatmap of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/2b4ed6e2-20ea-4dc3-9d9c-722167bfc395" width=50% height=50%>
 
-**Figure 23: Heatmap graph of DESeq2 analysis between strains DV3 and HP126**
+**Figure 23: Heatmap of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/cfdb75d9-a542-4883-8545-2752cb22ff52" width=50% height=50%>
 
 According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
