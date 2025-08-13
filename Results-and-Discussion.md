@@ -83,7 +83,8 @@ Finally, the basic statistics were also verified and showed that all samples per
 
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
-Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
+Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
+According to the statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by N50 values close to the total length. Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 **Table 3: Metrics of each _de novo_ genome assembly**
 | _S. rimosus_ strain | Contig ID |    Length   |   Cov.   |  Circular.  |   Repetitive.  |  Multiplic.  |    Alt. group     | Graph path |
@@ -98,10 +99,6 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 |                     | Contig_3  |  1,032,000  |   197    |      No     |       Yes      |      2       |         *         |     3      |
 |                     | Contig_4  |   550,827   |   291    |      No     |       Yes      |      2       |         *         |    4,*     |
 |                     | Contig_1  |   192,132   |   118    |      No     |       No       |      1       |         *         |   *,1,3    |
-
-
-As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
-According to the statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by N50 values close to the total length. Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 ## 2.2- Assembly Polishing - Pilon
 
@@ -129,7 +126,7 @@ DV3
 Pilon was successful in correcting small structural variants for each genome without major alterations in structure integrity, as contig number for all strains was mantained.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
-In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strain R7 and DV3 with the assembly of strain HP126, which were later visualized through the Artemis Comparison Tool (ACT).
+In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strains R7 and DV3 against strain HP126, which were later visualized through the Artemis Comparison Tool (ACT).
 Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching opposing positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
 **Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
@@ -138,7 +135,7 @@ Initial visual inspection revealed that some assemblies had inverted orientation
 **Figure 14: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/2e0b8402-4084-4b9b-9385-74309e9032b9" width=50% height=50%>
 
-In order to identify which assemblies had inverted orientations, further comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article). The results are observed in Figures 15, 16 and 17.
+Then, to identify which assemblies had inverted orientations, comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article), which yielded the results obtained in Figures 15, 16 and 17.
 
 **Figure 15: Visualization of nucleotide-level homology comparison of strain R7**
 <img src="https://github.com/user-attachments/assets/421620ad-c789-43e9-bebf-f4ce08a53e20" width=50% height=50%>
@@ -149,7 +146,7 @@ In order to identify which assemblies had inverted orientations, further compari
 **Figure 17:  Visualization of nucleotide-level homology comparison of strain DV3**
 <img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
-As shown by the ACT visualizations, the polished genome assemblies of strains R7 and DV3 were shown to be inverted when aligned to the raw reference assemblies, as almost the whole span of the assemblies matched opposite positions in one and the other. Then, both assemblies were reversed through SEQio tools and used in further downstream analyses, leading to one last round of sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126, which produced the following schematics:
+As shown by the ACT visualizations, the genomes of strains R7 and DV3 were completely inverted when aligned to their respective raw reference, as almost the whole span of the assemblies matched opposite positions. Therefore, both assemblies were reversed through SEQio tools and used in downstream analyses. One last round of sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following schematics:
 
 **Figure 18: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/fb733cda-8b02-43c4-833a-42606c1bf2c6" width=50% height=50%>
@@ -190,7 +187,7 @@ Consistently, every assembly had a LG50 value of 1 and an unchanged genome fract
 As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of the genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure. 
 
 ## 2.5- Structural Annotation - Prokka
-Structural annotation of the polished genomes was performed for the three strains using Prokka, and are close to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
+Structural annotation of the polished genomes was performed for the three strains using Prokka, and the results show similarities to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
 
 **Table 6: Annotated features for each genome assembly**
 | _S. rimosus_ strain |  Contigs   | Total Genome Length (bp) | Coding Sequences | rRNAs | tRNA | mRNA | Total Features |
@@ -205,8 +202,8 @@ Structural annotation of the polished genomes was performed for the three strain
 As contemplated in the methodology section, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
 
 ## 3.1- Mapping of RNAseq reads - BWA
-In order to determine the genomic features expressed in each strain, their already trimmed RNAseq data was aligned to the reference genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results
-As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, the amount of mapped RNA reads with a MAPQ score higher than 10 were counted for each sample. Additional alignment statistics, such as Mapped and Properly paired reads, resulted in overall values higher than 90%, which reflects good alignment quality and orientation of the sequences when aligned to the assembly of strain R7.
+In order to determine the genomic features expressed in each strain, their already trimmed RNAseq data was aligned to the assembled genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results are observed in table 7.
+As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, the amount of mapped RNA reads with a MAPQ score higher than 10 were recorded for each sample. Additional alignment metrics, such as Mapped and Properly paired reads, resulted in values higher than 90%, which reflects good alignment quality and orientation of the sequences.
 
 **Table 7: Total RNA reads and sequences with MAPQ scores over 10**
 | _S. rimosus_ strain |  Sample ID  | Total RNA Sequences  |  MAPQ > 10  | Mapped (%) | Properly Paired (%) |
@@ -222,12 +219,13 @@ As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, 
 |                     | SRR24516458 |       7,037,345      |  5,977,398  |    95.97   |        92.34        |
 
 ## 3.2- Feature Counting - HTSeq
-For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. The special counters include:
-
+For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. Percetages were calculated as a ratio between the number of reads of each category divided by the total amount of RNA sequences of each sample. The special counters include:
 * No feature - number of mapped reads that couldn't be assigned to any features in the annotation file.
 * Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted.
 * Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
 * Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.
+
+A really low percentage of reads were unaligned or mapped to multiple features from the annotation file, however many reads were filtered by HTSeq for having alignment quality scores lower than 10. As the ambiguous percentage is low for most samples, this problem can't be caused by multimapping issues with the reads and probably originated because of low poor read quality or the presence of many intergenic reads, which refer to the reads that align to regions outside of annotated genes.
 
 **Table 8: Proportion of assigned and unassigned reads**
 | _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
@@ -260,22 +258,21 @@ Next, the heatmap provides a visual representation of the various log-fold2 chan
 According to the graph in Figure 22 there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
 
 **Figure 22: Heatmap of DESeq2 analysis between strains R7 and HP126**
-<img src="https://github.com/user-attachments/assets/2b4ed6e2-20ea-4dc3-9d9c-722167bfc395" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/56448d09-8c30-4eb4-adf6-78e45af2d5c1" width=50% height=50%>
 
 **Figure 23: Heatmap of DESeq2 analysis between strains DV3 and HP126**
-<img src="https://github.com/user-attachments/assets/cfdb75d9-a542-4883-8545-2752cb22ff52" width=50% height=50%>
+<img src="https://github.com/user-attachments/assets/b567f2b5-ef07-4e96-974b-62820ce23897" width=50% height=50%>
 
 ### 3.3.3- Enhanced Volcano Plot
-Finally, the volcano plots provide a visual representation of feature ID dispersion across a log-fold change axis for the comparisons of strain R7 and HP126 is the following.
+Finally, the volcano plots offer a simplified way to identify the differential expression of genes between strains. The feature ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the feature IDs with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, feature IDs with a negative and positive log2 Fold Change are located on the left and right side from the center on the x-axis. The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3.
+
+Accordingly are downregulated in strain R7 with respect to HP126, while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
 
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=50% height=50%>
 
-In the plot, the feature IDs with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, feature IDs that resulted on ith a negative log2 Fold Changelocated on the left side, , of the center axis are downregulated in strain R7 with respect to HP126, while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
-
-Differential gene expression between strain DV3 and HP126 produced the following volcano plot.
-
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=50% height=50%>
+
 
 Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
