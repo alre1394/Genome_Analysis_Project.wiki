@@ -99,9 +99,8 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 |                     | Contig_1  |   192,132   |   118    |      No     |       No       |      1       |         *         |   *,1,3    |
 
 
-As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs, an N50 of 9,355,310 and a GC content of 71.88%, strain HP126 had a total length of 8,766,746 spanning 4 contigs, an N50 6,991,808 and a GC content of 71.93, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs, an N50 of 7,004,539 and a GC content of 72.03%.
-According to these statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by overall high N50 values and L50 values of 1.
-Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
+As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
+According to the statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by N50 values close to the total length. Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
 ## 2.2- Assembly Polishing
 
@@ -169,12 +168,12 @@ The quality of each genome assembly was assessed through QUAST, by comparing the
 | ------------------- | ---------- | ------- | ----------------- |   -----------   | ----------- | ------------------- | ------ |
 |          R7         | Polished   |    2    |     9,653,987     |    9,361,409    |      1      |         99.93       |  71.89 |
 |                     | Unpolished |    2    |     9,647,712     |    9,355,310    |      1      |         99.93       |  71.87 |
-|         HP126       | Polished   |    4    |     8,772,043     |    6,996,068    |      1      |         90.95       |  72    |
+|         HP126       | Polished   |    4    |     8,772,043     |    6,996,068    |      1      |         90.95       |  72.00 |
 |                     | Unpolished |    4    |     8,766,746     |    6,991,808    |      1      |         90.95       |  71.99 |
-|          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |         80.76       |  72    |
+|          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |         80.76       |  72.00 |
 |                     | Unpolished |    4    |     8,779,498     |    7,004,539    |      1      |         80.76       |  71.89 |
 
-Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great completeness of the achieved sequences as they cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness of the assemblies, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
 
 **Table 5: Error rates in genome assemblies**
 | _S. rimosus_ strain |  Quality   | Mismatches | Indels | Mismatches/100kbp | Indels/100kbp |  Duplication Ratio  |
@@ -189,7 +188,7 @@ Consistently, every assembly had a LG50 value of 1 and an unchanged genome fract
 As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of the genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure. 
 
 ## 2.5- Structural Annotation
-Structural annotation of the polished genomes was performed for the three strains using Prokka, and are close to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows the amount of features annotated for each strain and the total amount:
+Structural annotation of the polished genomes was performed for the three strains using Prokka, and are close to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
 
 **Table 6: Annotated features for each genome assembly**
 | _S. rimosus_ strain |  Contigs   | Total Genome Length (bp) | Coding Sequences | rRNAs | tRNA | mRNA | Total Features |
@@ -200,27 +199,33 @@ Structural annotation of the polished genomes was performed for the three strain
 
 
 # 3.- Transcriptomic Analyses
-## 3.1- Feature Counting - HTSeq
-For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10), the amounts of mapped RNA reads with a MAPQ score higher than 10 were counted for each sample (Table 7). Additionally a table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. The special counters include:
 
-* No feature - number of mapped reads that couldn't be assigned to features in the annotation file.
-* Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted.
-* Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
-* Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.  
-. of unassigned reads shows the number of features that could not be counted for any featu
+As contemplated in the methodology section, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
+
+##3.1 Mapping of RNAseq reads - BWA
+In order to determine the genomic features expressed in each strain, their already trimmed RNAseq data was aligned to the reference genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results
+As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, the amounts of mapped RNA reads with a MAPQ score higher than 10 were counted for each sample (Table 7. Additional alignment statistics, such as Mapped and Properly paired reads, resulted in overall values higher than 90%, which reflects good alignment quality and orientation of the sequences.
 
 **Table 7: Total RNA reads and sequences with MAPQ scores over 10**
-| _S. rimosus_ strain |  Sample ID  | Total RNA Sequences  |  MAPQ > 10  |
-| ------------------- | ----------- | -------------------- | ----------- |
-|         R7          | SRR24516462 |      10,112,198      |  8,824,373  |
-|                     | SRR24516463 |      10,119,993      |  8,603,428  |
-|                     | SRR24516464 |      10,820,014      |  9,633,178  |
-|         HP126       | SRR24516459 |      11,113,529      |  7,856,496  |
-|                     | SRR24516460 |      10,833,753      |  7,362,076  |
-|                     | SRR24516461 |       9,877,685      |  7,042,813  |
-|         DV3         | SRR24516456 |       9,471,324      |  4,881,626  |
-|                     | SRR24516457 |       7,701,805      |  4,601,647  |
-|                     | SRR24516458 |       7,037,345      |  5,977,398  |
+| _S. rimosus_ strain |  Sample ID  | Total RNA Sequences  |  MAPQ > 10  | Mapped (%) | Properly Paired (%) |
+| ------------------- | ----------- | -------------------- | ----------- | ---------- | ------------------- |
+|         R7          | SRR24516462 |      10,112,198      |  8,824,373  |    96.64   |        93.05        |
+|                     | SRR24516463 |      10,119,993      |  8,603,428  |    96.59   |        92.23        |
+|                     | SRR24516464 |      10,820,014      |  9,633,178  |    95.64   |        91.16        |
+|         HP126       | SRR24516459 |      11,113,529      |  7,856,496  |    98.11   |        96.08        |
+|                     | SRR24516460 |      10,833,753      |  7,362,076  |    96.26   |        92.33        |
+|                     | SRR24516461 |       9,877,685      |  7,042,813  |    96.11   |        92.10        |
+|         DV3         | SRR24516456 |       9,471,324      |  4,881,626  |    97.17   |        94.29        |
+|                     | SRR24516457 |       7,701,805      |  4,601,647  |    97.57   |        94.42        |
+|                     | SRR24516458 |       7,037,345      |  5,977,398  |    95.97   |        92.34        |
+
+## 3.2- Feature Counting - HTSeq
+For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. The special counters include:
+
+* No feature - number of mapped reads that couldn't be assigned to any features in the annotation file.
+* Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted.
+* Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
+* Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.
 
 **Table 8: Proportion of assigned and unassigned reads**
 | _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
@@ -236,11 +241,11 @@ For each sample and strain, the feature counting process carried out through HTS
 |                     | SRR24516458 |           29.22          |       9.86     |      1.66     |       58.77       |       0.49      |
 
 
-## 3.2- Differential Expression Analysis
-Analyzing the RNA-seq data through DESeq2 reveals the features that are differentially expressed between strains among three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
+## 3.3- Differential Expression
+Analyzing the RNA-seq data through DESeq2 reveals the features that are differentially expressed between strains by three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
  
 ### 3.2.1- Principal Component Analysis (PCA)
-The PCA comparison plots captures the contribution of each sample to explain the variation in log2FoldChange gene expression data. the multidimensional log2FoldChange gene expression data into simplified linear expression, that captures the weight of each sample contributes to variance in the differential expression data. weight ofthat reveal how much gene expression variance is captured gene expression variance. Results for both comparisons are observed in Figures X and X below.
+The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify their relationships. the Here, the multidimensional log2FoldChange data is simplified into linear expression, that captures the weight of each sample contributes to variance in the differential expression data. weight ofthat reveal how much gene expression variance is captured gene expression variance. Results for both comparisons are observed in Figures X and X below.
 
 **Figure 20: PCA of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/a75df5a2-4937-409e-bf8d-d2643c310633" width=50% height=50%>
