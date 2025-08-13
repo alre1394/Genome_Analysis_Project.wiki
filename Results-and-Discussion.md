@@ -1,9 +1,10 @@
 
 ***
 # 1.- Preprocessing of short Illumina reads
-## 1.1- Quality control pre- and post-trimming
+## 1.1- Quality control pre- and post-trimming - FastQC
 Quality control of the short DNA and RNA sequences was carried out through FastQC.
-### DNA reads
+
+### *DNA reads
 Regarding the quality evaluation of the raw DNA sequences, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (Q28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read tails, specifically at nucleotide positions over 214th bp, showed a distribution of quality scores that fell on the lower scoring interval of Q20. The per base sequence quality plots for the forward and reverse reads of strain R7 are used as examples and shown in figures 1 and 2.
 
 **Figure 1: Pre-trimming per base sequence quality plot of forward DNA reads**
@@ -55,7 +56,7 @@ Furthermore, a summary table with the basic quality statistics of the DNA sequen
 
 As shown on the tables, the total sequence length for each read was almost similar and above 1,000,000 after trimming, probably because of the low stringency of the parameters used for Trimmomatic (ILLUMINACLIP and MINLEN), which may explain the lack of noticeable improvements to the quality statistics of most DNA reads. Including the LEADING and TRAILING parameters could help remove low quality base calls at the begining and at end of the sequences, respectively, while adding SLIDINGWINDOW:4:20 would help deal with low quality base calls located in the middle of the sequences. The lack of major improvements could also be explained by the preprocessed nature of the raw reads used by the original research article. However, forward and reverse reads showed good quality metrics overall which guarantees it's use in subsequent steps, such as genome polishing and mapping.
 
-### RNA reads
+### *RNA reads
 In the case of RNA reads, the quality of forward and reverse across all samples and strains was high even before trimming, and once again showed minor to no improvements after filtering the reads. These produced quality plots as the ones presented below for sample ID SRR24516464 of strain R7. In general, there was high per base quality scores across all bases, as shown by their per base quality distributions (Figures 8, 9, 10, 11), and almost all sequences reached high average quality scores equal or above Q34, as shown by their per sequence quality distribution after trimming (Figure 11 and 12). For both forward and reverse reads, base calls at the majority of nucleotide positions had average quality scores that fell on the higher scoring interval (Q28 <). Notably, the quality score variation per base was larger for reverse reads than for forward reads across all samples, with some samples having base quality scores that fell on the mid or lower range interval (Q20 - Q28, < Q20). Furthermore, despite the low stringency of the trimming process, it slightly evened out the variation in the quality distribution of base calls for this specific sample of strain R7 (Figures 8 and 10), which, however, wasn't consistent across all samples.
 
 **Figure 7: Pre-trimming per base sequence quality plot of forward RNA reads**
@@ -81,7 +82,7 @@ Again, the per sequence quality score distribution of forward and reverse reads 
 Finally, the basic statistics were also verified and showed that all samples per strain had initial RNA sequence length of 25 - 75 bases, total sequence count within 9,000,000 - 11,000,000, %GC content of ~60% and 0 sequences flagged as poor quality. Over all samples and strains, trimming caused a small drop in sequence count, and sequence lengths changed to 36 - 75 bases as expected by the specified parameters.
 
 # 2.- Genomic analyses
-## 2.1- _De Novo_ Genome Assembly
+## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3:
 
 **Table 3: Metrics of each _de novo_ genome assembly**
@@ -102,7 +103,7 @@ Long read genome assemblies were constructed for each strain with Flye and the m
 As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
 According to the statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by N50 values close to the total length. Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
 
-## 2.2- Assembly Polishing
+## 2.2- Assembly Polishing - Pilon
 
 The Pilon software aims to find inconsistencies in the draft long-read assemblies by filling gaps through overlapping mapped alignments of short Illumina reads to the draf assembly. For each strain, the corrections from lengthier to shorter contig were the following:
 
@@ -127,7 +128,7 @@ DV3
 
 Pilon was successful in correcting small structural variants for each genome without major alterations in structure integrity, as contig number for all strains was mantained.
  
-## 2.3- Genome Comparison and Visualization
+## 2.3- Genome Comparison and Visualization - BLASTN and ACT
 In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strain R7 and DV3 with the assembly of strain HP126, which were later visualized through the Artemis Comparison Tool (ACT).
 Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching opposing positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
@@ -160,7 +161,7 @@ Here, results show similarities to the ones obtained by the authors. The HP126 m
 Additionally, there are delation sin the intermediate regions of the HP126 genome, when compared to strain R7, and overlapping regions of contigs 2, 3 and 4 in the 
 From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in the last steps of evaluation and structural annotation.
 
-## 2.4- Assembly Evaluation
+## 2.4- Assembly Evaluation - Quast
 The quality of each genome assembly was assessed through QUAST, by comparing the unpolished and polished assemblies against the original reference provided by the article. The output wproduced the following results:
 
 **Table 4: Summary of Quast evaluation statistics**
@@ -187,7 +188,7 @@ Consistently, every assembly had a LG50 value of 1 and an unchanged genome fract
 
 As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of the genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure. 
 
-## 2.5- Structural Annotation
+## 2.5- Structural Annotation - Prokka
 Structural annotation of the polished genomes was performed for the three strains using Prokka, and are close to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
 
 **Table 6: Annotated features for each genome assembly**
@@ -202,7 +203,7 @@ Structural annotation of the polished genomes was performed for the three strain
 
 As contemplated in the methodology section, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
 
-##3.1 Mapping of RNAseq reads - BWA
+## 3.1- Mapping of RNAseq reads - BWA
 In order to determine the genomic features expressed in each strain, their already trimmed RNAseq data was aligned to the reference genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results
 As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, the amounts of mapped RNA reads with a MAPQ score higher than 10 were counted for each sample (Table 7. Additional alignment statistics, such as Mapped and Properly paired reads, resulted in overall values higher than 90%, which reflects good alignment quality and orientation of the sequences.
 
@@ -241,10 +242,10 @@ For each sample and strain, the feature counting process carried out through HTS
 |                     | SRR24516458 |           29.22          |       9.86     |      1.66     |       58.77       |       0.49      |
 
 
-## 3.3- Differential Expression
+## 3.3- Differential Expression - DESeq2
 Analyzing the RNA-seq data through DESeq2 reveals the features that are differentially expressed between strains by three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
  
-### 3.2.1- Principal Component Analysis (PCA)
+### 3.3.1- Principal Component Analysis (PCA)
 The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify their relationships. the Here, the multidimensional log2FoldChange data is simplified into linear expression, that captures the weight of each sample contributes to variance in the differential expression data. weight ofthat reveal how much gene expression variance is captured gene expression variance. Results for both comparisons are observed in Figures X and X below.
 
 **Figure 20: PCA of DESeq2 analysis between strains R7 and HP126**
@@ -255,7 +256,7 @@ The PCA plots capture the contribution of each sample to the variation in gene e
 
 As expected, samples coming from the same strain clustered together along PC1, which accounts for , and the log-fold gene expression data from both strains contributed equally but in different to explaining the variation in the data, corresponding to PC1 which captures 95% of the variation in gene expression. Although R7 samples are scattered across PC2 axis this line up in the same PC1 values (~ 20). Across PC2 , the gene expression data is clearly different between strains.
 
-### 3.2.2- Heatmap
+### 3.3.2- Heatmap
 Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The results of both differential expression analyses is shown in Figures X and X.
 
 **Figure 22: Heatmap of DESeq2 analysis between strains R7 and HP126**
@@ -267,7 +268,7 @@ Next, the heatmap provides a visual representation of the various log-fold2 chan
 According to the graph there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
 
 
-### 3.2.3- Volcano Plot
+### 3.3.3- Enhanced Volcano Plot
 Finally, the volcano plots provide a visual representation of feature ID dispersion across a log-fold change axis for the comparisons of strain R7 and HP126 is the following.
 
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
