@@ -190,19 +190,19 @@ As observed in the table, polishing reduced both the rate of mismatches and inde
 Structural annotation of the polished genomes was performed for the three strains using Prokka, and the results show similarities to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
 
 **Table 6: Annotated features for each genome assembly**
-| _S. rimosus_ strain |  Contigs   | Total Genome Length (bp) | Coding Sequences | rRNAs | tRNA | mRNA | Total Features |
-| ------------------- | ---------- | ------------------------ | ---------------- | ----- | ---- | ---- | -------------- |
-|         R7          |     2      |         9,653,987        |       8,422      |   21  |  94  |   1  |      8538      |
-|         HP126       |     4      |         8,772,043        |       7,649      |   21  |  90  |   1  |      7761      |
-|         DV3         |     4      |         8,783,893        |       7,656      |   21  |  90  |   1  |      7768      |
+| _S. rimosus_ strain |  Contigs   | Total Genome Length (bp) | Coding Sequences (CDS) | rRNAs | tRNA | mRNA | Total Features |
+| ------------------- | ---------- | ------------------------ | ---------------------- | ----- | ---- | ---- | -------------- |
+|         R7          |     2      |         9,653,987        |          8,422         |   21  |  94  |   1  |      8538      |
+|         HP126       |     4      |         8,772,043        |          7,649         |   21  |  90  |   1  |      7761      |
+|         DV3         |     4      |         8,783,893        |          7,656         |   21  |  90  |   1  |      7768      |
 
 
 # 3.- Transcriptomic Analyses
 
-As contemplated in the methodology section, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
+As contemplated in the methodology, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
 
 ## 3.1- Mapping of RNAseq reads - BWA
-In order to determine the genomic features expressed in each strain, their already trimmed RNAseq data was aligned to the assembled genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results are observed in table 7.
+In order to determine the genomic features expressed in each strain, their trimmed RNAseq data was aligned to the assembled genome of strain R7, then sorted by coordinates and indexed. The quality statistics of this results are observed in table 7.
 As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, the amount of mapped RNA reads with a MAPQ score higher than 10 were recorded for each sample. Additional alignment metrics, such as Mapped and Properly paired reads, resulted in values higher than 90%, which reflects good alignment quality and orientation of the sequences.
 
 **Table 7: Total RNA reads and sequences with MAPQ scores over 10**
@@ -219,13 +219,13 @@ As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, 
 |                     | SRR24516458 |       7,037,345      |  5,977,398  |    95.97   |        92.34        |
 
 ## 3.2- Feature Counting - HTSeq
-For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. Percetages were calculated as a ratio between the number of reads of each category divided by the total amount of RNA sequences of each sample. The special counters include:
+For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features, mainly CDS, in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. Percetages were calculated as a ratio between the number of reads of each category divided by the total amount of RNA sequences of each sample. The special counters include:
 * No feature - number of mapped reads that couldn't be assigned to any features in the annotation file.
 * Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted.
 * Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
 * Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.
 
-A really low percentage of reads were unaligned or mapped to multiple features from the annotation file, however many reads were filtered by HTSeq for having alignment quality scores lower than 10. As the ambiguous percentage is low for most samples, this problem can't be caused by multimapping issues with the reads and probably originated because of low poor read quality or the presence of many intergenic reads, which refer to the reads that align to regions outside of annotated genes.
+As presented, a really low percentage of reads were unaligned or mapped to multiple features found in the annotation file, however many reads were filtered by HTSeq for having alignment quality scores lower than 10. As the ambiguous percentage is low for most samples, this problem can't be caused by multimapping issues with the reads and probably originated because of low poor read quality or the presence of many intergenic reads, which refer to the reads that align to regions outside of annotated genes.
 
 **Table 8: Proportion of assigned and unassigned reads**
 | _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
@@ -242,10 +242,10 @@ A really low percentage of reads were unaligned or mapped to multiple features f
 
 
 ## 3.3- Differential Expression - DESeq2
-Analyzing the RNA-seq data through DESeq2 reveals the features that are differentially expressed between strains by three samples. DESeq2 detects differentially expressed genes between strains using the raw feature count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
+Analyzing the RNA-seq data through DESeq2 reveals the CDS that are differentially expressed between strains, accounting for the variation among three samples. DESeq2 detects differentially expressed genes between strains using the raw count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
  
 ### 3.3.1- Principal Component Analysis (PCA)
-The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify their relationships. the Here, the multidimensional log2FoldChange data is simplified into linear expression, that captures the weight that each sample contributes to the overall variance in gene expression data. Results for both comparisons are observed in the figures below. As expected, samples coming from the same strain clustered together along PC1, which accounts for 99 and 90% of variance in gene expression data for both plot. both strains contributed equally but in different to explaining the variation in the data, corresponding to PC1 which captures 95% of the variation in gene expression. Although both plots show that HP126 and DV3 scatter across PC2, this accounts for just 1 and 6% of variance in gene expression data, indicating that the different samples aren't contributing much to the gene expression variation between strains.
+The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify the relationships among strains. Here, the multidimensional data is simplified into linear expression, that captures the weight that each sample contributes to the overall variance in gene expression data. Results for both comparisons are observed in the figures below. As expected, samples coming from the same strain clustered together along PC1, which accounts for 99 and 90% of variance in gene expression data for both plot. Both strains contribute in similar magnitude but opposing direction to the variation of gene expression. Although both plots show that HP126 and DV3 scatter across PC2, this accounts for 1 and 6% of variance in gene expression data, indicating that the differences among samples are not influencing the variation in gene expression between strains.
 
 **Figure 20: PCA plot of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/77383649-1fc9-43d3-a94f-0ad419dab2e1" width=80% height=80%>
@@ -255,7 +255,7 @@ The PCA plots capture the contribution of each sample to the variation in gene e
 
 ### 3.3.2- Heatmap
 Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The maps obtained for both DESeq2 analyses are shown below.
-According to the graph in Figure 22 there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all of strain R7 samples.
+According to the graph in Figure 22 there is a clear clustering of the patterns of gene expression change between both strains. For the three samples, a great number of the total features that clustered together were downregulated for strain HP126. From this portion, a great number of genes remained unchanged for strain R7 while a small portion was upregulated. Contrarily, a smaller subset of clustered gene features shows consistent upregulation for the samples of strain HP126 while a downregulation for all samples of strain R7.
 
 **Figure 22: Heatmap of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/56448d09-8c30-4eb4-adf6-78e45af2d5c1" width=70% height=70%>
@@ -264,9 +264,14 @@ According to the graph in Figure 22 there is a clear clustering of the patterns 
 <img src="https://github.com/user-attachments/assets/b567f2b5-ef07-4e96-974b-62820ce23897" width=70% height=70%>
 
 ### 3.3.3- Enhanced Volcano Plot
-Finally, the volcano plots offer a simplified way to identify the differential expression of genes between strains. The feature ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the feature IDs with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, feature IDs with a negative and positive log2 Fold Change are located on the left and right side from the center on the x-axis. The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3.
+Finally, the volcano plots offer a simplified way to identify the differentially expressed genes between strains. The CDS ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the CDS with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, IDs with a negative and positive log2FoldChange are located, respectively, on the left and right side from the center of the x-axis. 
+Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2 are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24.
+Some of the 
+while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
 
-Accordingly are downregulated in strain R7 with respect to HP126, while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
+Meanwhile, upregulated genes in strain DV3 are shown on the right panel of the enhanced volcano plot shown in Figure 25. here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
+
+The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3, which represents 45.54 and 16.48% of the total annotated CDS in the genomic repertoire of strain R7.
 
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=80% height=80%>
@@ -274,5 +279,3 @@ Accordingly are downregulated in strain R7 with respect to HP126, while the ones
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
-
-Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
