@@ -264,18 +264,17 @@ According to Figure 22 there is a clear clustering of the patterns of gene expre
 <img src="https://github.com/user-attachments/assets/b567f2b5-ef07-4e96-974b-62820ce23897" width=70% height=70%>
 
 ### 3.3.3- Enhanced Volcano Plot
-Finally, the volcano plots offer a simplified way to identify the differentially expressed genes between strains. The CDS ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the CDS with greater statistical support and significance for their results, according to their p-value, are present higher up on the y-axis. Meanwhile, IDs with a negative and positive log2FoldChange are located, respectively, on the left and right side from the center of the x-axis. 
-Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2 are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24.
-Some of the 
-while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
-
-Meanwhile, upregulated genes in strain DV3 are shown on the right panel of the enhanced volcano plot shown in Figure 25. here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
-
-The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3, which represents 45.54 and 16.48% of the total annotated CDS in the genomic repertoire of strain R7.
-
+Finally, the volcano plots offer a simplified way to identify the differentially expressed genes between strains. The CDS ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the CDS with greater statistical support and significance for their results, according to their p-value (< 0.05), are present higher up on the y-axis and are considered differentially expresed among the strains, reflecting their biological significance. Meanwhile, IDs with a negative and positive log2FoldChange are located, respectively, on the left and right side from the center of the x-axis. The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3, which represents 45.54 and 16.48% of the total annotated CDS in the genomic repertoire of strain R7.
+ 
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=80% height=80%>
 
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
+Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2FoldChange are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24. The product predictions of some of the most relevant upregulated genes in HP126 are present in table 9. These are related to 
+
+
+BOCGMJEH_00774
+
+Meanwhile, upregulated genes in strain DV3 are shown on the right panel of the enhanced volcano plot shown in Figure 25. here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
