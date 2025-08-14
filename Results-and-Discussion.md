@@ -248,10 +248,10 @@ Analyzing the RNA-seq data through DESeq2 reveals the features that are differen
 The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify their relationships. the Here, the multidimensional log2FoldChange data is simplified into linear expression, that captures the weight that each sample contributes to the overall variance in gene expression data. Results for both comparisons are observed in the figures below. As expected, samples coming from the same strain clustered together along PC1, which accounts for 99 and 90% of variance in gene expression data for both plot. both strains contributed equally but in different to explaining the variation in the data, corresponding to PC1 which captures 95% of the variation in gene expression. Although both plots show that HP126 and DV3 scatter across PC2, this accounts for just 1 and 6% of variance in gene expression data, indicating that the different samples aren't contributing much to the gene expression variation between strains.
 
 **Figure 20: PCA plot of DESeq2 analysis between strains R7 and HP126**
-<img src="https://github.com/user-attachments/assets/77383649-1fc9-43d3-a94f-0ad419dab2e1" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/77383649-1fc9-43d3-a94f-0ad419dab2e1" width=80% height=80%>
 
 **Figure 21: PCA plot of DESeq2 analysis between strains DV3 and HP126**
-<img src="https://github.com/user-attachments/assets/84cfe24c-9039-41d9-9a3d-b94babb6f68d" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/84cfe24c-9039-41d9-9a3d-b94babb6f68d" width=80% height=80%>
 
 ### 3.3.2- Heatmap
 Next, the heatmap provides a visual representation of the various log-fold2 changes in gene expression for every feature, between strains. The maps obtained for both DESeq2 analyses are shown below.
@@ -269,10 +269,10 @@ Finally, the volcano plots offer a simplified way to identify the differential e
 Accordingly are downregulated in strain R7 with respect to HP126, while the ones located on the right side are upregulated. From these, the feature IDs BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_07929, BOCGMJEH_00313, and BOCGMJEH_00362 present a negative fold change at the left side of the center axis, such as BOCGMJEH_03603, BOCGMJEH_07930, BOCGMJEH_00496, BOCGMJEH_00313, and BOCGMJEH_00362. Meanwhile, the feature IDs that are highly expressed in R7 significantly more than in HP126 are BOCGMJEH_04016, BOCGMJEH_00058 and BOCGMJEH_05061, located at the right.
 
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
-<img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=80% height=80%>
 
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
-<img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=70% height=70%>
+<img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
 
 Here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
