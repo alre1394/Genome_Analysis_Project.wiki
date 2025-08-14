@@ -30,7 +30,7 @@ Additionally, the per sequence quality score distribution showed outstanding ave
 **Figure 6: Post-trimming per sequence quality plot of reverse DNA reads**
 <img src="https://github.com/user-attachments/assets/cb0c8ee3-d15d-47c4-a9bb-be4db6f41feb" width=50% height=50%>
 
-Furthermore, a summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below in tables 1 and 2. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for downstream analyses such as genome polishing.
+Furthermore, a summary table with the basic quality statistics of the DNA sequences  pre- and post-trimming is shown below in tables 1 and 2. These include the paired-end reads that remained after the trimming process, as these are the only ones relevant for posterior analyses, such as genome polishing.
 
 **Table 1: Summary of DNA sequence statistics pre-trimming**
 
@@ -84,7 +84,7 @@ Finally, the basic statistics were also verified and showed that all samples per
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
-According to the statistics every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length as shown by N50 values close to the total length. Additionally, the assembled genome of each strain showed high coverage, in general over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are not complex in nature, shorter than an eukaryotic genome, and the obtained coverage levels are comparatively higher than the level of coverage of >35x expected for good quality long read based assemblies, the assemblies have high continuity and reliable for further analysis.
+According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses.
 
 **Table 3: Metrics of each _de novo_ genome assembly**
 | _S. rimosus_ strain | Contig ID |    Length   |   Cov.   |  Circular.  |   Repetitive.  |  Multiplic.  |    Alt. group     | Graph path |
@@ -225,7 +225,7 @@ For each sample and strain, the feature counting process carried out through HTS
 * Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
 * Alignment not unique - indicating the RNA reads mapped with more than one alignment to the annotation.
 
-As presented, a really low percentage of reads were unaligned or mapped to multiple features found in the annotation file, however many reads were filtered by HTSeq for having alignment quality scores lower than 10. As the ambiguous percentage is low for most samples, this problem can't be caused by multimapping issues with the reads and probably originated because of low poor read quality or the presence of many intergenic reads, which refer to the reads that align to regions outside of annotated genes.
+As presented, a really low percentage of reads were unaligned or mapped to multiple features found in the annotation file, however, many reads were filtered by HTSeq for having alignment quality scores lower than 10. As the Ambiguous percentage is low for most samples, this problem is unlikely to be caused by multimapping of reads, and alternatively originated because of poor read quality or the presence of many intergenic reads, which align to regions outside of annotated genes.
 
 **Table 8: Proportion of assigned and unassigned reads**
 | _S. rimosus_ strain |  Sample ID  | Total Feature Counts (%) | No Feature (%) | Ambiguous (%) | Too low aQual (%) | Not Aligned (%) |
