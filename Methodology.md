@@ -17,15 +17,19 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 
 2.1- Assembly: 
 - FLYE was used to assemble the genomes of strains R7, HP126 and DV3 with Oxford Nanopore Technology long reads, and the command was specified with standard parameters.
+
 2.2- Polishing:
 - BWA was used to map the trimmed short reads to the long read draft genomes. BAM files were generated, converted from SAM to BAM format and mapped reads sorted by read coordinates, with the BWA mem, samtools view and samtools sort features, respectively.
 - Pilon was used to polish the long read genome assemblies with the resulting BAM files from the previous step to identify inconsistencies and contradictory information. The parameters were --genome, to specify the long read draft assemblies of each strain to be polished, --frags, to specify the mapped BAM files of paired-end DNA fragments for each strain, --output and --outdir, to determine the file and folder name of the polished assembly, --changes and --vcf to generate a list of changes and variant calling file in the output file.
+
 2.3- Structural Alignment and Comparison:
 - BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126.
 - SeqIO tools from Biopython was to used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. The script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
 - Artemis Comparison Tool (ACT) was used to visualize the output alignment files and determine structural similarities and difference between the genomes.
+
 2.4- Evaluation:
 - Quast was used to evaluate the unpolished and polished genome assemblies of the three strains.
+
 2.5- Annotation:
 - Prokka was used for structural annotation of the three genomes, by using the mapped DNA files to the polished assemblies. The parameters used to fine tune the annotation are --proteins, which allows the inclusion of a curated RefSeq file of _S. rimosus_ ATCC 10970 (can be found in the files section of the repository), as well as --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos, which further specify the taxonomy and morphology of the categorized bacteria.
 
