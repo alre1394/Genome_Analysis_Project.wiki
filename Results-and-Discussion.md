@@ -267,7 +267,9 @@ According to Figure 22 there is a clear clustering of the patterns of gene expre
 <img src="https://github.com/user-attachments/assets/b567f2b5-ef07-4e96-974b-62820ce23897" width=70% height=70%>
 
 ### 3.3.3- Enhanced Volcano Plot
-Finally, the volcano plots offer a simplified way to identify the differentially expressed genes between strains. The CDS ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the CDS with greater statistical support and significance for their results, according to their p-value (< 0.05), are present higher up on the y-axis and are considered differentially expresed among the strains, reflecting their biological significance. Meanwhile, IDs with a negative and positive log2FoldChange are located, respectively, on the left and right side from the center of the x-axis. The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3, which represents 45.54 and 16.48% of the total annotated CDS in the genomic repertoire of strain R7.
+Finally, the volcano plots offer a simplified way to identify the differentially expressed genes between strains. The CDS ID dispersion resulting from both DESeq2 analyses is shown in figure 24, for comparisons between strain R7 and HP126, and in figure 25, for comparisons between strain DV3 and HP126. In both plots, the CDS with greater statistical support and significance for their results, according to their p-value (< 0.05), are present higher up on the y-axis and are considered differentially expresed among the strains, reflecting their biological significance. Meanwhile, IDs with a negative and positive log2FoldChange are located, respectively, on the left and right side from the center of the x-axis. The total number of differentially expressed genes was 3583 between strains R7 and HP126 and 1388 between strains HP126 and DV3, which represents 45.54 and 16.48% of the total annotated CDS in the genomic repertoire of strain R7. 
+
+Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2FoldChange are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot (Figure 24), and upregulated genes in strain DV3 are shown on the right panel of it's corresponding volcano plot (Figure 25).
  
 **Figure 24: Enhanced Volcano Plot of DESeq2 analysis between strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/09fd5f0c-069c-49ae-a6e5-7f2c7f8d3f6c" width=80% height=80%>
@@ -275,9 +277,9 @@ Finally, the volcano plots offer a simplified way to identify the differentially
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
-Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2FoldChange are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24, and in represent 17.8% of the CDS annotated in the genome of strain R7. The product predictions of some of the most relevant genes are present in table 9. These are related to 
+Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in strain HP126 comprised 17.8% of the total CDS annotated in the genome of strain R7, and product predictions for some of the most highly upregulated genes are found in table 9. Overall, the annotated proteins relate to metabolic routes that promote oxytetracycline biosynthesis, including the oxidative phenylacetate and brandched-chain amino acid degradation pathways, as well as catabolic routes involved in acyl-, acetyl and malonyl-CoA formation. Additionally, genes encoding polyketide biosynthetsis-related enzymes were highly upregulated, including two enzymes present in the oxytetracycline cluster (OxyA and OxyQ) and one polyketide cyclase. Furthermore, multiple transcriptional regulators outside of the oxytetracycline gene cluster were upregulated, which according to the article, may explain the enhanced oxytetracycline production in strain HP126 when compared to the wild-type strain.
 
-**
+** Table 9: Relevant upregulated genes in strain HP126 **
 |   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
 | -------------- | -------------------------------------------------------------------- | -------------- |
 | BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
@@ -296,5 +298,23 @@ Since the experimental set up in DESeq2 considered strain HP126 as the control, 
 | BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
 | BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
 
+Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains. Upregulated proteins in strain DV3
 
-Meanwhile, upregulated genes in strain DV3 are shown on the right panel of the enhanced volcano plot shown in Figure 25. here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
+** Table 10: Relevant upregulated genes in strain DV3 **
+|   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
+| -------------- | -------------------------------------------------------------------- | -------------- |
+| BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
+| BOCGMJEH_04347 | Acyl-CoA dehydrogenase                                               |     -2.62      |
+| BOCGMJEH_00407 | Acyl-CoA dehydrogenase                                               |     -1.99      |
+| BOCGMJEH_04299 | Alpha-ketoacid dehydrogenase subunit beta                            |     -4.63      |
+| BOCGMJEH_06527 | Branched-chain amino acid ABC transporter substrate-binding protein  |     -3.30      |
+| BOCGMJEH_04294 | Phenylacetic acid degradation protein PaaN                           |     -3.32      |
+| BOCGMJEH_00774 | Tetracycline polyketide synthase beta-ketoacyl synthase subunit OxyA |     -2.42      |
+| BOCGMJEH_00789 | 4-dedimethylamino-4-oxo-anhydrotetracycline transaminase OxyQ        |     -2.65      |
+| BOCGMJEH_00381 | Polyketide cyclase                                                   |     -3.11      |
+| BOCGMJEH_02624 | TetR/AcrR family transcriptional regulator                           |     -2.12      |
+| BOCGMJEH_01922 | TetR/AcrR family transcriptional regulator                           |     -2.44      |
+| BOCGMJEH_00771 | AfsR/SARP family transcriptional regulator                           |     -2.45      |
+| BOCGMJEH_02012 | PucR family transcriptional regulator                                |     -3.08      |
+| BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
+| BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
