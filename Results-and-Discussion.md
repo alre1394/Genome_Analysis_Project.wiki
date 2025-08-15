@@ -277,9 +277,9 @@ Since the experimental set up in DESeq2 considered strain HP126 as the control, 
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
-Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in strain HP126 comprised 17.8% of the total CDS annotated in the genome of strain R7, and product predictions for some of the most highly upregulated genes are found in table 9. Overall, the annotated proteins relate to metabolic routes that promote oxytetracycline biosynthesis, including the oxidative phenylacetate and brandched-chain amino acid degradation pathways, as well as catabolic routes involved in acyl-, acetyl and malonyl-CoA formation. Additionally, genes encoding polyketide biosynthetsis-related enzymes were highly upregulated, including two enzymes present in the oxytetracycline cluster (OxyA and OxyQ) and one polyketide cyclase. Furthermore, multiple transcriptional regulators outside of the oxytetracycline gene cluster were upregulated, which according to the article, may explain the enhanced oxytetracycline production in strain HP126 when compared to the wild-type strain.
+Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in strain HP126 comprised 17.8% of the total CDS annotated in the genome of strain R7, and product predictions for some of the most highly upregulated genes are found in table 9. Overall, the annotated proteins relate to metabolic routes that promote oxytetracycline biosynthesis, including the oxidative phenylacetate and brandched-chain amino acid degradation pathways, as well as catabolic routes involved in acyl-, acetyl- and malonyl-CoA formation. Additionally, genes encoding polyketide biosynthetsis-related enzymes were highly upregulated, including two enzymes present in the oxytetracycline cluster (OxyA and OxyQ) and one polyketide cyclase. Furthermore, multiple transcriptional regulators outside of the oxytetracycline gene cluster were upregulated, which according to the article, may explain the enhanced oxytetracycline production in strain HP126 when compared to the wild-type strain.
 
-** Table 9: Relevant upregulated genes in strain HP126 **
+**Table 9: Relevant upregulated genes in strain HP126**
 |   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
 | -------------- | -------------------------------------------------------------------- | -------------- |
 | BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
@@ -300,7 +300,7 @@ Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in 
 
 Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains. Upregulated proteins in strain DV3
 
-** Table 10: Relevant upregulated genes in strain DV3 **
+**Table 10: Relevant upregulated genes in strain DV3**
 |   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
 | -------------- | -------------------------------------------------------------------- | -------------- |
 | BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
