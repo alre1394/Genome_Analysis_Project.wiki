@@ -1,9 +1,13 @@
 # Step-by-step 
 
+***
+
 ## 1.- Quality Control of Illumina Reads
 Preprocessing of the raw DNA and RNA sequences comprised a quality control and filtering step:
 * FastQC was used to assess the quality of the forward and reverse strand of the paired-end short Illumina reads. No specific parameters were included for the analysis other than naming input and output files.
 * Trimmomatic was used to trim the original raw data files and improve the quality of the reads for downstream analyses, such as genome assembly and annotation. Two parameters were specified in this process, specifically ILLUMINACLIP:/path/to/adapters and MINLEN (100 and 36 for DNA and RNA sequences respectively), which accounted for the removal of adapters and filtering of sequences with number of bases equal or lower than the specified thresholds.
+
+***
 
 ## 2.- Genomic Analyses
 * Assembly:
@@ -20,11 +24,13 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 Annotation
 * Annotation:
 - Prokka was used for structural annotation of the three genomes, by using the mapped DNA files to the polished assemblies. The parameters used to fine tune the annotation are --proteins, which allows the inclusion of a curated RefSeq file of _S. rimosus_ ATCC 10970 (can be found in the files section of the repository), as well as --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos, which further specify the taxonomy and morphology of the categorized bacteria.
+
+***
+
 ## 3.- Transcriptomic Analyses
 * RNA Mapping:
 - BWA and samtools were used a second time to map the paired-end RNA reads of three samples per strain against the genome assembly of strain R7. An FM-index was constructed with strain R7 as the reference, since it is the most complete out of the three strains. The bwa mem feature was used to map the forward and reverse reads of each sample to the reference genome. Then samtools view was used to convert the resulting SAM file into BAM format, which was sorted out with samtools sort. Finally, the sorted file was indexed using samtools index.
 * Feature Counting
 - HTSeq was used to count the number of mapped RNA reads of each sample that match annotated features in the genome of strain R7. The parameters specified for the algorithm are -f bam indicate the input format for the mapped file, -r pos indicating that reads are to be ordered by position in the BAM files, -t CDS to specify the predominant feature type present in the annotation file, -i ID to specify the ID of features present in the annotated file. For each strain and all of its samples, mapped RNA files were matched against the annotation file (.GFF) obtained from the flipped, polished genome of strain R7. The output file consists of tabular format (.txt) files containing the raw data counts of each feature, with special counters at the end.
 * Differential Expression:
-- DESeq2 was used in the Rstudio environment to perform a differential expression analysis of the adequately counted features in RStudio. For this, the input consists of the previously obtained .txt files, without the special counters. The script found in the repository involves importing, preparing and analyzing the data. First, the creation of data matrixes for both comparative analyses (R7 vs HP126 and HP126 vs DV3), then the creation of DESeq2 object matrixes, by asigning the gene ID to the row names and sample ID of each strain to the column name. Specifying an experimental design in which three samples per strain are labeled according to the strain name as factors, and strain HP126 is regarded as the control. For visual analysis and identification of relevant differentially expressed features a PCA plot, heatmaps and enhanced volcano plots were generated. 
-
+- DESeq2 was used in the Rstudio environment to perform a differential expression analysis of the adequately counted features in RStudio. For this, the input consists of the previously obtained .txt files, without the special counters. The script found in the repository involves importing, preparing and analyzing the data. First, the creation of data matrixes for both comparative analyses (R7 vs HP126 and HP126 vs DV3), then the creation of DESeq2 object matrixes, by asigning the gene ID to the row names and sample ID of each strain to the column name. Specifying an experimental design in which three samples per strain are labeled according to the strain name as factors, and strain HP126 is regarded as the control. For visual analysis and identification of relevant differentially expressed features a PCA plot, heatmaps and enhanced volcano plots were generated.
