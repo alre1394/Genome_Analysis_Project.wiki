@@ -25,7 +25,7 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 2.3- Structural Alignment and Comparison:
 - BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126.
 - SeqIO tools from Biopython were used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. The script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
-- Artemis Comparison Tool (ACT) was used to visualize the output alignment files and determine structural similarities and difference between the genomes.
+- Artemis Comparison Tool (ACT) was used to visualize alignment files and determine structural similarities and difference between the genomes.
 
 2.4- Evaluation:
 - Quast was used to evaluate the unpolished and polished genome assemblies of the three strains. Parameters included were --threads 8 to increase processing speed with 8 cores, -r and -o to specify a name and directory for the output file.
