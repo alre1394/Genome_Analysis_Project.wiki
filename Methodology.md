@@ -7,7 +7,8 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 
 ## 2.- Genomic AnalysesAnnotation
 
-*** Assembly:
+***
+Assembly:
 FLYE was used to assemble the genomes of strains R7, HP126 and DV3 with Oxford Nanopore Technology long reads, and the command was specified with standard parameters.
 2. Polishing:
 * BWA was used to map the trimmed short reads to the long read draft genomes. BAM files were generated, converted from SAM to BAM format and mapped reads sorted by read coordinates, with the BWA mem, samtools view and samtools sort features, respectively.
