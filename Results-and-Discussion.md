@@ -81,6 +81,7 @@ Again, the per sequence quality score distribution of forward and reverse reads 
 
 Finally, the basic statistics were also verified and showed that all samples per strain had initial RNA sequence length of 25 - 75 bases, total sequence count within 9,000,000 - 11,000,000, %GC content of ~60% and 0 sequences flagged as poor quality. Over all samples and strains, trimming caused a small drop in sequence count, and sequence lengths changed to 36 - 75 bases as expected by the specified parameters.
 
+***
 # 2.- Genomic analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
@@ -197,6 +198,8 @@ Structural annotation of the polished genomes was performed for the three strain
 |         DV3         |     4      |         8,783,893        |          7,656         |   21  |  90  |   1  |      7768      |
 
 
+***
+
 # 3.- Transcriptomic Analyses
 
 As contemplated in the methodology, the transcriptomic analyses involved three steps: mapping RNAseq data of the various strains to a reference genome, feature counting in the respective annotated genome file, and a differential gene expression analysis between strains.
@@ -242,7 +245,7 @@ As presented, a really low percentage of reads were unaligned or mapped to multi
 
 
 ## 3.3- Differential Expression - DESeq2
-Analyzing the RNA-seq data through DESeq2 reveals the CDS that are differentially expressed between strains, accounting for the variation among three samples. DESeq2 detects differentially expressed genes between strains using the raw count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three plots: PCA, heatmap and volcano plot.
+Analyzing the RNA-seq data through DESeq2 reveals the CDS that are differentially expressed between strains, accounting for the variation among three samples. DESeq2 detects differentially expressed genes between strains using the raw count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three graphs: PCA plot, heatmap and enhanced volcano plot.
  
 ### 3.3.1- Principal Component Analysis (PCA)
 The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify the relationships among strains. Here, the multidimensional data is simplified into linear expression, that captures the weight that each sample contributes to the overall variance in gene expression. Results for both comparisons are observed in the figures below. As expected, samples coming from the same strain clustered together along PC1, which accounts for 99 and 90% of variance in gene expression data for both plot. Both strains contribute in similar magnitude but opposing direction to the variation of gene expression. Although both plots show that HP126 and DV3 scatter across PC2, this accounts for 1 and 6% of variance in gene expression data, indicating that the differences among samples are not influencing the variation in gene expression between strains.
@@ -272,9 +275,26 @@ Finally, the volcano plots offer a simplified way to identify the differentially
 **Figure 25: Enhanced Volcano Plot of DESeq2 analysis between strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/d67f79e4-835e-4cc7-8f07-44004087c390" width=80% height=80%>
 
-Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2FoldChange are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24. The product predictions of some of the most relevant upregulated genes in HP126 are present in table 9. These are related to 
+Since the experimental set up in DESeq2 considered strain HP126 as the control, all genes with positive log2FoldChange are downregulated for strain HP126 while upregulated for strains R7 and DV3 in their respective analyses. Accordingly, upregulated genes in strain HP126 are located on the left panel of the enhanced volcano plot in Figure 24, and in represent 17.8% of the CDS annotated in the genome of strain R7. The product predictions of some of the most relevant genes are present in table 9. These are related to 
 
+**
+|   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
+| -------------- | -------------------------------------------------------------------- | -------------- |
+| BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
+| BOCGMJEH_04347 | Acyl-CoA dehydrogenase                                               |     -2.62      |
+| BOCGMJEH_00407 | Acyl-CoA dehydrogenase                                               |     -1.99      |
+| BOCGMJEH_04299 | Alpha-ketoacid dehydrogenase subunit beta                            |     -4.63      |
+| BOCGMJEH_06527 | Branched-chain amino acid ABC transporter substrate-binding protein  |     -3.30      |
+| BOCGMJEH_04294 | Phenylacetic acid degradation protein PaaN                           |     -3.32      |
+| BOCGMJEH_00774 | Tetracycline polyketide synthase beta-ketoacyl synthase subunit OxyA |     -2.42      |
+| BOCGMJEH_00789 | 4-dedimethylamino-4-oxo-anhydrotetracycline transaminase OxyQ        |     -2.65      |
+| BOCGMJEH_00381 | Polyketide cyclase                                                   |     -3.11      |
+| BOCGMJEH_02624 | TetR/AcrR family transcriptional regulator                           |     -2.12      |
+| BOCGMJEH_01922 | TetR/AcrR family transcriptional regulator                           |     -2.44      |
+| BOCGMJEH_00771 | AfsR/SARP family transcriptional regulator                           |     -2.45      |
+| BOCGMJEH_02012 | PucR family transcriptional regulator                                |     -3.08      |
+| BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
+| BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
 
-BOCGMJEH_00774
 
 Meanwhile, upregulated genes in strain DV3 are shown on the right panel of the enhanced volcano plot shown in Figure 25. here, a similar interpretation can be made, with features at the left side of the center axis, such as BOCGMJEH_07250, BOCGMJEH_00794, BOCGMJEH_07249 and BOCGMJEH_00773, being significantly upregulated in HP126 compared to strain DV3. Meanwhile significantly upregulated features for strain DV3 in comparison to HP126 are BOCGMJEH_00787, BOCGMJEH_02625, BOCGMJEH_00780, BOCGMJEH_00793 and BOCGMJEH_00473.
