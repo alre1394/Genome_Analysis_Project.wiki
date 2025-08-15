@@ -24,21 +24,21 @@ Preprocessing of the raw DNA and RNA sequences comprised a quality control and f
 
 2.3- Structural Alignment and Comparison:
 - BLASTN, sequence alignment tool, was used to perform a nucleotide-level homology comparison between the polished genome assemblies of strains R7 and DV3 against the polished genome of strain HP126.
-- SeqIO tools from Biopython was to used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. The script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
+- SeqIO tools from Biopython were used to invert the polished genome assemblies of strains R7 and DV3 in the Visual Studio Code environment. The script is provided in the code repository, and it involves opening the fasta files for both polished genomes and creating a new fasta file with the complement strand of each, named "strain_genome_polished_flipped.fasta".
 - Artemis Comparison Tool (ACT) was used to visualize the output alignment files and determine structural similarities and difference between the genomes.
 
 2.4- Evaluation:
-- Quast was used to evaluate the unpolished and polished genome assemblies of the three strains.
+- Quast was used to evaluate the unpolished and polished genome assemblies of the three strains. Parameters included were --threads 8 to increase processing speed with 8 cores, -r and -o to specify a name and directory for the output file.
 
 2.5- Annotation:
-- Prokka was used for structural annotation of the three genomes, by using the mapped DNA files to the polished assemblies. The parameters used to fine tune the annotation are --proteins, which allows the inclusion of a curated RefSeq file of _S. rimosus_ ATCC 10970 (can be found in the files section of the repository), as well as --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos, which further specify the taxonomy and morphology of the categorized bacteria.
+- Prokka was used for structural annotation of the three genomes, by using the mapped DNA files to the polished assemblies. Parameters used to fine tune the annotation are --proteins, which allows the inclusion of a curated RefSeq file of _S. rimosus_ ATCC 10970 (found in the files section of the repository), as well as --kingdom Bacteria, --genus Streptomyces, --species rimosus, and --gram pos, which further specify the taxonomy and morphology of the categorized bacteria.
 
 ***
 
 ## 3.- Transcriptomic Analyses
 
 3.1- RNA Mapping:
-- BWA and samtools were used a second time to map the paired-end RNA reads of three samples per strain against the genome assembly of strain R7. An FM-index was constructed with strain R7 as the reference, since it is the most complete out of the three strains. The bwa mem feature was used to map the forward and reverse reads of each sample to the reference genome. Then samtools view was used to convert the resulting SAM file into BAM format, which was sorted out with samtools sort. Finally, the sorted file was indexed using samtools index.
+- BWA and samtools were used a second time to map the paired-end RNA reads of three samples per strain against the genome assembly of strain R7. An FM-index was constructed with strain R7 as the reference, since it is the most complete out of the three strains. The bwa mem feature was used to map the forward and reverse reads of each sample to the reference genome. The samtools view feature was used to convert the resulting SAM file into BAM format, which was sorted out with samtools sort, and the sorted file indexed with samtools index.
 
 3.2- Feature Counting
 - HTSeq was used to count the number of mapped RNA reads of each sample that match annotated features in the genome of strain R7. The parameters specified for the algorithm are -f bam, to indicate the input format for the mapped file, -r pos to indicate that reads are ordered by position in the BAM files, -t CDS to specify the predominant feature type present in the annotation file, and -i ID to specify the ID of features present in the annotated file. For each strain and all of its samples, mapped RNA files were matched against the annotation file (.GFF) obtained from the flipped, polished genome of strain R7, resulting in tabular format (.txt) files containing the raw data counts of each feature, with special counters at the end.
