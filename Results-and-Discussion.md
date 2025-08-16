@@ -159,9 +159,8 @@ As shown by the ACT visualizations, the genomes of strains R7 and DV3 were compl
 **Figure 19: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/bbf66580-4941-4390-aa11-8f6a91ba684e" width=50% height=50%>
 
-Here, results show large-scale structural rearrangements in the genome of strain HP126, when compared to strain R7, including an inversion and translocation of a long DNA sequence at the left terminal chromosomal region (blue diagonal line) as well as a shorter genome size. This discoveries coincide with the ones obtained by the authors which 
-Additionally, there are deletion in the intermediate regions of the HP126 genome, when compared to strain R7, and overlapping regions of contigs 2, 3 and 4 with 
-As expected for strain DV3, the overall structure of its genome remains similar to strain R7, with scattered small indels and no major rearrangements. genome structures remain similar with 
+Here, the genomes of strains R7 and HP126 are located on top and bottom of the graph. As observed, there are major large-scale structural rearrangements in the genome of strain HP126, including an inverted and translocated DNA sequence of length 699,194 bp located at the start of the linear chromosome (blue diagonal line), originally located at the terminal region of the linear chromosome in strain R7. Strain HP126 also shows a considerably smaller genome size with many segments on contig 1 having been deleted, originally present on strain R7. This results coincide with the discoveries made by the authors, including many deleted segments of intermediate regions and the inversion of a large sequence block termed region 5 in the genome of strain HP126. As expected for strain DV3, the overall genomic structure remains similar to strain R7, with scattered small indels and no major rearrangements. 
+
 From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in further downstream analyses, including genome evaluation, structural annotation, and transcriptomic analyses.
 
 ## 2.4- Assembly Evaluation - Quast
