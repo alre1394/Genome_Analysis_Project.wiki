@@ -85,7 +85,8 @@ Finally, the basic statistics were also verified and showed that all samples per
 # 2.- Genomic Analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
-According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses. 
+According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses.
+
 Compared to the article, all genome assemblies should have resulted in a consistent number of two contigs, one for the linear chromosome and one for the circular plasmid, however, the only one that produced this results was the the wild-type strain, while the assemblies of strains HP126 and DV3 had double the amount. One explanation for this could be disparities in the strategies and software employed. While the present results were obtained with one long read assembler, FLYE, the article used a combination of long and short read assemblers, including FLYE, CANU and NEWBLER. Also, even though the genome assemblies of strains HP126 and DV3 are divided in a higher number of contigs than the wild-type counterpart, showing greater fragmentation, this may inevitably be an effect of genetical manipulation of their genomes, which involved the introduction and deletion of specific gene clusters for oxytetracycline and bhimamycin biosynthesis. Cutting the genome in different sites may introduce errors and inconsistencies, like unintended breaks or rearrangements, that may challenge the overlap identification and assembly process. 
 
 **Table 3: Metrics of each _de novo_ genome assembly**
@@ -129,7 +130,7 @@ Pilon was successful in correcting small structural variants for each genome wit
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
 In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
-Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching opposing positions with high sequence identity percentages, as shown in Figures 13 and 14.
+Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching oppposite positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
 **Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
@@ -163,7 +164,7 @@ From this point onwards, the reversed, polished assemblies of strains R7 and DV3
 
 ## 2.4- Assembly Evaluation - Quast
 The quality of both polished and unpolished genome assemblies were assessed through QUAST, by comparing them against the assemblies obtained in the research article. The resulting metrics and statistics are shown in table 4. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
-Finally, error rates recorded from the resulting Quast report are visible in table 5. Notably, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general, duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and cover different sections of the genome reliably. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure.
+Finally, error rates recorded from the resulting Quast report are visible in table 5. Notably, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general, duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of each genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure.
 
 **Table 4: Summary of Quast evaluation statistics**
 | _S. rimosus_ strain |  Quality   | Contigs | Total Length (bp) |   NGA/NG/NA50   | LGA/LG/LA50 | Genome Fraction (%) | GC (%) | 
@@ -221,6 +222,7 @@ As HTSeq filters out reads with low alignment quality (MAPQ ≤ 10) by default, 
 
 ## 3.2- Feature Counting - HTSeq
 For each sample and strain, the feature counting process carried out through HTSeq involved determining the amount of RNA reads that mapped to the annotated features, mainly CDS, in the genome of strain R7. A table with the HTSeq results showcases the percentages of reads that were assigned or unassigned (special counters) to features found in the annotation file. Percetages were calculated as a ratio between the number of reads of each category divided by the total amount of RNA sequences of each sample. The special counters include:
+
 * No feature - number of mapped reads that couldn't be assigned to any features in the annotation file.
 * Ambiguous - number of mapped reads were assigned to more than one feature and were therefore not counted.
 * Too low aQual - number of skipped reads that were of low alignment quality, _not aligned_ being the number of RNA reads that produced were not aligned in the BAM file.
@@ -244,7 +246,7 @@ As presented, a really low percentage of reads were unaligned or mapped to multi
 
 ## 3.3- Differential Expression - DESeq2
 Analyzing the RNA-seq data through DESeq2 reveals the CDS that are differentially expressed between strains, accounting for the variation among three samples. DESeq2 detects differentially expressed genes between strains using the raw count data. Comparisons between strains R7 vs HP126 and strains HP126 vs DV3 are showcased in the form of three graphs: PCA plot, heatmap and enhanced volcano plot.
- 
+
 ### 3.3.1- Principal Component Analysis (PCA)
 The PCA plots capture the contribution of each sample to the variation in gene expression data (log2FoldChange) and helps verify the relationships among strains. Here, the multidimensional data is simplified into linear expression, that captures the weight that each sample contributes to the overall variance in gene expression. Results for both comparisons are observed in the figures below. As expected, samples coming from the same strain clustered together along PC1, which accounts for 99 and 90% of variance in gene expression data for both plot. Both strains contribute in similar magnitude but opposing direction to the variation of gene expression. Although both plots show that HP126 and DV3 scatter across PC2, this accounts for 1 and 6% of variance in gene expression data, indicating that the differences among samples are not influencing the variation in gene expression between strains.
 
