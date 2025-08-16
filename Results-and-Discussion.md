@@ -296,23 +296,19 @@ Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in 
 | BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
 | BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
 
-Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains. Upregulated proteins in strain DV3
+Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains, mainly related to the expression of bhimamyicin biosynthesis-related enzymes, CoA thioester metabolism, as well as lipid and fatty acid degradation. Some relevant upregulated proteins in strain DV3 can be seen in table 10, and are mainly involved in oxytetracycline resistance, as well as CoA thioester, branched-chain amino acid and lipid metabolism. Similar to strain HP126, acyl-CoA carboxylase is relevant for malonyl-CoA production, while both alpha-ketoacid dehydrogenase and 2-oxo acid dehydrogenase are invovled in branched-chain amino acid metabolism. Upregulation of chaplin proteins might explain morphological differences between both strains. As the study suggests, these proteins are consistent with pellet desintegration which might be a relevant trait for high oxytetracycline biosynthesis in strain HP126, while irrelevant for strain DV3, which is incapable of producing this polyketide.
 
 **Table 10: Relevant upregulated genes in strain DV3**
 |   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
 | -------------- | -------------------------------------------------------------------- | -------------- |
-| BOCGMJEH_02457 | Acyl-CoA dehydrogenase                                               |     -2.87      |
-| BOCGMJEH_04347 | Acyl-CoA dehydrogenase                                               |     -2.62      |
-| BOCGMJEH_00407 | Acyl-CoA dehydrogenase                                               |     -1.99      |
-| BOCGMJEH_04299 | Alpha-ketoacid dehydrogenase subunit beta                            |     -4.63      |
-| BOCGMJEH_06527 | Branched-chain amino acid ABC transporter substrate-binding protein  |     -3.30      |
-| BOCGMJEH_04294 | Phenylacetic acid degradation protein PaaN                           |     -3.32      |
-| BOCGMJEH_00774 | Tetracycline polyketide synthase beta-ketoacyl synthase subunit OxyA |     -2.42      |
-| BOCGMJEH_00789 | 4-dedimethylamino-4-oxo-anhydrotetracycline transaminase OxyQ        |     -2.65      |
-| BOCGMJEH_00381 | Polyketide cyclase                                                   |     -3.11      |
-| BOCGMJEH_02624 | TetR/AcrR family transcriptional regulator                           |     -2.12      |
-| BOCGMJEH_01922 | TetR/AcrR family transcriptional regulator                           |     -2.44      |
-| BOCGMJEH_00771 | AfsR/SARP family transcriptional regulator                           |     -2.45      |
-| BOCGMJEH_02012 | PucR family transcriptional regulator                                |     -3.08      |
-| BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
-| BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
+| BOCGMJEH_00772 | Oxytetracycline resistance efflux MFS transporter OtrB               |      3.70      |
+| BOCGMJEH_00793 | Tetracycline resistance ribosomal protection protein Otr(A)          |     10.20      |
+| BOCGMJEH_02624 | TetR/AcrR family transcriptional regulator                           |      2.51      |
+| BOCGMJEH_04025 | Chaplin                                                              |      2.93      |
+| BOCGMJEH_06931 | Chaplin                                                              |      2.58      |
+| BOCGMJEH_05226 | Chaplin                                                              |      4.11      |
+| BOCGMJEH_02763 | Cholesterol esterase                                                 |      3.42      |
+| BOCGMJEH_02608 | Acyl-CoA carboxylase subunit beta                                    |      2.71      |
+| BOCGMJEH_00776 | Acyl carrier protein                                                 |     11.15      |
+| BOCGMJEH_04299 | Alpha-ketoacid dehydrogenase subunit beta                            |      2.52      |
+| BOCGMJEH_04300 | 2-oxo acid dehydrogenase subunit E2                                  |      2.37      |
