@@ -85,7 +85,8 @@ Finally, the basic statistics were also verified and showed that all samples per
 # 2.- Genomic Analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
-According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses.
+According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses. 
+Compared to the article, all genome assemblies should have resulted in a consistent number of two contigs, one for the linear chromosome and one for the circular plasmid, however, the only one that produced this results was the the wild-type strain, while the assemblies of strains HP126 and DV3 had double the amount. One explanation for this could be disparities in the strategies and software employed. While the present results were obtained with one long read assembler, FLYE, the article used a combination of long and short read assemblers, including FLYE, CANU and NEWBLER. Also, even though the genome assemblies of strains HP126 and DV3 are divided in a higher number of contigs than the wild-type counterpart, showing greater fragmentation, this may inevitably be an effect of genetical manipulation of their genomes, which involved the introduction and deletion of specific gene clusters for oxytetracycline and bhimamycin biosynthesis. Cutting the genome in different sites may introduce errors and inconsistencies, like unintended breaks or rearrangements, that may challenge the overlap identification and assembly process. 
 
 **Table 3: Metrics of each _de novo_ genome assembly**
 | _S. rimosus_ strain | Contig ID |    Length   |   Cov.   |  Circular.  |   Repetitive.  |  Multiplic.  |    Alt. group     | Graph path |
@@ -117,7 +118,7 @@ HP126:
 * Contig_2: 3 SNPs, 0 ambiguous bases, 92 small insertions, 1 small deletion. Fixed 1 contig continuity breaks.
 * Total: 5960 small-scale structural variants (54 SNPs, 0 ambiguous bases, 4994 small insertions, 12 small deletions), 70 contig continuity corrections without changing contig number.
 
-DV3
+DV3:
 * Contig_2: 31 SNPs, 0 ambiguous bases, 3208 small insertions, 19 small deletion. Fixed 51 contig continuity breaks.
 * Contig_3: 1 SNPs, 0 ambiguous bases, 566 small insertions, 2 small deletions. Fixed 7 contig continuity breaks.
 * Contig_4: 3 SNPs, 0 ambiguous bases, 298 small insertions, 0 small deletions. Fixed 0 contig continuity breaks.
@@ -161,7 +162,8 @@ As expected for strain DV3, the overall structure of its genome remains similar 
 From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in further downstream analyses, including genome evaluation, structural annotation, and transcriptomic analyses.
 
 ## 2.4- Assembly Evaluation - Quast
-The quality of each genome assembly was assessed through QUAST, by comparing the unpolished and polished assemblies against the original reference provided by the article. The output wproduced the following results:
+The quality of both polished and unpolished genome assemblies were assessed through QUAST, by comparing them against the assemblies obtained in the research article. The resulting metrics and statistics are shown in table 4. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+Finally, error rates recorded from the resulting Quast report are visible in table 5. Notably, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general, duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and cover different sections of the genome reliably. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure.
 
 **Table 4: Summary of Quast evaluation statistics**
 | _S. rimosus_ strain |  Quality   | Contigs | Total Length (bp) |   NGA/NG/NA50   | LGA/LG/LA50 | Genome Fraction (%) | GC (%) | 
@@ -173,8 +175,6 @@ The quality of each genome assembly was assessed through QUAST, by comparing the
 |          DV3        | Polished   |    4    |     8,783,893     |    7,007,948    |      1      |         80.76       |  72.00 |
 |                     | Unpolished |    4    |     8,779,498     |    7,004,539    |      1      |         80.76       |  71.89 |
 
-Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness of the assemblies, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
-
 **Table 5: Error rates in genome assemblies**
 | _S. rimosus_ strain |  Quality   | Mismatches | Indels | Mismatches/100kbp | Indels/100kbp |  Duplication Ratio  |
 | ------------------- | ---------- | ---------- | ------ | ----------------- | ------------- |  -----------------  |
@@ -185,10 +185,8 @@ Consistently, every assembly had a LG50 value of 1 and an unchanged genome fract
 |          DV3        | Polished   |     424    |   794  |        4.84       |      9.07     |        1.003        |
 |                     | Unpolished |     452    |  4873  |        5.16       |     55.67     |        1.003        |
 
-As observed in the table, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of the genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure. 
-
 ## 2.5- Structural Annotation - Prokka
-Structural annotation of the polished genomes was performed for the three strains using Prokka, and the results show similarities to the ones obtained by the authors, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows statistics regarding the results:
+Structural annotation of the polished genomes was performed using Prokka, and results show similarities to the research article, in which a total of 8534 genes were annotated for the wild-type strain. The following table shows the amount of annotated features per strain.
 
 **Table 6: Annotated features for each genome assembly**
 | _S. rimosus_ strain |  Contigs   | Total Genome Length (bp) | Coding Sequences (CDS) | rRNAs | tRNA | mRNA | Total Features |
