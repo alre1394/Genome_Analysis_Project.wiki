@@ -79,15 +79,16 @@ Again, the per sequence quality score distribution of forward and reverse reads 
 **Figure 12: Post-trimming per sequence quality plot of reverse RNA reads**
 <img src="https://github.com/user-attachments/assets/f3a665b2-0c8f-42b3-ba56-11ec7b1c493f" width=50% height=50%>
 
-Finally, the basic statistics were also verified and showed that all samples per strain had initial RNA sequence length of 25 - 75 bases, total sequence count within 9,000,000 - 11,000,000, %GC content of ~60% and 0 sequences flagged as poor quality. Over all samples and strains, trimming caused a small drop in sequence count, and sequence lengths changed to 36 - 75 bases as expected by the specified parameters.
+Finally, basic statistics were verified, showing that all samples per strain had initial RNA sequence length of 25 - 75 bases, total sequence count within 9,000,000 - 11,000,000, %GC content of ~60% and 0 sequences flagged as poor quality. Across the different samples and strains, trimming caused a small drop in sequence count, while sequence lengths changed to 36 - 75 bases.
 
 ***
 # 2.- Genomic Analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
+
 According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses.
 
-Compared to the article, all genome assemblies should have resulted in a consistent number of two contigs, one for the linear chromosome and one for the circular plasmid, however, the only one that produced this results was the the wild-type strain, while the assemblies of strains HP126 and DV3 had double the amount. One explanation for this could be disparities in the strategies and software employed. While the present results were obtained with one long read assembler, FLYE, the article used a combination of long and short read assemblers, including FLYE, CANU and NEWBLER. Also, even though the genome assemblies of strains HP126 and DV3 are divided in a higher number of contigs than the wild-type counterpart, showing greater fragmentation, this may inevitably be an effect of genetical manipulation of their genomes, which involved the introduction and deletion of specific gene clusters for oxytetracycline and bhimamycin biosynthesis. Cutting the genome in different sites may introduce errors and inconsistencies, like unintended breaks or rearrangements, that may challenge the overlap identification and assembly process. 
+Compared to the article, all genome assemblies should have resulted in two contigs, one for the linear chromosome and one for the circular plasmid, however, the only one that produced this result was the wild-type strain, while the assemblies of strains HP126 and DV3 had double the amount. One explanation could be disparities in the strategies and software employed. While the present results were obtained with one long read assembler, FLYE, the article used a combination of long and short read assemblers, including FLYE, CANU and NEWBLER. Also, even though the genome assemblies of strains HP126 and DV3 are divided in a higher number of contigs than the wild-type counterpart, showing greater fragmentation, this may inevitably be an effect of genetical manipulation of their genomes, which involved the introduction and deletion of specific gene clusters for oxytetracycline and bhimamycin biosynthesis. Cutting the genome in different sites may introduce errors and inconsistencies, like unintended breaks or rearrangements, that may challenge the overlap identification and assembly process. 
 
 **Table 3: Metrics of each _de novo_ genome assembly**
 | _S. rimosus_ strain | Contig ID |    Length   |   Cov.   |  Circular.  |   Repetitive.  |  Multiplic.  |    Alt. group     | Graph path |
@@ -105,7 +106,7 @@ Compared to the article, all genome assemblies should have resulted in a consist
 
 ## 2.2- Assembly Polishing - Pilon
 
-The Pilon software aims to find inconsistencies in the draft long-read assemblies by filling gaps through overlapping mapped alignments of short Illumina reads to the draf assembly. For each strain, the corrections from lengthier to shorter contig were the following:
+The Pilon tool aims to find inconsistencies in the draft long-read assemblies by filling gaps through overlapping mapped alignments of short Illumina reads to the draf assembly. For each strain, the corrections from lengthier to shorter contig were the following:
 
 R7:
 * Contig_3: 66 SNPs, 0 ambiguous bases, 5754 small insertions, 16 small deletions. Fixed 77 contig continuity breaks.
@@ -124,12 +125,13 @@ DV3:
 * Contig_3: 1 SNPs, 0 ambiguous bases, 566 small insertions, 2 small deletions. Fixed 7 contig continuity breaks.
 * Contig_4: 3 SNPs, 0 ambiguous bases, 298 small insertions, 0 small deletions. Fixed 0 contig continuity breaks.
 * Contig_1: 3 SNPs, 0 ambiguous bases, 77 small insertions, 0 small deletions. Fixed 1 contig continuity breaks.
-* Total: 4208 small-scale structural variants (38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions), 70 contig continuity corrections without changing contig number.
+* Total: 4208 small-scale structural variants (38 SNPs, 0 ambiguous bases, 4149 small insertions, 21 small deletions), 59 contig continuity corrections without changing contig number.
 
 Pilon was successful in correcting small structural variants for each genome without major alterations in structure integrity, as contig number for all strains was mantained.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
 In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
+
 Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching oppposite positions with high sequence identity percentages, as shown in Figures 13 and 14.
 
 **Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
@@ -149,7 +151,7 @@ Then, to identify which assemblies had inverted orientations, comparisons were c
 **Figure 17:  Visualization of nucleotide-level homology comparison of strain DV3**
 <img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
-As shown by the ACT visualizations, the genomes of strains R7 and DV3 were completely inverted when aligned to their respective raw reference, as almost the whole span of the assemblies matched opposite positions. Therefore, both assemblies were reversed through SEQio tools and used in downstream analyses. One last round of sequence alignments between the flipped genome of strain R7 and DV3 against the unflipped genome of HP126 produced the following schematics:
+As shown by the ACT visualizations, the genomes of strains R7 and DV3 were completely inverted when aligned to their respective raw reference, as almost the whole span of the assemblies matched opposite positions. Therefore, both assemblies were reversed through SEQio tools and used in downstream analyses. Finally, sequence alignments between the flipped genomes of strain R7 and DV3 against the unflipped genome of HP126 produced the following schematics:
 
 **Figure 18: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/fb733cda-8b02-43c4-833a-42606c1bf2c6" width=50% height=50%>
@@ -163,7 +165,8 @@ As expected for strain DV3, the overall structure of its genome remains similar 
 From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in further downstream analyses, including genome evaluation, structural annotation, and transcriptomic analyses.
 
 ## 2.4- Assembly Evaluation - Quast
-The quality of both polished and unpolished genome assemblies were assessed through QUAST, by comparing them against the assemblies obtained in the research article. The resulting metrics and statistics are shown in table 4. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content of every assembly approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+The quality of both polished and unpolished genome assemblies were assessed through QUAST, by comparing them against the assemblies obtained in the research article. The resulting metrics and statistics are shown in table 4. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
+
 Finally, error rates recorded from the resulting Quast report are visible in table 5. Notably, polishing reduced both the rate of mismatches and indels per 100 kbs for all genomes, being especially effective in reducing the amount of indels. In general, duplication rates were low (~ 1) for unpolished and polished assemblies, indicating that the contigs have low redundancy and reliably cover different sections of each genome. Overall, Pilon properly corrected inconsistencies in the draft long-read assemblies without major changes in contig structure.
 
 **Table 4: Summary of Quast evaluation statistics**
@@ -298,7 +301,7 @@ Regarding the DESeq2 results between strains R7 and HP126, upregulated genes in 
 | BOCGMJEH_02046 | Response regulator transcription factor                              |     -2.68      |
 | BOCGMJEH_00794 | Response regulator transcription factor                              |     -1.90      |
 
-Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains, mainly related to the expression of bhimamyicin biosynthesis-related enzymes, CoA thioester metabolism, as well as lipid and fatty acid degradation. Some relevant upregulated proteins in strain DV3 can be seen in table 10, and are mainly involved in oxytetracycline resistance, as well as CoA thioester, branched-chain amino acid and lipid metabolism. Similar to strain HP126, acyl-CoA carboxylase is relevant for malonyl-CoA production, while both alpha-ketoacid dehydrogenase and 2-oxo acid dehydrogenase are invovled in branched-chain amino acid metabolism. Upregulation of chaplin proteins might explain morphological differences between both strains. As the study suggests, these proteins are consistent with pellet desintegration which might be a relevant trait for high oxytetracycline biosynthesis in strain HP126, while irrelevant for strain DV3, which is incapable of producing this polyketide.
+Finally, regarding the differential expression analysis between strains DV3 and HP126, upregulated genes in strain DV3 were considerably less, corresponding to just 8.55% of the total CDS found on the reference genome. This observation coincides with the research article, in which minor differences were found between the transcriptomics and proteomics profiles of both strains, mainly related to the expression of bhimamyicin biosynthesis-related enzymes, CoA thioester metabolism, as well as lipid and fatty acid degradation. Some relevant upregulated proteins in strain DV3 can be seen in table 10, and are mainly involved in oxytetracycline resistance, as well as CoA thioester, branched-chain amino acid and lipid metabolism. Similar to strain HP126, acyl-CoA carboxylase is relevant for malonyl-CoA production, while both alpha-ketoacid dehydrogenase and 2-oxo acid dehydrogenase are invovled in branched-chain amino acid metabolism. Upregulation of chaplin proteins might be related to morphological differences between both strains. As the study suggests, these proteins are consistent with pellet desintegration, a relevant trait for high oxytetracycline biosynthesis in strain HP126, and irrelevant for strain DV3 as it is incapable of producing this polyketide.
 
 **Table 10: Relevant upregulated genes in strain DV3**
 |   Feature ID   |                        Gene Product Annotation                       | Log2FoldChange |
