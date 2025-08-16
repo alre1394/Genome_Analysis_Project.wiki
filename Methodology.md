@@ -2,7 +2,7 @@
 
 ***
 
-## 1.- Quality Control of Illumina Reads
+## 1.- Processing of raw data
 Preprocessing of the raw DNA and RNA sequences comprised a quality control and filtering step:
 
 1.1- Quality Control
