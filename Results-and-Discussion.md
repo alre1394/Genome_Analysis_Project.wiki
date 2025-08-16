@@ -1,8 +1,8 @@
 
 ***
-# 1.- Preprocessing of short Illumina reads
+# 1.- Data Processing
 ## 1.1- Quality control pre- and post-trimming - FastQC
-Quality control of the short DNA and RNA sequences was carried out through FastQC.
+Quality control of the short DNA and RNA Illumina reads was carried out through FastQC.
 
 ### DNA
 Regarding the quality evaluation of the raw DNA sequences, all three strains produced adequate per base sequence quality plots for the forward DNA sequence, with reliable distributions of quality scores that fell on the higher scoring interval (Q28 <) for the majority of nucleotide positions (< 264th bp). Meanwhile, all three strains produced lower quality plots for the reverse DNA sequence. A longer fraction of the reverse read tails, specifically at nucleotide positions over 214th bp, showed a distribution of quality scores that fell on the lower scoring interval of Q20. The per base sequence quality plots for the forward and reverse reads of strain R7 are used as examples and shown in figures 1 and 2.
@@ -82,7 +82,7 @@ Again, the per sequence quality score distribution of forward and reverse reads 
 Finally, the basic statistics were also verified and showed that all samples per strain had initial RNA sequence length of 25 - 75 bases, total sequence count within 9,000,000 - 11,000,000, %GC content of ~60% and 0 sequences flagged as poor quality. Over all samples and strains, trimming caused a small drop in sequence count, and sequence lengths changed to 36 - 75 bases as expected by the specified parameters.
 
 ***
-# 2.- Genomic analyses
+# 2.- Genomic Analyses
 ## 2.1- _De Novo_ Genome Assembly - FLYE
 Long read genome assemblies were constructed for each strain with Flye and the main statistics can be seen in table 3. As presented, the assembly of strain R7 had a total length of 9,647,712 bp across 2 contigs and an N50 of 9,355,310, strain HP126 had a total length of 8,766,746 spanning 4 contigs and an of N50 6,991,808, while the assembled genome of strain DV3 had a total length of 8,779,498 along 4 contigs and an N50 of 7,004,539.
 According to the statistics, every assembly was highly contiguous, with the largest contigs covering almost the entire assembly length, as shown by N50 values close to the total length. Additionally, the assembled genomes had high coverage, with a mean of x222 and most of them over x100, indicating that on average each base in the assembled genome is covered at least 100 times by the sequenced reads. Since the expected bacterial genomes are simpler and shorter than eukaryotic genome, and the obtained coverage levels are comparatively higher than the level expected for good quality long read assemblies (x35), it can be considered that the resulting assemblies are highly accurate and reliable for further downstream analyses.
