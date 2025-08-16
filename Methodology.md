@@ -2,7 +2,7 @@
 
 ***
 
-## 1.- Processing of raw data
+## 1.- Data Processing
 Preprocessing of the raw DNA and RNA sequences comprised a quality control and filtering step:
 
 1.1- Quality Control
