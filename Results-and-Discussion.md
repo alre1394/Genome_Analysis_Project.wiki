@@ -132,7 +132,7 @@ Pilon was successful in correcting small structural variants for each genome wit
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
 In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genomes of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
 
-Initial inspection pointed to some assemblies having inverted orientations, since almost the entirety of the genomes matched oppposite positions with high identity percentages (Figures 13 and 14).
+Initial inspection pointed to some assemblies having inverted orientations, since almost the entirety of the genomes matched opposite positions with high identity percentages (Figures 13 and 14).
 
 **Figure 13: Visualization of BLASTN comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
@@ -142,13 +142,13 @@ Initial inspection pointed to some assemblies having inverted orientations, sinc
 
 Then, to identify which assemblies had inverted orientations, comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article), which yielded the results obtained in Figures 15, 16 and 17.
 
-**Figure 15: Visualization of BLASTN comparison of strain R7**
+**Figure 15: Visualization of BLASTN comparison for strain R7**
 <img src="https://github.com/user-attachments/assets/421620ad-c789-43e9-bebf-f4ce08a53e20" width=50% height=50%>
 
-**Figure 16:  Visualization of BLASTN comparison of strain HP126**
+**Figure 16: Visualization of BLASTN comparison for strain HP126**
 <img src="https://github.com/user-attachments/assets/2f540ec0-6872-4201-b1fb-df58e458fdaa" width=50% height=50%>
 
-**Figure 17:  Visualization of BLASTN comparison of strain DV3**
+**Figure 17: Visualization of BLASTN comparison for strain DV3**
 <img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
 As shown by the ACT visualizations, the genomes of strains R7 and DV3 were completely inverted when aligned to their respective raw reference, as almost the whole span of the assemblies matched opposite positions. Therefore, both assemblies were reversed through SEQio tools and used in downstream analyses. Finally, sequence alignments between the flipped genomes of strain R7 and DV3 against the unflipped genome of HP126 produced the following schematics:
