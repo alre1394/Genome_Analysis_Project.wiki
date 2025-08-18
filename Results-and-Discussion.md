@@ -130,38 +130,38 @@ DV3:
 Pilon was successful in correcting small structural variants for each genome without major alterations in structure integrity, as contig number for all strains was mantained.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
-In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genome assemblies of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
+In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genomes of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
 
-Initial visual inspection revealed that some assemblies had inverted orientations, with almost the entirety of genomes matching oppposite positions with high sequence identity percentages, as shown in Figures 13 and 14.
+Initial inspection pointed to some assemblies having inverted orientations, since almost the entirety of the genomes matched oppposite positions with high identity percentages (Figures 13 and 14).
 
-**Figure 13: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
+**Figure 13: Visualization of BLASTN comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
 
-**Figure 14: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
+**Figure 14: Visualization of BLASTN comparison between genome assemblies of strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/2e0b8402-4084-4b9b-9385-74309e9032b9" width=50% height=50%>
 
 Then, to identify which assemblies had inverted orientations, comparisons were carried out between the polished assembly of each strain against its respective raw reference assembly (provided by the original research article), which yielded the results obtained in Figures 15, 16 and 17.
 
-**Figure 15: Visualization of nucleotide-level homology comparison of strain R7**
+**Figure 15: Visualization of BLASTN comparison of strain R7**
 <img src="https://github.com/user-attachments/assets/421620ad-c789-43e9-bebf-f4ce08a53e20" width=50% height=50%>
 
-**Figure 16:  Visualization of nucleotide-level homology comparison of strain HP126**
+**Figure 16:  Visualization of BLASTN comparison of strain HP126**
 <img src="https://github.com/user-attachments/assets/2f540ec0-6872-4201-b1fb-df58e458fdaa" width=50% height=50%>
 
-**Figure 17:  Visualization of nucleotide-level homology comparison of strain DV3**
+**Figure 17:  Visualization of BLASTN comparison of strain DV3**
 <img src="https://github.com/user-attachments/assets/66df1dad-b04a-44a8-a512-b42e9b0bb3b4" width=50% height=50%>
 
 As shown by the ACT visualizations, the genomes of strains R7 and DV3 were completely inverted when aligned to their respective raw reference, as almost the whole span of the assemblies matched opposite positions. Therefore, both assemblies were reversed through SEQio tools and used in downstream analyses. Finally, sequence alignments between the flipped genomes of strain R7 and DV3 against the unflipped genome of HP126 produced the following schematics:
 
-**Figure 18: Visualization of nucleotide-level homology comparison between genome assemblies of strains R7 and HP126**
+**Figure 18: Visualization of BLASTN comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/fb733cda-8b02-43c4-833a-42606c1bf2c6" width=50% height=50%>
 
-**Figure 19: Visualization of nucleotide-level homology comparison between genome assemblies of strains DV3 and HP126**
+**Figure 19: Visualization of BLASTN comparison between genome assemblies of strains DV3 and HP126**
 <img src="https://github.com/user-attachments/assets/bbf66580-4941-4390-aa11-8f6a91ba684e" width=50% height=50%>
 
-Here, the genomes of strains R7 and HP126 are located on top and bottom of the graph. As observed, there are major large-scale structural rearrangements in the genome of strain HP126, including an inverted and translocated DNA sequence of length 699,194 bp located at the start of the linear chromosome (blue diagonal line), originally located at the terminal region of the linear chromosome in strain R7. Strain HP126 also shows a considerably smaller genome size with many segments on contig 1 having been deleted, originally present on strain R7. This results coincide with the discoveries made by the authors, including many deleted segments of intermediate regions and the inversion of a large sequence block termed region 5 in the genome of strain HP126. As expected for strain DV3, the overall genomic structure remains similar to strain R7, with scattered small indels and no major rearrangements. 
+Here, the genomes of strains R7 and HP126 are located on top and bottom of the graph. As observed on the ACT visualizations, there are large scale structural rearrangements in the genome of strain HP126, including duplicated and repetitive sequences as well as inversions. For instance, many segments from contig 3 in strain R7 overlap the initial region of contig 1 in strain HP126, as there are many crossed alignments of large sequence blocks to one particular region the genome of HP126. Also, an inverted and translocated DNA sequence of length 699,194 bp can be identified at the start of the linear chromosome (blue diagonal line), which was originally positioned at the terminal region of strain's R7 chromosome. Additionally, strain HP126 has a considerably smaller genome size with many segments on contig 1 having been deleted, originally present on strain R7. These results coincide with the discoveries made by the authors, including many deleted segments of intermediate regions and the inversion and duplications of large sequences blocks, including one termed region 5 of 700.2 kb. Meanwhile, as expected for strain DV3, the overall genomic structure remains similar to strain HP126, with scattered small indels and no major rearrangements. 
 
-From this point onwards, the reversed, polished assemblies of strains R7 and DV3 were used in further downstream analyses, including genome evaluation, structural annotation, and transcriptomic analyses.
+Going forward, the reversed, polished assemblies of strains R7 and DV3 were used for downstream analyses, including genome evaluation, structural annotation, and transcriptomic analyses.
 
 ## 2.4- Assembly Evaluation - Quast
 The quality of both polished and unpolished genome assemblies were assessed through QUAST, by comparing them against the assemblies obtained in the research article. The resulting metrics and statistics are shown in table 4. Consistently, every assembly had a LG50 value of 1 and an unchanged genome fraction percentage above 80%, indicating great assembly contiguity and completeness, as the achieved contigs cover the reference genome in almost its entirety. Meanwhile, the GC content approximates 72%, which is the standard for the linear chromosome of _S. rimosus_.
