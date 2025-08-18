@@ -130,9 +130,7 @@ DV3:
 Pilon was successful in correcting small structural variants for each genome without major alterations in structure integrity, as contig number for all strains was mantained.
  
 ## 2.3- Genome Comparison and Visualization - BLASTN and ACT
-In order to pinpoint the genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genomes of strains R7 and DV3 against strain HP126, which were later visualized through ACT.
-
-Initial inspection pointed to some assemblies having inverted orientations, since almost the entirety of the genomes matched opposite positions with high identity percentages (Figures 13 and 14).
+In order to pinpoint genomic differences between strains, two pairwise sequence alignments were carried out. These allowed comparisons between the polished genomes of strains R7 and DV3 against strain HP126, which were later visualized through ACT. Initial inspection pointed to some assemblies having inverted orientations, since almost the entirety of the genomes matched opposite positions with high identity percentages (Figures 13 and 14).
 
 **Figure 13: Visualization of BLASTN comparison between genome assemblies of strains R7 and HP126**
 <img src="https://github.com/user-attachments/assets/80da4c46-f2df-4e15-9db3-1cfe792192f1" width=50% height=50%>
